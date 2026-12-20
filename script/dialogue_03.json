@@ -416,7 +416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたの言葉が嘘かどうかは[nl]おれにはわかりません[nl][nl]でも、その吸血鬼を[nl]ずっと探してるっていうのは[nl][nl]本当だと思うから",
-   "en": "I can't tell if what you say[nl]is a lie or not.[nl][nl]But the part about searching[nl]for that vampire,[nl][nl]I believe is true."
+   "en": "I can't tell if what you say[nl]is a lie or not.[nl][nl]But the part about searching[nl]for those vampires,[nl][nl]I believe is true."
   },
   {
    "id": "D2252",
@@ -504,7 +504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "その目は……",
-   "en": "Those eyes..."
+   "en": "Your eye..."
   },
   {
    "id": "D2263",
@@ -512,7 +512,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……君といっしょだよ",
-   "en": "...are the same as yours."
+   "en": "...It's the same as yours."
   },
   {
    "id": "D2264",
@@ -1000,7 +1000,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼くん[color:0]がケガしたり[nl][wait:10]痛かったりしたら心配だよ！[nl][nl]でも、[wait:10]それを隠したり[nl]だまってたりするほうが[nl][nl]もっともっと心配になるよ！",
-   "en": "If [color:3]Syaoran-kun[color:0] gets hurt or[nl]is in pain,[wait:10] I worry![nl][nl]But [wait:10]hiding it[nl]or staying silent[nl][nl]makes me worry so much more!"
+   "en": "[color:3]Syaoran-kun[color:0], if you get hurt[nl][wait:10]or are in pain, I worry![nl][nl]But [wait:10]hiding it[nl]or staying silent[nl][nl]makes me worry so much more!"
   },
   {
    "id": "D2325",
@@ -1168,7 +1168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、もしかしたら[nl][wait:20][color:1]新種の鬼児[color:0]の情報…[nl][nl][color:3]星史郎さん[color:0]って人のことが[nl]聞けるかもしれないね",
-   "en": "[speed:04]Yeah, maybe...[nl][wait:20][color:1]info on the new Oni[color:0]...[nl][nl]Maybe we'll get to ask[nl]about that [color:3]Seishiro-san[color:0] person."
+   "en": "[speed:04]Yeah, maybe...[nl][wait:20][color:1]information on the new Oni[color:0]...[nl][nl]Maybe we'll learn something[nl]about this [color:3]Seishiro-san[color:0]."
   },
   {
    "id": "D2346",
@@ -1312,7 +1312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "がんばるねー",
-   "en": "I'll do my best~"
+   "en": "You sure are working hard~"
   },
   {
    "id": "D2364",
@@ -1376,7 +1376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]きゃーっ！[fx8][nl][wait:10][color:3]サクラ[color:0]、[wait:10]危ない！",
-   "en": "[speed:03][fx8]Kyaa![fx8][nl][wait:10][color:3]Sakura[color:0], [wait:10]look out!"
+   "en": "[speed:03][fx8]Eek![fx8][nl][wait:10][color:3]Sakura[color:0], [wait:10]look out!"
   },
   {
    "id": "D2372",
@@ -1384,7 +1384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]大丈夫だよ[nl][wait:20]少し張り切り過ぎちゃったみたいだね",
-   "en": "[speed:05]I'm okay.[nl][wait:20]Seems I tried a bit too hard."
+   "en": "[speed:05]She's okay.[nl][wait:20]Looks like she pushed too hard."
   },
   {
    "id": "D2373",
@@ -2008,7 +2008,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それが…[nl][nl]「[color:1]鬼児狩り[color:0]しか入れない塔に…[nl][fx4]　す[fx4]べての情報が…」[nl][nl]と…",
-   "en": "Well...[nl][nl]\"In the tower only [color:1]Oni Hunters[color:0][nl]can enter...[fx4] [fx4]all the info...\"[nl][nl]it said..."
+   "en": "Well...[nl][nl]\"In the tower only [color:1]Oni Hunters[color:0][nl]can enter...[fx4] [fx4]all information...\"[nl][nl]it said..."
   },
   {
    "id": "D2451",
@@ -2032,7 +2032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの女…[nl][nl][speed:03]今度は[nl]ぜってぇー口を割らせてやる！",
-   "en": "That woman...[nl][nl][speed:03]Next time[nl]I'll make her talk for sure!"
+   "en": "That woman...[nl][nl][speed:03]This time[nl]I'll make her talk for sure!"
   },
   {
    "id": "D2454",
@@ -2320,7 +2320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]ったく、[wait:10]もったいつけやがって！",
-   "en": "[speed:03]Tch,[wait:10] quit stalling!"
+   "en": "[speed:03]Tch,[wait:10] sure took her sweet time!"
   },
   {
    "id": "D2490",
@@ -2560,7 +2560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "目隠しして歩いた時のように[nl]気配を感じるんだ……",
-   "en": "Like when I walked blindfolded,[nl]I can sense their presence..."
+   "en": "Like when I walked blindfolded,[nl]I have to sense their presence..."
   },
   {
    "id": "D2520",
@@ -2600,7 +2600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（ちょっと離れると見失う[nl][wait:20][fx4]　[color:3]黒[fx4]網さん[color:0]とはぐれないように…）[nl][nl]（目隠しして歩いたときのように[nl][fx4]　気[fx4]配を感じるんだ…）[nl][nl]（見えなくても反応できるように）",
-   "en": "(Stray a little and I'll lose him.[nl][wait:20][fx4] [color:3]Kur[fx4]ogane-san[color:0]... stay close...)[nl][nl](Like when I walked blindfolded,[nl][fx4] s[fx4]ense their presence...)[nl][nl](So I can react even if I can't[nl]see...)"
+   "en": "(Stray a little and I'll lose him.[nl][wait:20][fx4] [color:3]Kurogane-san[fx4][color:0]... stay close...)[nl][nl](Like when I walked blindfolded,[nl][fx4] s[fx4]ense their presence...)[nl][nl](So I can react even if I can't[nl]see...)"
   },
   {
    "id": "D2525",
@@ -3096,7 +3096,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "しかし、[wait:20]本当にこの情報を[nl]与えるだけの力があるかどうか…[nl][nl]私があなた方の力を判断します",
-   "en": "However,[wait:20] whether you truly have[nl]the strength to earn this info...[nl][nl]I will judge your strength."
+   "en": "However,[wait:20] whether you're worthy[nl]of this information...[nl][nl]I will judge your strength."
   },
   {
    "id": "D2587",
@@ -3192,7 +3192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児を従えるモノ[color:0]とは……[nl][wait:20]公にはされていませんが[nl][nl][speed:05]それは[color:1]イの一[color:0][nl][wait:20]つまり、[wait:20][color:1]最強の鬼児[color:0]のことです",
-   "en": "[color:1]The one who commands Oni[color:0] is...[nl][wait:20]though it's not public[nl][nl][speed:05]it is the [color:1]I-no-Ichi[color:0],[nl][wait:20]that is,[wait:20] [color:1]the strongest Oni[color:0]."
+   "en": "[color:1]The one who commands Oni[color:0] is...[nl][wait:20]though it's not public[nl][nl][speed:05]it is the [color:1]I-1[color:0],[nl][wait:20]that is,[wait:20] [color:1]the strongest Oni[color:0]."
   },
   {
    "id": "D2599",
@@ -3240,7 +3240,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたがおっしゃられたのは[nl][nl]最近、[wait:10]この国に[nl]現れた者のことでしょう？[nl][nl]あれは[color:1]イの一の鬼児[color:0]とはちがいます",
-   "en": "The one you speak of is...[nl][nl]recently,[wait:10] the one who appeared[nl]in this country, yes?[nl][nl]That is not the [color:1]I-no-Ichi Oni[color:0]."
+   "en": "The one you speak of is...[nl][nl]recently,[wait:10] the one who appeared[nl]in this country, yes?[nl][nl]That is not the [color:1]I-1 Oni[color:0]."
   },
   {
    "id": "D2605",
@@ -3272,7 +3272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの二人の言ってることが[nl]正しいのなら[nl][nl][color:1]イの一の鬼児[color:0]と[color:1]新種の鬼児[color:0]は[nl]完全に別モンってことになる",
-   "en": "If what those two said is right,[nl][nl]then the [color:1]I-no-Ichi Oni[color:0] and the[nl][color:1]new-type Oni[color:0] are something else."
+   "en": "If what those two said is right,[nl][nl]then the [color:1]I-1 Oni[color:0] and the[nl][color:1]new-type Oni[color:0] aren't the same."
   },
   {
    "id": "D2609",
@@ -3288,7 +3288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃあ[color:1]イの一の鬼児[color:0]ってやつは[nl]いったいどこにいるんだ…？",
-   "en": "Then where on earth is the[nl][color:1]I-no-Ichi Oni[color:0]...?"
+   "en": "Then where on earth is the[nl][color:1]I-1 Oni[color:0]...?"
   },
   {
    "id": "D2611",
@@ -3376,7 +3376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]ファイ[color:0]、[wait:10]前に言ったよね…[nl][nl]笑ったり楽しんだりしたからって[nl]誰も[color:3]小狼[color:0]を責めないって",
-   "en": "[color:3]Fai[color:0],[wait:10] you said it before, right...[nl][nl]Even if you laugh and have fun,[nl]nobody blames [color:3]Syaoran[color:0]."
+   "en": "[color:3]Fai[color:0],[wait:10] you said it before, right...[nl][nl]Even if he smiles and has fun,[nl]nobody blames [color:3]Syaoran[color:0]."
   },
   {
    "id": "D2622",
@@ -3400,7 +3400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼[color:0]も[color:3]サクラ[color:0]も[color:3]黒網[color:0]も、[wait:10][fx8]みーんな！[fx8]",
-   "en": "[color:3]Syaoran[color:0], [color:3]Sakura[color:0], and [color:3]Kurogane[color:0],[nl][wait:10][fx8]everybody![fx8]"
+   "en": "[color:3]Syaoran[color:0], [color:3]Sakura[color:0], [color:3]Kurogane[color:0]--[nl][wait:10][fx8]none of them![fx8]"
   },
   {
    "id": "D2625",
@@ -3576,7 +3576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "以前の[color:3]小狼[color:0]に移動の力はなかった",
-   "en": "The earlier [color:3]Syaoran[color:0] had no power[nl]to move between worlds."
+   "en": "Back then, [color:3]Syaoran[color:0] had no power[nl]to travel between worlds."
   },
   {
    "id": "D2647",
@@ -3776,7 +3776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうですか……[nl][wait:30]けれど、[wait:10]こちらも時間がないんです",
-   "en": "I see...[nl][wait:30]But,[wait:10] we don't have time either."
+   "en": "I see...[nl][wait:30]But,[wait:10] I don't have time either."
   },
   {
    "id": "D2672",
@@ -3832,7 +3832,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "しっかり見ているんだ[nl][nl]そして、[wait:10]何が起きたのかを[nl][wait:10][color:3]小狼くん[color:0]に伝えるんだ",
-   "en": "Watch closely.[nl][nl]Then,[wait:10] what happened here[nl][wait:10]tell [color:3]Syaoran-kun[color:0]!"
+   "en": "Watch closely.[nl][nl]Then,[wait:10] make sure[wait:10] you tell[nl][color:3]Syaoran-kun[color:0] what happened!"
   },
   {
    "id": "D2679",
@@ -3936,7 +3936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]ひでぇな……",
-   "en": "[speed:05]How awful..."
+   "en": "[speed:05]Damn, what a mess..."
   },
   {
    "id": "D2692",
@@ -4296,7 +4296,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "僕は[color:1]イの一の鬼児[color:0]に会いたいんだ[nl][wait:30][color:1]イの一の鬼児[color:0]には[nl][nl]永遠の命を与えるという[nl]特殊能力があるらしい[nl][nl]まるで吸血鬼のように",
-   "en": "I want to meet the[nl][color:1]I-no-Ichi Oni[color:0].[nl][nl][wait:30]The [color:1]I-no-Ichi Oni[color:0] is said[nl]to possess a special power[nl][nl]that grants eternal life...[nl]Just like a vampire."
+   "en": "I want to meet the[nl][color:1]I-1 Oni[color:0].[nl][nl][wait:30]The [color:1]I-1 Oni[color:0] is said[nl]to possess a special power[nl][nl]that grants eternal life...[nl]Just like a vampire."
   },
   {
    "id": "D2737",
@@ -4312,7 +4312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]そうだよ……[nl][nl][color:1]イの一の鬼児[color:0]とは[nl]僕の探している二人かもしれない[nl][nl]だから僕はこの世界にやってきた……",
-   "en": "[speed:05]Yes...[nl][nl]The [color:1]I-no-Ichi Oni[color:0] might be[nl]the two I am searching for.[nl][nl]That's why I came[nl]to this world..."
+   "en": "[speed:05]Yes...[nl][nl]The [color:1]I-1 Oni[color:0] might be[nl]the two I am searching for.[nl][nl]That's why I came[nl]to this world..."
   },
   {
    "id": "D2739",
@@ -4648,7 +4648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]ねえ、[wait:10][color:3]わんこさん[color:0]や[color:3]にゃんこさん[color:0]は[nl][wait:10]現実でも同じ姿なのッ！？",
-   "en": "[speed:03]Hey,[wait:10] [color:3]Doggy[color:0] and [color:3]Kitty[color:0],[nl][wait:10]are you the same in real life!?"
+   "en": "[speed:03]Hey,[wait:10] [color:3]Doggy-san[color:0] and [color:3]Kitty-san[color:0],[nl][wait:10]are you the same in real life!?"
   },
   {
    "id": "D2781",
@@ -5000,7 +5000,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "彼女はこの[color:6]フェアリーパーク[color:0]を[nl]作った人たちの一人だよー[nl][nl]オレに色々と教えてくれた人なんだ",
-   "en": "She's one of the people who[nl]made this [color:6]Fairy Park[color:0]~[nl][nl]She's the one who taught me[nl]all sorts of things."
+   "en": "She's one of the people who[nl]made this [color:6]Fairy Park[color:0]~[nl][nl]She's the one who explained[nl]everything to me."
   },
   {
    "id": "D2825",
@@ -5056,7 +5056,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:02]まともに吐き出せねえのか！[nl][wait:20][fx8]この[color:3]白まんじゅう[color:0]は！[fx8]",
-   "en": "[speed:02]Can't you spit it out properly!?[nl][wait:20][fx8]You [color:3]white bun[color:0]![fx8]"
+   "en": "[speed:02]Can't you spit us out properly!?[nl][wait:20][fx8]You [color:3]white bun[color:0]![fx8]"
   },
   {
    "id": "D2832",
@@ -5160,7 +5160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さっきの卵みたいな[nl]入れ物に入って見る[nl][nl]夢みたいなものだってー",
-   "en": "You get into that egg-shaped[nl]container from before and see it,[nl][nl]It's like a dream, she says~"
+   "en": "You get into that egg-like pod[nl]from earlier, and she says[nl][nl]it's like having a dream~"
   },
   {
    "id": "D2845",
@@ -5400,7 +5400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "何で[color:6]桜都国[color:0]のビジュアルのままで[nl]こっちにもどってるんだ！？",
-   "en": "Why are we back here with the[nl]same look as [color:6]Oto Country[color:0]!?"
+   "en": "Why are we back here still in[nl]our [color:6]Oto Country[color:0] looks!?"
   },
   {
    "id": "D2875",
@@ -5568,7 +5568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:1]干渉者[color:0]がどんな方法で[nl]仮想現実を実体化させているのか[nl][nl]早くそれを突き止めないと[nl][wait:10]このパークだけでなく[nl][nl][color:6]エドニス国[color:0]全体が危険です",
-   "en": "[speed:04][color:1]Interferer[color:0]: we have to find out[nl]how virtual reality became real.[nl][nl]We must find out fast, or[nl][wait:10]not just this park but all of[nl][nl][color:6]Edonis Country[color:0] will be in danger."
+   "en": "[speed:04]If we don't quickly figure out[nl]how the [color:1]Interferer[color:0] is making[nl][nl]virtual reality real,[nl][wait:10]not just this park, but all of[nl][nl][color:6]Edonis Country[color:0] is in danger."
   },
   {
    "id": "D2896",
@@ -5696,7 +5696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……よけきれると思ったんですが",
-   "en": "...I thought you could dodge it."
+   "en": "...I thought I could dodge it all."
   },
   {
    "id": "D2912",
@@ -5728,7 +5728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "久しぶりに",
-   "en": "It's been a while."
+   "en": "For the first time in a while..."
   },
   {
    "id": "D2916",
@@ -6096,7 +6096,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こんな相手に会えるなら[nl][wait:10]異国へ飛ばされるのも悪かねぇ",
-   "en": "If I can face a foe like you,[nl][wait:10]being sent abroad isn't so bad."
+   "en": "If I can face a foe like you,[nl][wait:10]exile to another world ain't bad."
   },
   {
    "id": "D2962",
@@ -6344,7 +6344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]さあ、[wait:10]出てきて下さい……[nl][wait:20]永遠の命を司る者よ……[nl][nl][speed:04][color:1]イの一[color:0]と呼ばれる[nl][wait:30][color:1]最強の鬼児[color:0]よ……！",
-   "en": "[speed:05]Come,[wait:10] show yourself...[nl][wait:20]Ruler of eternal life...[nl][nl][speed:04]O [color:1]Rank One[color:0], called the strongest[nl][wait:30][color:1]Oni[color:0]...!"
+   "en": "[speed:05]Come,[wait:10] show yourself...[nl][wait:20]Ruler of eternal life...[nl][nl][speed:04]Known as [color:1]I-1[color:0],[nl][wait:30]O [color:1]strongest Oni[color:0]...!"
   },
   {
    "id": "D2993",
@@ -6384,7 +6384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]やっと会えましたね[nl][wait:20]あなたが[color:1]イの一の鬼児[color:0]、[wait:10]ですよね…",
-   "en": "[speed:04]At last we meet.[nl][nl][wait:20]You are the [color:1]Rank One Oni[color:0],[nl][wait:10]aren't you..."
+   "en": "[speed:04]At last we meet.[nl][nl][wait:20]You are the [color:1]I-1 Oni[color:0],[nl][wait:10]aren't you..."
   },
   {
    "id": "D2998",
@@ -6408,7 +6408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あ、[wait:10]あれが[color:1]イの一の鬼児[color:0]…！？",
-   "en": "Ah,[wait:10] that's the [color:1]Rank One Oni[color:0]?!"
+   "en": "Ah,[wait:10] that's the [color:1]I-1 Oni[color:0]?!"
   },
   {
    "id": "D3001",
@@ -6472,7 +6472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "永遠の命を与える力を持つという[nl][wait:10][color:1]イの一の鬼児[color:0]に……",
-   "en": "The [color:1]Rank One Oni[color:0], said to have[nl][wait:10]the power to grant eternal life..."
+   "en": "The [color:1]I-1 Oni[color:0], said to have[nl][wait:10]the power to grant eternal life..."
   },
   {
    "id": "D3009",
@@ -6664,7 +6664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なかなか有望な[color:1]鬼児狩りさんたち[color:0]が[nl]情報収集に来た時[nl][nl]あなたのことを利用して[nl][wait:10]こっちの正体を隠したし",
-   "en": "When those promising[nl][color:1]Oni Hunters-san[color:0] came for info,[nl][nl]we used you to hide[nl][wait:10]what we really are."
+   "en": "When those promising[nl][color:1]Oni Hunters-san[color:0] came for info,[nl][nl]I used you to hide[nl][wait:10]who I really am."
   },
   {
    "id": "D3033",
@@ -6696,7 +6696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ただ、その男の子は[nl][color:1]鬼児[color:0]ではなかったけどね",
-   "en": "[speed:04]But that boy wasn't a[nl][color:1]Oni[color:0], was he?"
+   "en": "[speed:04]Though that boy wasn't an[nl][color:1]Oni[color:0], of course."
   },
   {
    "id": "D3037",
@@ -6792,7 +6792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたも[color:1]イの一の鬼児[color:0]という[nl]役割を演じているだけで[nl][nl]僕らのように[nl][wait:10]現実世界に存在していますよね？",
-   "en": "You are only playing the role[nl]of the [color:1]Rank One Oni[color:0],[nl][nl]and you exist in the real world[nl][wait:10]just like us, right?"
+   "en": "You are only playing the role[nl]of the [color:1]I-1 Oni[color:0],[nl][nl]and you exist in the real world[nl][wait:10]just like us, right?"
   },
   {
    "id": "D3049",
@@ -7024,7 +7024,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だけどこれは[nl][wait:10][color:3]小狼[color:0]のモノじゃないよね",
-   "en": "But this isn't [color:3]Syaoran[color:0]'s,[nl][wait:10]is it?"
+   "en": "But this isn't yours,[nl][wait:10]is it, [color:3]Syaoran[color:0]?"
   },
   {
    "id": "D3078",
@@ -7232,7 +7232,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼[color:0]がこれを探しているなら[nl][wait:10]きっと再び出会えるだろう[nl][nl]だから……",
-   "en": "If [color:3]Syaoran[color:0] is looking for this,[nl][wait:10]you will surely meet again.[nl][nl]So..."
+   "en": "If you're after this, [color:3]Syaoran[color:0],[nl][wait:10]we're sure to meet again.[nl][nl]So..."
   },
   {
    "id": "D3104",
@@ -7560,7 +7560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "命を張って生きてねえやつに[nl][wait:10]人の生き死にを扱う資格はねぇ[nl][nl]たとえそれが仮想の世界でも[wait:30]だ",
-   "en": "Someone who doesn't put their life[nl]on the line[wait:10] has no right[nl][nl]to judge who lives and who dies.[nl][nl]Even in a virtual world![wait:30]"
+   "en": "Someone who doesn't put their life[nl]on the line[wait:10] has no right[nl][nl]to toy with life and death.[nl][nl]Even in a virtual world![wait:30]"
   },
   {
    "id": "D3145",

@@ -6392,7 +6392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "これか、風ってのは！？[nl][wait:20]たしかに目を開けてらんねぇな",
-   "en": "This is what wind is like!?[nl][wait:20]Sure can't keep my eyes open."
+   "en": "So this is that wind!?[nl][wait:20]Sure can't keep my eyes open."
   },
   {
    "id": "D1899",
@@ -6784,7 +6784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "にいちゃん、やるなぁ",
-   "en": "Not bad, kid!"
+   "en": "Not bad, pal!"
   },
   {
    "id": "D1948",
@@ -6896,7 +6896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]終わったぞ[nl][wait:20][color:1]新種の鬼児[color:0]の話を聞かせろ",
-   "en": "[speed:03]Done.[nl][wait:20]Now tell us about the [color:1]new Oni[color:0]."
+   "en": "[speed:03]It's over.[nl][wait:20]Now tell us about the [color:1]new Oni[color:0]."
   },
   {
    "id": "D1962",
@@ -6904,7 +6904,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]にいちゃん、せっかちやなぁ",
-   "en": "[speed:04]Kid, you sure are impatient."
+   "en": "[speed:04]You sure are impatient, pal."
   },
   {
    "id": "D1963",
@@ -7032,7 +7032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…[color:6]桜都国[color:0]の[color:1]鬼児[color:0]はね[nl][nl][color:1]鬼児狩り[color:0]がまちがって[nl]一般市民を傷つけてしまわないように[nl]みな異形なの",
-   "en": "...In [color:6]Oto Country[color:0], the [color:1]Oni[color:0][nl]are all deformed, you see.[nl][nl]So if [color:1]Oni Hunters[color:0] mess up,[nl]they won't hurt civilians."
+   "en": "...In [color:6]Oto Country[color:0], all [color:1]Oni[color:0] have[nl]monstrous forms, you see.[nl][nl]So [color:1]Oni Hunters[color:0] won't hurt[nl]civilians by mistake."
   },
   {
    "id": "D1979",
@@ -7184,7 +7184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "私との[color:4]カードバトル[color:0]に勝った[nl]有能な[color:1]鬼児狩りさんたち[color:0]に[nl][nl]プレゼントをあげるわ",
-   "en": "As a gift for beating me in a[nl][color:4]card battle[color:0], my capable[nl][nl][color:1]Oni Hunters-san[color:0],[nl]here is a present for you."
+   "en": "Here's a gift for beating me in a[nl][color:4]card battle[color:0], my capable[nl][nl][color:1]Oni Hunters-san[color:0]."
   },
   {
    "id": "D1998",
@@ -7320,7 +7320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "もしかすると、[wait:10]この国の[color:1]鬼児[color:0]って[nl][nl]管理された「狩りの標的」[nl]みたいなモノじゃないのかなぁ[nl][nl]それなら[color:6]市役所[color:0]が[color:1]鬼児[color:0]の動向を[nl]把握しているのもわかるしー",
-   "en": "Maybe [wait:10]the [color:1]Oni[color:0] in this country[nl]are something like...[nl][nl]controlled 'hunting targets'?[nl]Then it's no surprise that[nl][nl][color:6]City Hall[color:0] tracks the [color:1]Oni[color:0]'[nl]movements~"
+   "en": "Maybe [wait:10]the [color:1]Oni[color:0] in this country[nl]are something like...[nl][nl]controlled \"hunting targets\"?[nl]Then it's no surprise that[nl][nl][color:6]City Hall[color:0] keeps track of[nl]the [color:1]Oni[color:0]~"
   },
   {
    "id": "D2015",
@@ -7328,7 +7328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だが[wait:10]、[color:1]鬼児狩りたち[color:0]が[nl]言ってたじゃねぇか？[nl][nl]最近、[color:1]鬼児ども[color:0]の[nl]動きがおかしいって……",
-   "en": "But [wait:10]the [color:1]Oni Hunters[color:0] said[nl]it themselves, didn't they?[nl][nl]That lately the [color:1]Oni[color:0]' movements[nl]have been acting strange..."
+   "en": "But [wait:10]the [color:1]Oni Hunters[color:0] said[nl]it themselves, didn't they?[nl][nl]That lately the [color:1]Oni[color:0] have been[nl]acting strange..."
   },
   {
    "id": "D2016",
@@ -7696,7 +7696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]君なんて呼ばれたら[nl]ゾワゾワするっつーの！[nl][nl]名前で呼べよ[nl][wait:20]このあいだ名乗ったろ、[wait:10]ちゃんと！",
-   "en": "[speed:03]Don't call me 'you'![nl]It gives me the creeps![nl][nl]Call me by my name![nl][wait:20]I gave you my name before,[wait:10] okay?"
+   "en": "[speed:03]Quit being so formal![nl]It gives me the creeps![nl][nl]Call me by my name![nl][wait:20]I gave you my name before,[wait:10] okay?"
   },
   {
    "id": "D2062",
@@ -7728,7 +7728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]龍王[color:0]も剣で戦うんだな",
-   "en": "[color:3]Ryuoh[color:0] fights with a sword too."
+   "en": "You use a sword too, [color:3]Ryuoh[color:0]."
   },
   {
    "id": "D2066",
@@ -7744,7 +7744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]護刃[color:0]みたいな銃や[nl][wait:10][color:3]蘇摩[color:0]や[color:3]草蕪[color:0]みたいな武器もいいけど[nl][nl]俺は倒した相手の強さを[nl][wait:10]剣を通じてこの手に感じたいんだ",
-   "en": "Weapons like [color:3]Yuzuriha[color:0]'s gun or[nl][wait:10]what [color:3]Soma[color:0] and [color:3]Kusanagi[color:0] use, too,[nl][nl]but I want to feel the strength[nl][wait:10]of those I beat, sword in hand."
+   "en": "Weapons like [color:3]Yuzuriha[color:0]'s gun or[nl][wait:10][color:3]Soma[color:0] and [color:3]Kusanagi[color:0]'s are fine,[nl][nl]but I want to feel the strength[nl][wait:10]of those I beat, sword in hand."
   },
   {
    "id": "D2068",
@@ -7936,7 +7936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]君たちも段階が上になると[nl][wait:10]なかなか制御が難しい……[nl][nl]御するには特別な力がいる……",
-   "en": "[speed:05]Once you reach higher stages,[nl][wait:10]they get pretty hard to control...[nl][nl]You need special power for that..."
+   "en": "[speed:05]Even higher-rank ones like you[nl][wait:10]are pretty hard to control...[nl][nl]Taming you takes special power..."
   },
   {
    "id": "D2092",
@@ -7960,7 +7960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]小狼くん[color:0]、遅いな…",
-   "en": "[speed:04][color:3]Syaoran-kun[color:0], you're late..."
+   "en": "[speed:04][color:3]Syaoran-kun[color:0] sure is late..."
   },
   {
    "id": "D2095",
@@ -7984,7 +7984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]今日はチョコケーキにしようかな[nl][wait:10]それともシフォンケーキかなぁ♪[nl][nl]ねえ、[wait:10]どっちがいいと思う？",
-   "en": "[speed:04]Maybe chocolate cake today...[nl][wait:10]or maybe chiffon cake?![nl][nl]Hey, [wait:10]which do you think is better?"
+   "en": "[speed:04]Maybe chocolate cake today...[nl][wait:10]or maybe chiffon cake~?[nl][nl]Hey, [wait:10]which do you think is better?"
   },
   {
    "id": "D2098",
@@ -8184,7 +8184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8][color:1]ハの段階の鬼児[color:0]が[fx8][nl][fx8]なぜこんなに強いんだよ！[fx8]",
-   "en": "[speed:03][fx8]It's a [color:1]Rank H Oni[color:0]...[fx8][nl][fx8]Why is it this strong!?[fx8]"
+   "en": "[speed:03][fx8]It's a [color:1]Rank Ha Oni[color:0]...[fx8][nl][fx8]Why is it this strong!?[fx8]"
   },
   {
    "id": "D2123",
@@ -8776,7 +8776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺は、[wait:10]一刻も早く[color:1]イの一段階の鬼児[color:0]を倒すべきだと思う",
-   "en": "I think[wait:10] we should crush the[nl][color:1]Rank I-1 Oni[color:0] as fast as we can."
+   "en": "I think[wait:10] we should crush the[nl][color:1]I-1 Oni[color:0] as fast as we can."
   },
   {
    "id": "D2197",

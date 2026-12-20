@@ -5336,7 +5336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…ということは[nl][wait:10]一番強いのは[color:1]「イの一」段階[color:0]",
-   "en": "...So that means[nl][wait:10]the strongest is [color:1]\"I stage one\"[color:0]."
+   "en": "...So that means[nl][wait:10]the strongest is [color:1]\"I-1\"[color:0]."
   },
   {
    "id": "D0667",
@@ -5344,7 +5344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]そう！[nl][nl][speed:04][color:1]鬼児狩り[color:0]はみんな[nl][wait:10]その[color:1]「イの一」段階の鬼児[color:0]を倒すため[nl]日々がんばってるんです！",
-   "en": "[speed:03]Yes![nl][nl][speed:04][color:1]Oni Hunters[color:0] all work[nl]hard every day to defeat[nl][nl][wait:10]that [color:1]\"I stage one\"[nl]Oni[color:0]!"
+   "en": "[speed:03]Yes![nl][nl][speed:04][color:1]Oni Hunters[color:0] all work[nl]hard every day to defeat[nl][nl][wait:10]that [color:1]\"I-1\"[nl]Oni[color:0]!"
   },
   {
    "id": "D0668",

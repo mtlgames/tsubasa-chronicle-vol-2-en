@@ -376,7 +376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]しるか！[fx8]",
-   "en": "[fx8]Like I'd know![fx8]"
+   "en": "[fx8]Like I care![fx8]"
   },
   {
    "id": "D3347",
@@ -504,7 +504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わかりました[nl][wait:20]お弁当を届けてきますね",
-   "en": "Understood.[nl][wait:20]I'll go deliver their lunch."
+   "en": "Okay![nl][wait:20]I'll go deliver their lunch."
   },
   {
    "id": "D3363",
@@ -744,7 +744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ああ[nl][wait:20]安物だったからな[nl][nl]この国に[nl]良い[color:6]武器屋[color:0]あればいいんだが",
-   "en": "Yeah.[nl][wait:20]It was a cheap one.[nl][nl]If only this country had a[nl]good [color:6]weapon shop[color:0]."
+   "en": "Yeah.[nl][wait:20]It was a cheap one.[nl][nl]Hope this country has a[nl]good [color:6]weapon shop[color:0]."
   },
   {
    "id": "D3393",
@@ -832,7 +832,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]銀竜[color:0]さえあれば[nl]他の剣は必要ねぇんだがな",
-   "en": "[color:1]Silver Dragon[color:0] is all I need.[nl]I wouldn't need any other sword."
+   "en": "If I just had [color:1]Ginryu[color:0],[nl]I wouldn't need another sword."
   },
   {
    "id": "D3404",
@@ -1112,7 +1112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][wait:20][color:3]黒網さん[color:0]に教えてもらいます",
-   "en": "Yes.[wait:20] I'm learning from[nl][color:3]Kuroami-san[color:0]."
+   "en": "Yes.[wait:20] I'm learning from[nl][color:3]Kurogane-san[color:0]."
   },
   {
    "id": "D3439",
@@ -1192,7 +1192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]姫たちは買い物に[nl]出かけてるみたいですね",
-   "en": "[speed:04]Looks like the princesses went[nl]out shopping."
+   "en": "[speed:04]Looks like the princess and[nl]the others went shopping."
   },
   {
    "id": "D3449",
@@ -1768,7 +1768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]桜並木[color:0]へ行くぞ",
-   "en": "[color:6]Sakura Row[color:0], here we come."
+   "en": "We're heading to [color:6]Sakura Row[color:0]."
   },
   {
    "id": "D3521",
@@ -1968,7 +1968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]情報を教えてくれる人って[nl]どんな人だろうねー",
-   "en": "[speed:04]I wonder who this informant[nl]turns out to be~"
+   "en": "[speed:04]I wonder what kind of person[nl]our informant is~"
   },
   {
    "id": "D3546",
@@ -2160,7 +2160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]早く[color:6]情報屋[color:0]へ行くぞ",
-   "en": "[speed:04]Hurry, let's go to the[color:6]informant[color:0]."
+   "en": "[speed:04]Hurry, let's go to the [color:6]informant[color:0]."
   },
   {
    "id": "D3570",
@@ -2432,7 +2432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…しっかりやれよ",
-   "en": "...Don't slack off."
+   "en": "...Give it everything you've got."
   },
   {
    "id": "D3604",
@@ -2784,7 +2784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]本当か！[nl][wait:20]何かわかったら教えてくれ！[nl][nl]俺たちも[color:1]イの一の鬼児[color:0]の情報を[nl]聞いたら報告する！",
-   "en": "[speed:03]Really![nl][wait:20]Tell me if you find anything![nl][nl]We'll report back if we hear[nl]about a top-class [color:1]Oni[color:0]!"
+   "en": "[speed:03]Really!?[nl][wait:20]Tell me if you find anything![nl][nl]We'll report back if we hear[nl]about an [color:1]I-1 Oni[color:0]!"
   },
   {
    "id": "D3648",
@@ -3496,7 +3496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]黒網[color:0]、ほめられないからって[nl]いじけてるんだー",
-   "en": "[color:3]Kuroami[color:0]'s sulking because[nl]he didn't get any praise~"
+   "en": "[color:3]Kurogane[color:0]'s sulking because[nl]he didn't get any praise~"
   },
   {
    "id": "D3737",
@@ -3512,7 +3512,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]きゃ〜[fx8]",
-   "en": "[fx8]Kyaa~[fx8]"
+   "en": "[fx8]Eek~[fx8]"
   },
   {
    "id": "D3739",
@@ -4304,7 +4304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]黒網さんたち[color:0]の体が消えている…[nl][wait:20]現実世界にもどってきたからか",
-   "en": "[speed:04][color:3]Kuroami-san[color:0]'s group is fading...[nl][wait:20]Are we back in the real world?"
+   "en": "[speed:04][color:3]Kurogane-san[color:0] and the others[nl]are disappearing...[nl][nl][wait:20]Is it because we're back in[nl]the real world?"
   },
   {
    "id": "D3838",
@@ -4928,7 +4928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "本当にいいのね？[nl][flag6]対価を差し出す[state:00][nl][flag7]それでもやめる[state:02]",
-   "en": "Are you sure?[nl][flag6]Pay the price[state:00][nl][flag7]Forget it[state:02]"
+   "en": "Are you sure?[nl][flag6]Pay the price[state:00][nl][flag7]Still decline[state:02]"
   },
   {
    "id": "D3916",
@@ -5016,7 +5016,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx16]くぅ〜[fx16]",
-   "en": "[speed:04][fx16]Kuu~[fx16]"
+   "en": "[speed:04][fx16]Argh~[fx16]"
   },
   {
    "id": "D3927",
@@ -7272,7 +7272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……[color:3]黒網[color:0]だ",
-   "en": "...The name's [color:3]Kuroami[color:0]."
+   "en": "...The name's [color:3]Kurogane[color:0]."
   },
   {
    "id": "D4209",
@@ -8440,7 +8440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]黒網[color:0]だ",
-   "en": "[color:3]Kuroami[color:0]."
+   "en": "[color:3]Kurogane[color:0]."
   },
   {
    "id": "D4355",

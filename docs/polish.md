@@ -97,3 +97,88 @@ Minor review findings, deferred to one polish pass (translation.md). Tick each [
 - [ ] D1827 - "asked me to tell you" narrows the request to Kurogane, whereas D1853 shows Fai asked both of them. Suggest: `[speed:04][color:3]Fai-san[color:0] asked us to pick up[nl]flour on the way back...`
 - [ ] D1853 - Calque "bring it properly~". Suggest: `Right.[nl][wait:20]All that's left is the flour.[nl][nl]I wonder if [color:3]the puppies[color:0] will[nl]actually remember to buy it~`
 - [ ] D1885 - `二人とも` addresses Sakura and Mokona ("you two") rather than "we're both". Suggest: `Well then, you two, we're off.`
+- [ ] D1888 - `[wait:10]` placed at the very end after the period and "him" omitted (`serve something tasty`). Suggest: `Once [color:3]Syaoran-kun[color:0] is back,[nl][wait:10]let's make him [wait:10]something tasty.`
+- [ ] D1891 - Slightly choppy relative clause split. Suggest: `So this is the spot where[nl][wait:20]an [color:1]Oni Hunter[color:0] vanished, huh.`
+- [ ] D1914 - Repeats `Maybe` and `info` across the page break instead of carrying one clean clause. Suggest: `Maybe this [color:1]trial[color:0] is meant to[nl]give info on the [color:1]Oni[color:0]...[nl][nl]the [color:1]Oni[color:0] that [color:1]Oni Hunters[color:0][nl]are looking for, don't you think?`
+- [ ] D1929 - `bartender-san` attaches `-san` to an occupation, and `this shop` is slightly off for a bar. Suggest: `What a lovely place you have[nl]here, [wait:20]Miss Bartender.`
+- [ ] D1933 - `Do keep coming back to us.` is too stiff for Caldina's breezy Kansai bartender banter. Suggest: `Be sure to drop by again, yeah?[nl][nl]So, what can I get you?`
+- [ ] D1939 - Repeats `easy` twice (`that easy` / `ain't easy`). Suggest: `They're here, but I ain't[nl]giving that up for free.[nl][nl]Info doesn't come cheap here.`
+- [ ] D1940 - Trailing space after `Then, ` before `[nl]`, and `So strict~` is slightly literal for `きびしーなー`. Suggest: `Tough crowd~[nl][nl]Then,[nl]how do we get you to tell us?`
+- [ ] D1953 - Imperative `かなえて` ("grant/make come true") rendered awkwardly as `, come true` with `[wait:75]` before the comma. Suggest: `[wait:28]Grant a[wait:40] white[wait:60] flower's[wait:75] dream`
+- [ ] D1957 - Past `待ってた` shifted to present-perfect continuous `I've been waiting` (implies still waiting now). Suggest: `[speed:05]I waited for so long...[nl][nl]...for someone[nl][wait:20]to take me away...`
+- [ ] D1959 - `I'd get hated again` is a stiff passive calque. Suggest: `If I say stuff like that,[nl][wait:10]just like the other day,[nl][nl]you'll hate me again, huh.`
+- [ ] D1969 - `my shop` is slightly off for a lounge/bar. Suggest: `Yes.[nl][wait:10]This is my bar.[nl][nl]So you want to hear about the[nl][color:1]new Oni[color:0] I saw.`
+- [ ] D1990 - Stray comma between subject and verb (`The new Oni, has`), and phrasing (`strange, strong power`) differs from Fai's direct quote of it in D2018 (`'eerie, strong power'`). Suggest: `The [color:1]new Oni[color:0][wait:10] holds some[nl]eerie, strong power...[nl][nl]That's what I believe.`
+- [ ] D2008 - Missing space after comma (`importantly,[color:3]Kuro-sama[color:0]`) and missing punctuation after `Kuro-sama`. Suggest: `Oh, more importantly, [color:3]Kuro-sama[color:0],[nl][wait:10][color:3]Oriha-san[color:0][wait:10] said something odd.`
+- [ ] D2018 - Uses single quotes `'...'` instead of `"..."` for `「」` (same in D2066, D2291, D2343). Suggest: `So the "eerie, strong power"[nl]the [color:1]new Oni[color:0] is said to have...`
+- [ ] D2027 - Literal calque `We'll come play again~` for adult men leaving a bar. Suggest: `Yeah.[nl][wait:10]We'll drop by again~`
+- [ ] D2066 - Clunky `really 'fighting' the most` plus single quotes for `「」`. Suggest: `This makes me feel like I'm[nl]really "fighting", you know?`
+- [ ] D2073 - Splits one clause into two repetitive sentences (`many wonders` / `many mysterious things`). Suggest: `Even if I find something I never[nl]knew about before,[nl][nl]there are still so many wonders[nl]out there,[nl][nl]things I've never seen or heard[color:0].[nl][nl]Even if it's little by little,[nl][wait:10]being able to learn of them[nl][nl]makes me really happy...`
+- [ ] D2098 - Yuzuriha is spotting Sakura, so `What's that...!` sounds odd for a person. Suggest: `Wait, is that...!`
+- [ ] D2161 - Reads slightly broken (`had a dream / Mekyo! / like that!`). Suggest: `[color:3]Mokona[color:0] had a dream[nl]that went...[nl][nl][wait:10][fx8]Mekyo![fx8][nl][wait:20]Just like that!`
+- [ ] D2162 - Ends with a period instead of `...` when trailing into D2163. Suggest: `...So that means...`
+- [ ] D2168 - One-word orphan line `out,`. Suggest: `When I came to visit,[nl][nl]I saw [color:3]Tiny Kitty-san[color:0][nl]heading out,[nl][nl]and something seemed off,[wait:10] so I[nl]followed her out of worry.[nl][nl]Then I found [color:3]Tiny Puppy-san[color:0] and[nl][color:3]Ryuoh[color:0] there...`
+- [ ] D2190 - `that I just ran` omits Syaoran (both fled together in D2143) and drops `けど` ("But"). Suggest: `[speed:04]No, [wait:10]it had so many [color:1]Oni[color:0] with it[nl][wait:10]that we just ran.[nl][nl]But [wait:10]even without fighting...`
+- [ ] D2205 - Lowercase `as` right after a period (`new Oni.[nl][nl][wait:10]as before`). Suggest: `A wrong call here could cost us[nl]our lives.[nl][nl]Also, [color:6]City Hall[color:0] hasn't said[nl]anything, so [wait:10]forget the [color:1]new Oni[color:0].[nl][nl][wait:10]As before, we should focus[nl]on defeating the [color:1]I-1 Oni[color:0],[nl][nl]and make that our final goal,[nl][wait:10]I think.`
+- [ ] D2227 - One-word orphan page `world...?`. Suggest: `...I met him in [color:6]Clow Country[color:0].[nl]Why is [color:3]Seishiro-san[color:0] here...?[nl][nl]It can't be someone who just[nl]looks like him...[nl][nl]That time...[nl][wait:30]he definitely called my name.`
+- [ ] D2291 - One-word orphan line `'path'.` and single quotes for `「」`. Suggest: `Her side's interference is[nl]limited too.[nl][nl]Even if something beyond[nl]our predictions happens,[nl][nl]that too is part of the "path".`
+- [ ] D2298 - `from below` is literal; `from downstairs` is much more natural. Suggest: `Sorry.[nl][wait:10]You could've called downstairs.`
+- [ ] D2343 - Awkward comma after `was,` and single quotes for `「」`. Suggest: `The final advice was[nl][color:1]"You'll get info on Oni"[color:0].`
+- [ ] D2406 - Stiff calque (`Very well, please.`) for accepting a card battle. Suggest: `All right, let's begin.`
+- [ ] D2418 - Stiff calque (`Yes, please. Likewise.`). Suggest: `Yes, I look forward to it.`
+- [ ] D2435 - Missing space after ellipsis (`Legendary...hero...`). Suggest: `Legendary...[wait:30] hero...`
+- [ ] D2445 - Adds `them all` where JP refers to clearing this trial. Suggest: `[color:6]Jade Country[color:0], huh...[nl][nl]If you didn't vanish like those[nl]victims, you must've cleared it.`
+- [ ] D2465 - Drops `ぜってぇー` emphasis, softening Kurogane slightly. Suggest: `[speed:03][fx8]Not that again![fx8][nl][wait:20][fx8]You know damn well, don't you!?[fx8]`
+- [ ] D2495 - Repeats `So what?` identically right after D2493 (`それがどうした`). Suggest: `What's your point?`
+- [ ] D2524 - `Kurogane-san... stay close...` reads slightly like addressing him rather than Syaoran reminding himself not to lose him. Suggest: `(Stray a bit and I'll lose him.[nl][wait:20]Don't lose [fx4][color:3]Kur[fx4]ogane-san[color:0]...)[nl][nl](Like when I walked blindfolded,[nl][fx4] s[fx4]ense their presence...)[nl][nl](So I can react even if I can't[nl]see...)`
+- [ ] D2536 - Drops rough plural edge of `ども`, slightly flat for Kurogane. Suggest: `[fx8]Bring it on,[nl][wait:20]you [color:1]Oni[color:0]![fx8]`
+- [ ] D2578 - Redundant `Before that` + `first`. Suggest: `[speed:04]Before that,[wait:10] we ought to move.[nl][wait:10]Our guests are near death.`
+- [ ] D2579 - Simple present `Sumomo moves!` reads awkwardly. Suggest: `[speed:03][fx8]Yep![fx8][nl][wait:20][color:3]Sumomo[color:0]'s moving!`
+- [ ] D2583 - Simple present `Sumomo dances~` reads awkwardly. Suggest: `[color:3]Sumomo[color:0][nl][wait:10]is bored, so Sumomo'll dance~`
+- [ ] D2585 - Splits a single noun phrase into two clunky `that you...` clauses. Suggest: `that you are [color:1]Oni Hunters[color:0][nl]of considerable skill.`
+- [ ] D2604 - Choppy flow across page break (`is... recently, the one`). Suggest: `You are speaking of...[nl][nl]the one who recently[wait:10] appeared[nl]in this country, yes?[nl][nl]That is not the [color:1]I-no-Ichi Oni[color:0].`
+- [ ] D2629 - Literal calque `a little lonely somewhere`. Suggest: `Mokona can tell who's lonely.[nl][nl][color:3]Fai[color:0],[wait:10] [color:3]Kurogane[color:0], and[wait:10] [color:3]Syaoran[color:0][nl][wait:10]are all lonely deep down.`
+- [ ] D2636 - `Excuuuse me~.` sounds annoyed rather than Fai apologetically turning away a cafe customer. Suggest: `Sooorry~[nl][wait:20]We're a little busy right now~`
+- [ ] D2682 - One `!` sits inside `[color:3]...[color:0]`, coloring one exclamation mark differently from the other two. Suggest: `[speed:03][fx8][color:3]Fai---[color:0]!!![fx8]`
+- [ ] D2686 - Romaji scream `Kyaaaah!!` instead of natural English per style guide. Suggest: `[speed:03][fx8]Aaaah!![fx8][auto:60]`
+- [ ] D2783 - Drops `も` ("too") and flattens Mokona's playful `ちんぷんかんぷん`. Suggest: `[speed:04][color:3]Mokona[color:0]'s totally lost too!`
+- [ ] D2809 - Awkward double `Let me..., so let's...`. Suggest: `Let's head outside~[nl]I'll explain this place there.`
+- [ ] D2812 - Awkward `~,` punctuation. Suggest: `[speed:04]This isn't [color:6]Oto Country[color:0]~[nl]Or rather,[nl][nl][wait:10][speed:05]the country called [color:6]Oto Country[color:0][nl]doesn't exist in reality.`
+- [ ] D2820 - Redundant `though.` followed by `But`. Suggest: `Me too.[nl][nl]I remember arriving in[nl][color:6]Oto Country[color:0], but[nl][nl]I have no memory at all[nl]of coming here.`
+- [ ] D2830 - Romaji scream `Kya!` instead of natural English per style guide. Suggest: `[fx8]Eek![fx8]`
+- [ ] D2882 - `look` slightly softens `目` ("eyes"). Suggest: `[speed:04]I see...[nl][wait:20]Those are the eyes of a killer.`
+- [ ] D2891 - `What's that!?` sounds puzzled right before Syaoran recognizes Seishiro in D2892. Suggest: `[fx8]That's...![fx8]`
+- [ ] D2899 - Repeats `that's what's` right after D2898's `That's probably what...`. Suggest: `...is behind this anomaly, huh.`
+- [ ] D2920 - Question missing `?`. Suggest: `Everyone,[wait:10] are you all right!?`
+- [ ] D2924 - `we can meet again` has future tense despite already meeting. Suggest: `[speed:05]Thank goodness...[nl][wait:10]we could see you again...!`
+- [ ] D2949 - `Your polite speech.` is a bit stiff for Ryuoh. Suggest: `Drop the polite talk.`
+- [ ] D2999 - `Heh heh` sounds too gruff/villainous for Oriha's light chuckle. Suggest: `Hehe,[wait:10] so you found me...`
+- [ ] D3000 - Uses `?!` instead of glossary punctuation `!?`. Suggest: `Ah,[wait:10] that's the [color:1]Rank One Oni[color:0]!?`
+- [ ] D3003 - `That person...!!` is a literal calque for Sakura recognizing Oriha. Suggest: `It's her...!!`
+- [ ] D3006 - `I can finally meet you.` has slightly off tense for `会えました`. Suggest: `That's right.[nl][nl]Thanks to this,[nl][wait:10]I've finally met you.`
+- [ ] D3014 - `She came to our shop, right~?` flattens Fai's surprise (`っていうのー？`). Suggest: `[speed:04]Wait,[wait:10] she came to our shop~?`
+- [ ] D3021 - Repeats `After all` / `after all` in consecutive sentences, and `your strongest enemy` -> `the strongest enemy`. Suggest: `If you entered the [color:6]Dream Capsule[color:0][nl][wait:10]and became an [color:1]Oni Hunter[color:0],[nl][nl]you'd eventually face me,[nl]the strongest enemy.[nl][nl]After all, [color:6]Oto Country[color:0] is a[nl]game world built to work that way.`
+- [ ] D3042 - Uses single quotes `'living people'` instead of double quotes per glossary (`「」 -> "..."`). Suggest: `In the virtual game space,[nl][wait:10]there are "living people" like us[nl][nl]who take another form and play[nl]player characters, and...`
+- [ ] D3056 - Uses single quotes `'...'` instead of double quotes for `「」`. Suggest: `Then,[wait:10] "granting eternal life"--[nl]what does that mean...?`
+- [ ] D3076 - Stray comma between subject and verb (`I, am`); same comma-before-wait quirk in D3097 (`surely, grow`), D3142 (`Do you, have`), D3221 (`I'm, Sakura!`). Suggest: `[speed:04]I[wait:10] am traveling in search of[nl]that [color:1]feather[color:0].`
+- [ ] D3096 - Third-person `It suits Syaoran perfectly` spoken directly to Syaoran. Suggest: `A sword of flame...[nl][wait:20]It suits you well, [color:3]Syaoran[color:0].`
+- [ ] D3148 - `this Fairy Park` / `this Edonis Country` calques `この` before proper nouns. Suggest: `Everyone,[wait:10] please save[nl][color:6]Fairy Park[color:0]...[wait:20] No...[nl][nl]save [color:6]Edonis Country[color:0][nl]from the threat of the [color:1]Oni[color:0].`
+- [ ] D3170 - `Flame sword, bring it down!` reads like a vocative addressed to the sword. Suggest: `That flame sword--[wait:10]bring it down!`
+- [ ] D3175 - `As expected of` is a stiff calque for `さすが`. Suggest: `Whoo~[nl][wait:20]Way to go, [color:3]Syaoran-kun[color:0]!`
+- [ ] D3186 - `an existence` calques `存在`. Suggest: `When the [color:1]feather[color:0]'s power began to[nl]cause anomalies in [color:6]Oto Country[color:0],[nl][nl]there was someone giving off[nl]the same power...[nl][nl]That was [color:3]Sakura-san[color:0]--[nl][wait:10]it was you...[nl][nl]That's why, back then,[nl][wait:10]I made contact with you...`
+- [ ] D3219 - Loses the bouncy `Modoki`/`dokidoki` rhyme, and uses `Puu!` rather than style-reference's `Pu!`. Suggest: `[close:170][fx8]Mokona Modoki's[wait:03] okey-dokey![fx8][nl][wait:30][fx16]Pu![fx16]`
+- [ ] D3236 - `Have you arrived at your home?` sounds awkward asked out on the street. Suggest: `[speed:04]Have you found your house yet?`
+- [ ] D3285 - `Mokona, thump-thump!` is a bare calque. Suggest: `[color:3]Mokona[color:0]'s[fx8] heart is racing![fx8]`
+- [ ] D3288 - `...Can't be helped.` is a stiff calque that softens Kurogane's voice. Suggest: `...Fine, fine.`
+- [ ] D3343 - Missing `the` before `Hanshin Republic` (also D3352; compare D3339 `the Hanshin Republic`). Suggest: `[speed:04][color:3]Kuro-wan[color:0],[nl][wait:20]nothing from [color:6]Hanshin Republic[color:0]?` (or split page for `the [color:6]Hanshin Republic[color:0]`)
+- [ ] D3365 - `the little doggies` lumps Kurogane (the big doggy) into "little doggies". Suggest: `[speed:04]Excuse me.[nl][nl]Have you seen [color:3]Little Doggy[color:0][nl]and his friend?`
+- [ ] D3383 - Repeats `info` (`info broker's info`); also note `info broker` across D3296–D3387 shortens `information` if full terms are preferred (`informant` / `information broker`). Suggest: `For the price he charges,[nl]that [color:6]info broker[color:0]'s tips are good.`
+- [ ] D3395 - Redundant `But ... though` Suggest: `I'm not sure...[nl][wait:20]I like it, though.`
+- [ ] D3396 - Awkward Yoda-like fronting (`Nihon Country food, I want it!`) Suggest: `[speed:03][fx8]Agh![fx8][nl]I want [color:6]Nihon Country[color:0] food!`
+- [ ] D3463 - `Fai-san's group` sounds stiff compared to `Sakura-chan and the others` (D3785, D3806) Suggest: `[speed:04][color:3]Fai-san[color:0] and the others are[nl]making something tasty today!`
+- [ ] D3506 - Uses `The Sakura Row`, inconsistent with `Sakura Row` (no article) in D3515, D3520, D3525, D3529, D3531 Suggest: `[speed:04][color:6]Sakura Row[color:0] is in the[nl][color:6]South District[color:0], right?`
+- [ ] D3513 - Third-person `He's` reads oddly when only Kurogane and Fai are talking Suggest: `This guy has zero sense[nl]of urgency.`
+- [ ] D3536 - Slightly awkward modifier placement (`back blindfolded to Cat's Eye`) Suggest: `I told the kid to get back to[nl][color:6]Cat's Eye[color:0] blindfolded.`
+- [ ] D3542 - Flattens `黒わんわん` to `Kuro-wan`, losing Fai's extra playful doubling that sets up D3543 Suggest: `You remembered that well,[nl][color:3]Kuro-wan-wan[color:0].`
+- [ ] D3630 - Translates `来たって` as `staying here` and drops the `!` on a `[speed:03]` line Suggest: `[speed:03]No point in coming here!`
+- [ ] D3662 - Stiff `So here Fai-san went to` Suggest: `[speed:04]So this is where [color:3]Fai-san[color:0] went[nl]to a country of the past...`

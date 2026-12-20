@@ -5728,7 +5728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "僕は[color:1]イの一の鬼児[color:0]に会いたいんだ[nl][wait:30][color:1]イの一の鬼児[color:0]には[nl][nl]永遠の命を与えるという[nl]特殊能力があるらしい[nl][nl]まるで吸血鬼のように",
-   "en": "I want to meet the one they call[nl]the [color:1]foremost Oni-child[color:0].[wait:30][nl][nl]The [color:1]foremost Oni-child[color:0] is said[nl]to have a special power to grant[nl][nl]eternal life...[nl][nl]Just like a vampire."
+   "en": "I want to meet the one they call[nl]the [color:1]I-1 Oni[color:0].[wait:30][nl][nl]The [color:1]I-1 Oni[color:0] is said[nl]to have a special power to grant[nl][nl]eternal life...[nl][nl]Just like a vampire."
   },
   {
    "id": "D7316",
@@ -5744,7 +5744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]そうだよ……[nl][nl][color:1]イの一の鬼児[color:0]とは[nl]僕の探している二人かもしれない[nl][nl]だから僕はこの世界にやってきた……",
-   "en": "[speed:05]That's right...[nl][nl]The [color:1]foremost Oni-child[color:0] might be[nl]the two I'm searching for.[nl][nl]That's why I came to this world..."
+   "en": "[speed:05]That's right...[nl][nl]The [color:1]I-1 Oni[color:0] might be[nl]the two I'm searching for.[nl][nl]That's why I came to this world..."
   },
   {
    "id": "D7318",
@@ -6624,7 +6624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]さあ、[wait:10]出てきて下さい……[nl][wait:20]永遠の命を司る者よ……[nl][nl][speed:04][color:1]イの一[color:0]と呼ばれる[nl][wait:30][color:1]最強の鬼児[color:0]よ……！",
-   "en": "[speed:05]Now,[wait:10] come forth...[nl][wait:20]You who govern eternal life...[nl][nl][speed:04]The one called [color:1]the Foremost[color:0],[nl][wait:30]the [color:1]strongest Oni-child[color:0]...!"
+   "en": "[speed:05]Now,[wait:10] come forth...[nl][wait:20]You who govern eternal life...[nl][nl][speed:04]The one called [color:1]I-1[color:0],[nl][wait:30]the [color:1]strongest Oni[color:0]...!"
   },
   {
    "id": "D7428",
@@ -6664,7 +6664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]やっと会えましたね[nl][wait:20]あなたが[color:1]イの一の鬼児[color:0]、[wait:10]ですよね…",
-   "en": "[speed:04]At last we meet.[wait:20] You're the[nl][color:1]foremost Oni-child[color:0],[wait:10] aren't you..."
+   "en": "[speed:04]At last we meet.[wait:20] You're the[nl][color:1]I-1 Oni[color:0],[wait:10] aren't you..."
   },
   {
    "id": "D7433",
@@ -8032,7 +8032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]黒網さん[color:0]ありがとうございました",
-   "en": "[color:3]Kuroami-san[color:0], thank you so much."
+   "en": "[color:3]Kurogane-san[color:0], thank you so much."
   },
   {
    "id": "D7604",

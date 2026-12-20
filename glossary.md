@@ -81,6 +81,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 密偵 | Secret Agent | | plural Secret Agents; 密偵衆 too | Secret Scout, Spy Corps |
 | 羽根 | feather | | Sakura's memory feathers | |
 | 吸血鬼 | vampire | | | |
+| イの一 / イの二 | I-1 / I-2 | | Oni ranks (I-1 Oni = top rank); ハ rank = Rank Ha | I-no-Ichi, Rank One, foremost Oni-child |
+| 銀竜 | Ginryu | | Kurogane's sword | |
+| 黒網 | Kurogane | | game typo for 黒鋼 | Kuroami |
 | 蒼氷 | Sohi | | Kurogane's sword (Del Rey) | Souhi |
 | 志勇草薙 | Kusanagi Shiyu | | Western order | Shiyuu |
 | すぐやる課 | Do-It-Now Section | | City Hall section | Quick Action Desk |
