@@ -48,7 +48,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]エメロード姫[color:0]が[color:3]サクラちゃん[color:0]に[nl]教えてくれた[nl][nl]「誰かがずっと見ている」[nl][nl]っていうのは[nl][wait:20]どういう意味なんだろー",
-   "en": "[color:3]Princess Emeraude[color:0] told[nl][color:3]Sakura-chan[color:0] about it.[nl][nl]'Someone is always watching.'[nl][nl]What could that[nl][wait:20]mean, I wonder~"
+   "en": "[color:3]Princess Emeraude[color:0] told[nl][color:3]Sakura-chan[color:0]:[nl][nl]\"Someone is always watching.\"[nl][nl]What could that[nl][wait:20]mean, I wonder~"
   },
   {
    "id": "D0006",
@@ -128,7 +128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]干渉できる値が限られているのは[nl]なかなかもどかしいが[nl][nl]それもまた得られる力の為だと[nl]思うと楽しいものだ",
-   "en": "[speed:05]How much I can interfere is[nl]limited. It's frustrating, but[nl][nl]to think it's all for the power[nl]I stand to gain is rather fun."
+   "en": "[speed:05]It is vexing how little[nl]I am able to interfere,[nl][nl]yet thinking of the power[nl]to be gained is most amusing."
   },
   {
    "id": "D0016",
@@ -2880,7 +2880,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]きゃ〜[fx8][auto:20]",
-   "en": "[fx8]Kyaa~[fx8][auto:20]"
+   "en": "[fx8]Eeek~[fx8][auto:20]"
   },
   {
    "id": "D0360",
@@ -3168,7 +3168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いいのー",
-   "en": "That's okay~"
+   "en": "You're welcome~"
   },
   {
    "id": "D0396",
@@ -3704,7 +3704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx16]ひゅー[fx16]",
-   "en": "[fx16]Whew~[fx16]"
+   "en": "[fx16]Woo-hoo~[fx16]"
   },
   {
    "id": "D0463",
@@ -4016,7 +4016,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも薬代とか……",
-   "en": "But the medicine fee..."
+   "en": "But the cost of the medicine..."
   },
   {
    "id": "D0502",
@@ -4024,7 +4024,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "治療費の話をしてるんじゃありません[nl]僕は息子の[nl]ケガの心配をしてるんです",
-   "en": "This isn't about treatment fees.[nl]I'm worried about my son's injury."
+   "en": "I'm not talking about the cost.[nl]I'm worried that my son got hurt."
   },
   {
    "id": "D0503",
@@ -4432,7 +4432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…言っていいのか？",
-   "en": "...Should I really say it?"
+   "en": "...You sure you want me to say it?"
   },
   {
    "id": "D0554",
@@ -5168,7 +5168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]きゃ〜！[fx8]",
-   "en": "[fx8]Kyaa~![fx8]"
+   "en": "[fx8]Eeek~![fx8]"
   },
   {
    "id": "D0646",
@@ -6328,7 +6328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "きっと誰かが噂してるんだー[nl][wait:10][fx16]ひゅ〜[fx16][wait:20][fx16]ひゅ〜[fx16]",
-   "en": "Someone must be talking[nl]about you~[wait:10][fx16]Whew~[fx16][wait:20][fx16]Whew~[fx16]"
+   "en": "Someone must be talking[nl]about you~[wait:10] [fx16]Ooh~[fx16][wait:20] [fx16]Ooh~[fx16]"
   },
   {
    "id": "D0791",
@@ -7808,7 +7808,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx16]ひゅ〜[fx16][nl][wait:30][color:3]黒網[color:0]かっこいい！",
-   "en": "[fx16]Whew~[fx16][nl][wait:30][color:3]Kurogane[color:0] is cool!"
+   "en": "[fx16]Whoa~[fx16][nl][wait:30][color:3]Kurogane[color:0]'s so cool!"
   },
   {
    "id": "D0976",
@@ -8320,7 +8320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]試練[color:0]とは、特定段階以上の[nl][color:1]鬼児[color:0]を倒すと与えられるものです",
-   "en": "A [color:1]Trial[color:0] is given when you defeat[nl]an [color:1]Oni[color:0] of a certain stage[nl][nl]or higher."
+   "en": "A [color:1]Trial[color:0] is given when you defeat[nl]an [color:1]Oni[color:0] above a certain rank."
   },
   {
    "id": "D1040",
@@ -8328,7 +8328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "では、特定段階以上の[color:1]鬼児[color:0]を倒すと[nl]おれにも[color:1]試練[color:0]が与えられるのですか？",
-   "en": "Then if I defeat an [color:1]Oni[color:0][nl]of a certain stage or higher,[nl][nl]a [color:1]Trial[color:0] will be given to me too?"
+   "en": "Then if I defeat an [color:1]Oni[color:0][nl]of a certain rank or higher,[nl][nl]a [color:1]Trial[color:0] will be given to me too?"
   },
   {
    "id": "D1041",
@@ -8456,7 +8456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]何がお茶目だ！[fx8][nl][wait:20][fx8]あいつ、ぶった切ってやる！[fx8]",
-   "en": "[speed:03][fx8]Mischief-maker, my foot![fx8][nl][wait:20][fx8]I'm gonna chop him in half![fx8]"
+   "en": "[speed:03][fx8]Like hell he is![fx8][nl][wait:20][fx8]I'm gonna slice him in half![fx8]"
   },
   {
    "id": "D1057",

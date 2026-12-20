@@ -100,4 +100,5 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 ## Decisions from earlier batches
 - Nicknames (not lint-enforced): ちっこいわんこ / ちっこいにゃんこ = Little Puppy / Little Kitty; わんこ / にゃんこ = Doggy / Kitty (honorific as context allows). 気配 = presence. 対価 (Yuko's) = price. Oni ranks ハ / ロ = Rank Ha / Rank Ro, tiers Ha-5, Ho-1 (like I-1). お客さん said of Oni = visitor. 桜 the flower = sakura / cherry blossoms.
+- UI fragments drawn at fixed cell offsets (disassembly, `docs/re/text.md` §3) keep their slot layout: `U3BC4` `This      to        ?` / `U3E34` `Pick      to        .` (card name at cell 2, action at cell 6; `Which` does not fit 2 cells), shop `U0D40`+N+`U0224` = `Coins: "N"` mirroring JP 「」, battle `Coins N won!` (`U09A4`+N+`U04D4`+`U1C58`), `U075C`+`U1394` = `Mokona takes it.`. Reviewers: do not re-flag these layouts.
 - Name sweeps are applied with `tools/term_fix.py` (rules) + `batches.py fix`; add a rule when a term drifts.

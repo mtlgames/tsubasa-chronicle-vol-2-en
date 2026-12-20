@@ -1039,7 +1039,7 @@
    "box": "ui",
    "max": 38,
    "jp": "枚",
-   "en": " coins"
+   "en": "\""
   },
   {
    "id": "U0228",
@@ -2103,7 +2103,7 @@
    "box": "ui",
    "max": 38,
    "jp": "枚を",
-   "en": " earned"
+   "en": " won"
   },
   {
    "id": "U04DC",
@@ -2767,7 +2767,7 @@
    "box": "ui",
    "max": 38,
    "jp": "カード",
-   "en": "Card"
+   "en": " card"
   },
   {
    "id": "U0774",
@@ -2959,7 +2959,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ",
-   "en": ""
+   "en": "BGM"
   },
   {
    "id": "U0834",
@@ -3023,7 +3023,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ",
-   "en": ""
+   "en": "BGM"
   },
   {
    "id": "U0874",
@@ -3335,7 +3335,7 @@
    "box": "ui",
    "max": 38,
    "jp": "コイン",
-   "en": "Coins: "
+   "en": "Coins "
   },
   {
    "id": "U09AC",
@@ -3351,7 +3351,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＨＰが",
-   "en": "HP "
+   "en": "HP is "
   },
   {
    "id": "U09BC",
@@ -3751,7 +3751,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ４",
-   "en": ""
+   "en": "BGM 4"
   },
   {
    "id": "U0B60",
@@ -3767,7 +3767,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ５",
-   "en": ""
+   "en": "BGM 5"
   },
   {
    "id": "U0B78",
@@ -3775,7 +3775,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ７",
-   "en": ""
+   "en": "BGM 7"
   },
   {
    "id": "U0B84",
@@ -3783,7 +3783,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ６",
-   "en": ""
+   "en": "BGM 6"
   },
   {
    "id": "U0B90",
@@ -3855,7 +3855,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ８",
-   "en": ""
+   "en": "BGM 8"
   },
   {
    "id": "U0BFC",
@@ -4079,7 +4079,7 @@
    "box": "ui",
    "max": 38,
    "jp": "コイン「",
-   "en": "Coin \""
+   "en": "Coins: \""
   },
   {
    "id": "U0D4C",
@@ -4087,7 +4087,7 @@
    "box": "ui",
    "max": 38,
    "jp": "チェンジ",
-   "en": "Change"
+   "en": " swap in"
   },
   {
    "id": "U0D58",
@@ -4151,7 +4151,7 @@
    "box": "ui",
    "max": 38,
    "jp": "鉄壁の証",
-   "en": "Crest of Ironwall"
+   "en": "Crest of Iron Wall"
   },
   {
    "id": "U0DB8",
@@ -4167,7 +4167,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ１",
-   "en": ""
+   "en": "BGM 1"
   },
   {
    "id": "U0DD0",
@@ -4175,7 +4175,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ３",
-   "en": ""
+   "en": "BGM 3"
   },
   {
    "id": "U0DDC",
@@ -4191,7 +4191,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ９",
-   "en": ""
+   "en": "BGM 9"
   },
   {
    "id": "U0DF4",
@@ -4207,7 +4207,7 @@
    "box": "ui",
    "max": 38,
    "jp": "守護の証",
-   "en": "Crest of Guardianship"
+   "en": "Crest of Warding"
   },
   {
    "id": "U0E0C",
@@ -4359,7 +4359,7 @@
    "box": "ui",
    "max": 38,
    "jp": "さんから",
-   "en": "-san, from"
+   "en": "-san: "
   },
   {
    "id": "U0EF0",
@@ -4535,7 +4535,7 @@
    "box": "ui",
    "max": 38,
    "jp": "必殺の証",
-   "en": "Crest of Lethality"
+   "en": "Crest of Slaying"
   },
   {
    "id": "U0FF8",
@@ -4559,7 +4559,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ２",
-   "en": ""
+   "en": "BGM 2"
   },
   {
    "id": "U101C",
@@ -4567,7 +4567,7 @@
    "box": "ui",
    "max": 38,
    "jp": "レベルが",
-   "en": "Level"
+   "en": "Now Lv."
   },
   {
    "id": "U1028",
@@ -4583,7 +4583,7 @@
    "box": "ui",
    "max": 38,
    "jp": "カードが",
-   "en": "Card"
+   "en": " card"
   },
   {
    "id": "U1040",
@@ -4975,7 +4975,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ１２",
-   "en": ""
+   "en": "BGM 12"
   },
   {
    "id": "U128C",
@@ -4983,7 +4983,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ１３",
-   "en": ""
+   "en": "BGM 13"
   },
   {
    "id": "U1298",
@@ -5015,7 +5015,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ１４",
-   "en": ""
+   "en": "BGM 14"
   },
   {
    "id": "U12C8",
@@ -5159,7 +5159,7 @@
    "box": "ui",
    "max": 38,
    "jp": "にわたして",
-   "en": " to hand over"
+   "en": " takes it."
   },
   {
    "id": "U13A0",
@@ -5207,7 +5207,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ１１",
-   "en": ""
+   "en": "BGM 11"
   },
   {
    "id": "U13E8",
@@ -5295,7 +5295,7 @@
    "box": "ui",
    "max": 38,
    "jp": "しますか？",
-   "en": " -- do it?"
+   "en": "your game?"
   },
   {
    "id": "U146C",
@@ -5519,7 +5519,7 @@
    "box": "ui",
    "max": 38,
    "jp": "誉めてやる",
-   "en": "I'll give you that much."
+   "en": "I'll give you credit for that."
   },
   {
    "id": "U15BC",
@@ -5575,7 +5575,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＣＬＡＭＰ",
-   "en": ""
+   "en": "CLAMP"
   },
   {
    "id": "U1610",
@@ -5663,7 +5663,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＢＧＭ１０",
-   "en": ""
+   "en": "BGM 10"
   },
   {
    "id": "U1694",
@@ -6311,7 +6311,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ありません。",
-   "en": "There are none."
+   "en": "can trade."
   },
   {
    "id": "U1B38",
@@ -6455,7 +6455,7 @@
    "box": "ui",
    "max": 38,
    "jp": "俺は誰よりも",
-   "en": "More than anyone else..."
+   "en": "I'm gonna get stronger..."
   },
   {
    "id": "U1C58",
@@ -6463,7 +6463,7 @@
    "box": "ui",
    "max": 38,
    "jp": "手に入れた。",
-   "en": " obtained."
+   "en": "!"
   },
   {
    "id": "U1C68",
@@ -6471,7 +6471,7 @@
    "box": "ui",
    "max": 38,
    "jp": "戦い続けろ！",
-   "en": "Keep fighting!"
+   "en": "20 turns!"
   },
   {
    "id": "U1C78",
@@ -6495,7 +6495,7 @@
    "box": "ui",
    "max": 38,
    "jp": "？？？？？？",
-   "en": ""
+   "en": "??????"
   },
   {
    "id": "U1CA8",
@@ -7095,7 +7095,7 @@
    "box": "ui",
    "max": 38,
    "jp": "特殊能力無効化",
-   "en": "Nullify Special Abilities"
+   "en": "abilities sealed"
   },
   {
    "id": "U2158",
@@ -7111,7 +7111,7 @@
    "box": "ui",
    "max": 38,
    "jp": "になりました。",
-   "en": " is now in effect."
+   "en": " now!"
   },
   {
    "id": "U2178",
@@ -7119,7 +7119,7 @@
    "box": "ui",
    "max": 38,
    "jp": "成長しました。",
-   "en": " has grown."
+   "en": "has grown."
   },
   {
    "id": "U2188",
@@ -7127,7 +7127,7 @@
    "box": "ui",
    "max": 38,
    "jp": "２０ターン敵と",
-   "en": "Against the foe for 20 turns"
+   "en": "Hold out for"
   },
   {
    "id": "U2198",
@@ -7151,7 +7151,7 @@
    "box": "ui",
    "max": 38,
    "jp": "　いがらし寒月",
-   "en": " Kangetsu Igarashi"
+   "en": " Satsuki Igarashi"
   },
   {
    "id": "U21C8",
@@ -7239,7 +7239,7 @@
    "box": "ui",
    "max": 38,
    "jp": "が上書きされ、",
-   "en": " will be overwritten,"
+   "en": "save data, and"
   },
   {
    "id": "U2278",
@@ -7255,7 +7255,7 @@
    "box": "ui",
    "max": 38,
    "jp": "を押して下さい。",
-   "en": " please press it."
+   "en": "button."
   },
   {
    "id": "U22A0",
@@ -7263,7 +7263,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＳＴＡＲＴボタン",
-   "en": "The START button --"
+   "en": "press the START"
   },
   {
    "id": "U22B4",
@@ -7471,7 +7471,7 @@
    "box": "ui",
    "max": 38,
    "jp": "持っていません。",
-   "en": "You don't have any."
+   "en": "tradable cards."
   },
   {
    "id": "U24BC",
@@ -7663,7 +7663,7 @@
    "box": "ui",
    "max": 38,
    "jp": "に上がりました！",
-   "en": " reached!"
+   "en": "!"
   },
   {
    "id": "U269C",
@@ -7711,7 +7711,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今まで持っていた",
-   "en": "Everything you had"
+   "en": " all the data"
   },
   {
    "id": "U2714",
@@ -7719,7 +7719,7 @@
    "box": "ui",
    "max": 38,
    "jp": "み直してください。",
-   "en": "please review it."
+   "en": "Please reinsert it."
   },
   {
    "id": "U2728",
@@ -7727,7 +7727,7 @@
    "box": "ui",
    "max": 38,
    "jp": "を押してください。",
-   "en": " please press it."
+   "en": " - please press it."
   },
   {
    "id": "U273C",
@@ -8087,7 +8087,7 @@
    "box": "ui",
    "max": 38,
    "jp": "はじめから遊ぶ場合は",
-   "en": "When starting a new game"
+   "en": "To start a new game,"
   },
   {
    "id": "U2AC4",
@@ -8495,7 +8495,7 @@
    "box": "ui",
    "max": 38,
    "jp": "俺を本気にさせたのは",
-   "en": "The one who got me serious..."
+   "en": "You actually got me serious..."
   },
   {
    "id": "U2F8C",
@@ -8503,7 +8503,7 @@
    "box": "ui",
    "max": 38,
    "jp": "強くなりてえんだよ！",
-   "en": "I wanna get stronger!"
+   "en": "than anyone else!"
   },
   {
    "id": "U2FA4",
@@ -8855,7 +8855,7 @@
    "box": "ui",
    "max": 38,
    "jp": "レベルアップしました。",
-   "en": "Level up!"
+   "en": "leveled up!"
   },
   {
    "id": "U33C4",
@@ -9351,7 +9351,7 @@
    "box": "ui",
    "max": 38,
    "jp": "セーブしてゲームの内容を保存",
-   "en": "Save and keep your progress."
+   "en": "Do you want to save"
   },
   {
    "id": "U3A84",
@@ -9375,7 +9375,7 @@
    "box": "ui",
    "max": 38,
    "jp": "自分にトレードできるカードが",
-   "en": "Cards that can be traded to you"
+   "en": "You have no cards you"
   },
   {
    "id": "U3AE4",
@@ -9383,7 +9383,7 @@
    "box": "ui",
    "max": 38,
    "jp": "相手がトレードできるカードを",
-   "en": "Cards the other player can trade"
+   "en": "The other player has no"
   },
   {
    "id": "U3B04",
@@ -9439,7 +9439,7 @@
    "box": "ui",
    "max": 38,
    "jp": "この　　　を　　　　するのね？",
-   "en": "So you'll       this       ?"
+   "en": "This      to        ?"
   },
   {
    "id": "U3BE4",
@@ -9463,7 +9463,7 @@
    "box": "ui",
    "max": 38,
    "jp": "相手がすでに持っているカードは",
-   "en": "Cards the other player already has"
+   "en": "Cards the other player owns"
   },
   {
    "id": "U3C44",
@@ -9487,7 +9487,7 @@
    "box": "ui",
    "max": 38,
    "jp": "データがすべて消えてしまいます。",
-   "en": "All data will be erased."
+   "en": "you had so far will be erased."
   },
   {
    "id": "U3CA8",
@@ -9527,7 +9527,7 @@
    "box": "ui",
    "max": 38,
    "jp": "トレードであげることが出来ません",
-   "en": "Can't give this in a trade."
+   "en": "can't be given in a trade,"
   },
   {
    "id": "U3D5C",
@@ -9567,7 +9567,7 @@
    "box": "ui",
    "max": 38,
    "jp": "はじめから遊ぶ場合はセーブデータ",
-   "en": "When starting a new game, save data"
+   "en": "Starting a new game overwrites"
   },
   {
    "id": "U3E10",
@@ -9583,7 +9583,7 @@
    "box": "ui",
    "max": 38,
    "jp": "どの　　　に　　　　するのかしら？",
-   "en": "Which       should I       ?"
+   "en": "Pick      to        ."
   },
   {
    "id": "U3E58",
@@ -9887,7 +9887,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今はお料理の材料が無いから、[u2][u0]お手伝いできないわ。",
-   "en": "I have no ingredients now,[u2][u0]so I can't help you."
+   "en": "We have no ingredients right now,[u2][u0]so I can't help out."
   },
   {
    "id": "U454C",
@@ -12192,7 +12192,7 @@
    "box": "ui",
    "max": 38,
    "jp": "気持ちが落ち着かない日なの[u2]何をしても上手にできない[u2]感じがするかも…[u2][u2]でも、そんな時は大きく深呼吸[u2]して、[u1][u2]『絶対にだいじょうぶ』[u1][u5][u2]って、自分に言ってみて[u2][u2]きっと何とかなるはずだよ！[u2]",
-   "en": "Today is a day when you feel restless.[u2]You may feel you can't do anything[u2]well...[u2][u2]But at times like that, take a big[u2]deep breath and tell yourself,[u2][u1][u2]'It'll be just fine!'[u1][u5][u2][u2]It'll surely work out![u2]"
+   "en": "Today is a day when you feel restless.[u2]You may feel you can't do anything[u2]well...[u2][u2]But at times like that, take a big[u2]deep breath and tell yourself,[u2][u1][u2]'Everything will be all right!'[u1][u5][u2][u2]It'll surely work out![u2]"
   },
   {
    "id": "UDC88",

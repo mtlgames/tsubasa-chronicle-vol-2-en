@@ -248,7 +248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "残念、負けちゃったよ",
-   "en": "Too bad, I lost~"
+   "en": "Too bad, I lost."
   },
   {
    "id": "D6631",
@@ -1064,7 +1064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こりゃ袴だ",
-   "en": "Those are hakama."
+   "en": "These are hakama."
   },
   {
    "id": "D6733",
@@ -1872,7 +1872,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]てっめー！[nl][wait:10]待てー！！[fx8]",
-   "en": "[fx8]You bastard![nl][wait:10]Wait up!![fx8]"
+   "en": "[fx8]You bastard![nl][wait:10]Get back here!![fx8]"
   },
   {
    "id": "D6834",
@@ -2392,7 +2392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]羽根[color:0]を取りもどすたびに[nl][color:3]サクラちゃん[color:0]が記憶を取りもどして",
-   "en": "Every time the [color:1]feather[color:0] returns,[nl][color:3]Sakura-chan[color:0] regains her memories,"
+   "en": "Every time she gets a [color:1]feather[color:0],[nl][color:3]Sakura-chan[color:0] regains memories,"
   },
   {
    "id": "D6899",
@@ -2416,7 +2416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それでも「やる」って決めたことは[nl]「やる」んでしょう[nl][nl]彼は……",
-   "en": "Still, what he's decided to do,[nl]he'll do it, right?[nl][nl]That's him..."
+   "en": "Still, once he decides to do[nl]something, he'll see it through.[nl][nl]That's just who he is..."
   },
   {
    "id": "D6902",
@@ -2944,7 +2944,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺ァ、[wait:10]倒そうとして[nl]向かってくるやつは[wait:20]やる[nl][nl]生涯、[wait:10]守ると決めたものを[nl]奪おうとするやつも[wait:20]やる[nl][nl]今までどれほど倒してきたかも[nl]覚えてねぇからな[nl][nl]キレイ事なんざ言う気もねぇ",
-   "en": "Me,[wait:10] I'll take out any guy[nl]who comes at me[wait:20] to take me down.[nl][nl]And anyone who tries to take[nl]what I swore[wait:10] to guard for life,[nl][nl][wait:20]I'll take them out too.[nl][nl]I don't even remember how many[nl]I've cut down so far.[nl][nl]I won't spout pretty words."
+   "en": "Me,[wait:10] I'll cut down anyone[nl]who comes[wait:20] to kill me.[nl][nl]Anyone who tries to steal[nl]what I swore[wait:10] to guard for life[wait:20]--[nl][nl]I'll finish them too.[nl][nl]I've lost count of how many[nl]I've put down by now.[nl][nl]I won't spout pretty words."
   },
   {
    "id": "D6968",
@@ -2952,7 +2952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だがな……[nl][nl]まだ命数つきてねぇのに[nl][wait:10]自分から生きようとしねぇやつが[nl][nl][speed:03]この世で一番嫌ぇなんだよ",
-   "en": "But you know...[nl][nl]someone whose time isn't up[nl]yet, [wait:10]who won't even try to[nl][nl][speed:03]live, is the kind of person I[nl]hate most in this world."
+   "en": "But you know...[nl][nl]someone whose time isn't up,[nl][wait:10]who won't even try to live...[nl][nl][speed:03]that's the kind of guy I hate[nl]most in this world."
   },
   {
    "id": "D6969",
@@ -3432,7 +3432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あう……",
-   "en": "[speed:04]Aww..."
+   "en": "[speed:04]Ugh..."
   },
   {
    "id": "D7029",
@@ -3768,7 +3768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ねえ、[wait:90]連れて[wait:65]行っ[wait:45]て[wait:02][auto:60]",
-   "en": "Hey,[wait:90] take[wait:65] me[wait:45] along[wait:02][auto:60]"
+   "en": "Hey,[wait:90] take[wait:65] me[wait:45] away[wait:02][auto:60]"
   },
   {
    "id": "D7071",
@@ -3840,7 +3840,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]終わったぞ[nl][wait:20][color:1]新種の鬼児[color:0]の話を聞かせろ",
-   "en": "[speed:03]Done.[nl][wait:20]Tell us of the [color:1]new type of Oni[color:0]."
+   "en": "[speed:03]It's over.[wait:20] Tell us[nl]about this [color:1]new type of Oni[color:0]."
   },
   {
    "id": "D7080",
@@ -4208,7 +4208,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…どうして[color:6]クロウ国[color:0]で出会った[nl][color:3]星史郎さん[color:0]が異世界にいるんだ…[nl][nl]似てる人じゃない…[nl][nl]あの時…[nl][wait:30]たしかにおれの名前を呼んだ",
-   "en": "...Why is the one I met in[nl][color:6]Clow Country[color:0], [color:3]Seishiro-san[color:0],[nl][nl]here in another world...?[nl][nl]It's not just a lookalike...[nl][nl]Back then...[nl][wait:30]he really called my name."
+   "en": "...Why is the one I met in[nl][color:6]Clow Country[color:0], [color:3]Seishiro-san[color:0],[nl][nl]here in another world...?[nl][nl]It's not just a lookalike...[nl][nl]Just then...[nl][wait:30]he definitely called my name."
   },
   {
    "id": "D7126",
@@ -5072,7 +5072,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼[color:0]も[color:3]サクラ[color:0]も[color:3]黒網[color:0]も、[wait:10][fx8]みーんな！[fx8]",
-   "en": "[color:3]Syaoran[color:0], [color:3]Sakura[color:0], [color:3]Kurogane[color:0]--[nl][wait:10][fx8]everyone![fx8]"
+   "en": "Not [color:3]Syaoran[color:0], [color:3]Sakura[color:0], [color:3]Kurogane[color:0]--[nl][wait:10][fx8]not a single one![fx8]"
   },
   {
    "id": "D7234",
@@ -7424,7 +7424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]お前も教えてくれ、[wait:10]本当の名前！",
-   "en": "[speed:03]Tell me your real name too,[wait:10] okay?"
+   "en": "[speed:03]Tell me yours too,[wait:10][nl]your real name!"
   },
   {
    "id": "D7528",
@@ -7624,7 +7624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]ＳＥＴ！[fx8][nl][nl][fx8]ＧＯ！[fx8]",
-   "en": ""
+   "en": "[fx8]SET![fx8][nl][nl][fx8]GO![fx8]"
   },
   {
    "id": "D7553",

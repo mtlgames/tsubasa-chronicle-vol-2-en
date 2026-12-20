@@ -440,7 +440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あの子のところへ行こう",
-   "en": "[speed:04]Let's go to that girl's place."
+   "en": "[speed:04]I should go see that girl."
   },
   {
    "id": "D5555",
@@ -688,7 +688,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]今は[color:3]カイル先生[color:0]の所へ行こう",
-   "en": "[speed:03]Let's go to [color:3]Kyle-sensei[color:0]'s[nl]place for now."
+   "en": "[speed:03]I should go see [color:3]Kyle-sensei[color:0][nl]for now."
   },
   {
    "id": "D5586",
@@ -1032,7 +1032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺ァ、[color:6]桜ヶ池[color:0]だったな",
-   "en": "Mine was [color:6]Sakura Pond[color:0]."
+   "en": "I was at [color:6]Sakura Pond[color:0]."
   },
   {
    "id": "D5629",
@@ -1040,7 +1040,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "オレは[color:6]桜並木[color:0]だよ",
-   "en": "Mine was [color:6]Sakura Avenue[color:0]."
+   "en": "I was on [color:6]Sakura Avenue[color:0]~"
   },
   {
    "id": "D5630",
@@ -1048,7 +1048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おれは[color:6]駅前広場[color:0]です",
-   "en": "Mine was the [color:6]Station Plaza[color:0]."
+   "en": "I was at the [color:6]Station Plaza[color:0]."
   },
   {
    "id": "D5631",
@@ -1816,7 +1816,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたたちがどれだけ[nl]強くなっているか、楽しみだわ[nl][nl]それじゃ、始めましょうか？[nl][wait:20]勇敢な[color:1]鬼児狩りさんたち[color:0]",
-   "en": "I can't wait to see how[nl]much stronger you've become.[nl][nl]Shall we begin?[nl][wait:20]Brave [color:1]Oni Hunters-san[color:0]."
+   "en": "I can't wait to see how[nl]much stronger you've become.[nl][nl]Shall we begin?[nl][wait:20]Brave [color:1]Oni Hunters[color:0]."
   },
   {
    "id": "D5727",
@@ -3960,7 +3960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うん[nl][wait:20]またお願いするよ",
-   "en": "Yeah.[nl][wait:20]We'll take you on again."
+   "en": "Yeah.[nl][wait:20]Let's do it again sometime."
   },
   {
    "id": "D5995",
@@ -5096,7 +5096,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…じゃましたな",
-   "en": "...Sorry to intrude."
+   "en": "......Later."
   },
   {
    "id": "D6137",
@@ -5328,7 +5328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ああ、じゃましたな",
-   "en": "Yeah, sorry to intrude."
+   "en": "Yeah, later."
   },
   {
    "id": "D6166",
@@ -5384,7 +5384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "じゃましたな",
-   "en": "Sorry to intrude."
+   "en": "Later."
   },
   {
    "id": "D6173",
@@ -5480,7 +5480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "じゃましたな",
-   "en": "Sorry to intrude."
+   "en": "Later."
   },
   {
    "id": "D6185",
@@ -5544,7 +5544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "じゃましたな",
-   "en": "Sorry to intrude."
+   "en": "Later."
   },
   {
    "id": "D6193",
@@ -5856,7 +5856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "じゃましたな",
-   "en": "Sorry to intrude."
+   "en": "Later."
   },
   {
    "id": "D6232",

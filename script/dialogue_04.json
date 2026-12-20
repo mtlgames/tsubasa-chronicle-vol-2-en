@@ -528,7 +528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]すいません[nl][nl][color:3]ちっこいわんこさんたち[color:0]を[nl]見ませんでしたか？",
-   "en": "[speed:04]Excuse me.[nl][nl]Have you seen [color:3]the little doggies[color:0][nl]around here?"
+   "en": "[speed:04]Excuse me.[nl][nl]Have you seen [color:3]Little Puppy-san[color:0][nl]and the others around here?"
   },
   {
    "id": "D3366",
@@ -1080,7 +1080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx8][color:3]わんこさんたちー[color:0]！[fx8]",
-   "en": "[speed:04][fx8][color:3]Doggy people[color:0]![fx8]"
+   "en": "[speed:04][fx8][color:3]Doggy-san and co.[color:0]![fx8]"
   },
   {
    "id": "D3435",
@@ -1104,7 +1104,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]ちっこいわんこさん[color:0][nl]剣を始めるんですね",
-   "en": "[speed:04][color:3]Little doggy[color:0]'s starting sword[nl]training, I see!"
+   "en": "[speed:04][color:3]Little Puppy-san[color:0]'s starting[nl]sword training, I see!"
   },
   {
    "id": "D3438",
@@ -1120,7 +1120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]そっか！[nl][nl][color:3]おっきいワンコさん[color:0]は[nl]剣の達人でしたね！",
-   "en": "[speed:03]I see![nl][nl][color:3]Big doggy[color:0] is a sword[nl]master, isn't he!"
+   "en": "[speed:03]Oh, right![nl][nl][color:3]Big Puppy-san[color:0] is a[nl]sword master, isn't he!"
   },
   {
    "id": "D3440",
@@ -1264,7 +1264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]わんこさんたち[color:0]、おはようございます",
-   "en": "[speed:04][color:3]Doggy people[color:0], good morning."
+   "en": "[speed:04][color:3]Doggy-san and co.[color:0],[nl]good morning."
   },
   {
    "id": "D3458",
@@ -1520,7 +1520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]にゃんこさんたち[color:0]、お買い物ですか？",
-   "en": "[speed:04][color:3]Kitty folks[color:0], out shopping?"
+   "en": "[speed:04][color:3]Kitty-san and co.[color:0], out shopping?"
   },
   {
    "id": "D3490",
@@ -1712,7 +1712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "緊張感のねぇやろうだぜ",
-   "en": "He's got no sense of urgency."
+   "en": "This guy's got zero[nl]sense of urgency."
   },
   {
    "id": "D3514",
@@ -2504,7 +2504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "じゃーな、[color:3]おっきいわんこ[color:0]",
-   "en": "See ya, [color:3]big doggy[color:0]."
+   "en": "See ya, [color:3]Big Puppy[color:0]."
   },
   {
    "id": "D3613",
@@ -4416,7 +4416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]いらっしゃいッス[nl][nl]ここでは色々売ってるッス",
-   "en": "[speed:04]Welcome![nl][nl]We've got all kinds of stuff[nl]here for you, sir!"
+   "en": "[speed:04]Heya, welcome![nl][nl]We sell all kinds of stuff[nl]here, y'know!"
   },
   {
    "id": "D3852",
@@ -4424,7 +4424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "何かほしいものはあるッス？[nl][flag6]アイテム[state:00][nl][flag7]特にない[state:01]",
-   "en": "Anything you want, sir?[nl][flag6]Items[state:00][nl][flag7]Nothing[state:01]"
+   "en": "See anything you like, huh?[nl][flag6]Items[state:00][nl][flag7]Nothing[state:01]"
   },
   {
    "id": "D3853",
@@ -4440,7 +4440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "何かほしいものはあるッス？[nl][flag6]アイテム[state:00][nl][flag7]特にない[state:01]",
-   "en": "Anything you want, sir?[nl][flag6]Items[state:00][nl][flag7]Nothing[state:01]"
+   "en": "See anything you like, huh?[nl][flag6]Items[state:00][nl][flag7]Nothing[state:01]"
   },
   {
    "id": "D3855",
@@ -4456,7 +4456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうか、[wait:10]またくるッス",
-   "en": "Oh, okay,[wait:10] come back soon!"
+   "en": "Gotcha,[wait:10] come back again, y'know!"
   },
   {
    "id": "D3857",
@@ -4968,7 +4968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx8]お！[fx8][nl][wait:10][color:3]ちっこいわんこ[color:0]！",
-   "en": "[speed:04][fx8]Whoa![fx8][nl][wait:10][color:3]Little doggy[color:0]!"
+   "en": "[speed:04][fx8]Oh![fx8][nl][wait:10][color:3]Little Puppy[color:0]!"
   },
   {
    "id": "D3921",
@@ -5096,7 +5096,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx8]お！[fx8][nl][wait:10][color:3]ちっこいわんこ[color:0]！",
-   "en": "[speed:04][fx8]Oh![fx8][nl][wait:10][color:3]Little pup[color:0]!"
+   "en": "[speed:04][fx8]Oh![fx8][nl][wait:10][color:3]Little Puppy[color:0]!"
   },
   {
    "id": "D3937",
@@ -6216,7 +6216,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]見つかっちゃったー",
-   "en": "[speed:04]We've been spotted~"
+   "en": "[speed:04]Oops, busted~"
   },
   {
    "id": "D4077",
@@ -6248,7 +6248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]戦うしかないみたいだねぇ",
-   "en": "[speed:04]Looks like we have to fight."
+   "en": "[speed:04]Guess there's no choice[nl]but to fight~"
   },
   {
    "id": "D4081",
@@ -6504,7 +6504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ガキと[color:3]白まんじゅう[color:0]の気配が消えた…[nl][wait:20]…剣もなくなりやがった！？[nl][nl]いったい何が起きてるんだ？",
-   "en": "The kid and [color:3]white bun[color:0] are gone...[nl][wait:20]...And my sword's gone too!?[nl][nl]What the heck is going on?"
+   "en": "The kid and [color:3]White Bun[color:0]'s[nl]presence vanished...[nl][nl][wait:20]...And my sword's gone too!?[nl]What the hell is going on?"
   },
   {
    "id": "D4113",
@@ -6736,7 +6736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]（どーなってんだ！）[nl][nl]（なんで俺は[nl][fx4]　[color:6]ハ[fx4]ンシン共和国[color:0]にいるんだ！？）",
-   "en": "[speed:03](What the heck is going on!)[nl][nl](Why on earth am I in the[nl][fx4] [color:6]Hanshin[fx4] Republic[color:0]!?)"
+   "en": "[speed:03](What the hell is going on!)[nl][nl](How did I end up in the[nl][fx4] [color:6]Hanshin[fx4] Republic[color:0]!?)"
   },
   {
    "id": "D4142",
@@ -6944,7 +6944,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]せやけど、まかしとき！[nl][nl]わいが有能な亜女さんの所に[nl]連れてったる！",
-   "en": "[speed:03]But leave it to me![nl][nl]I'll take you to a skilled[nl]shaman, don't worry!"
+   "en": "[speed:03]But leave it to me![nl][nl]I'll take ya to a skilled[nl]shrine maiden!"
   },
   {
    "id": "D4168",
@@ -6952,7 +6952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あ？亜女だ？",
-   "en": "[speed:04]Huh? A shaman?"
+   "en": "[speed:04]Huh? A shrine maiden?"
   },
   {
    "id": "D4169",
@@ -6960,7 +6960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "亜女には霊力があるんや[nl]何か手がかりがわかるかもしれん[nl][nl]せやから、とりあえずにいちゃん[nl][wait:20]わいの家に来な！",
-   "en": "Shamans have spiritual power.[nl]She might find us a clue.[nl][nl]So for now, bro,[nl][wait:20]come on to my place!"
+   "en": "Shrine maidens got spirit power.[nl]She might find us a clue.[nl][nl]So for now, bro,[nl][wait:20]come on to my place!"
   },
   {
    "id": "D4170",
@@ -6976,7 +6976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（こいつの嫁がたしか亜女だったな…[wait:20][fx4]　ホ[fx4]ントに記憶の世界なのか…？）[nl][nl]（[color:1]試練[color:0]ってのはどういうことだ！？）",
-   "en": "(This guy's wife was a shaman...[wait:20][nl][fx4] Re[fx4]ally a world of memories...?)[nl][nl]([color:1]Trial[color:0]... What does that mean!?)"
+   "en": "(His wife was a shrine maiden...[wait:20][nl][fx4] Re[fx4]ally a world of memories...?)[nl][nl]([color:1]Trial[color:0]... What does that mean!?)"
   },
   {
    "id": "D4172",
@@ -7152,7 +7152,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]そりゃ、[wait:10]亜女さんやからな！[nl][speed:04][wait:20]今はわいと結婚して引退したけど…",
-   "en": "[speed:03]Well, [wait:10]she's a shaman, after all![nl][speed:04][wait:20]She retired to marry me, but..."
+   "en": "[speed:03]Well, [wait:10]she's a shrine maiden![nl][speed:04][wait:20]Retired when she married me..."
   },
   {
    "id": "D4194",
@@ -7160,7 +7160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "亜女さん姿は神々しかったでー[nl][wait:20]もえもえや〜",
-   "en": "She looked so divine as a shaman![nl][wait:20]She was so dreamy~"
+   "en": "In her shrine maiden robes she[nl][wait:20]looked divine! So dreamy~"
   },
   {
    "id": "D4195",
@@ -7376,7 +7376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（だが、俺の知っている[nl]　世界とはちがうってことか）",
-   "en": "(But it differs from the[nl]world I remember, then.)"
+   "en": "(So it's still not the[nl]world I knew, huh...)"
   },
   {
    "id": "D4222",
@@ -7752,7 +7752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]おい、お前ら[nl][wait:20][color:3]蟹夫[color:0]とかいうやつを知ってるか？",
-   "en": "[speed:03]Hey, you lot.[nl][wait:20]You know a guy named [color:3]Kanio[color:0]?"
+   "en": "[speed:03]Hey, you guys.[nl][wait:20]You know a guy named [color:3]Kanio[color:0]?"
   },
   {
    "id": "D4269",
@@ -7864,7 +7864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "橋で[color:3]知世[color:0]を連れ去ったのはお前らか？",
-   "en": "Was it you lot who took[nl][color:3]Tomoyo[color:0] from the bridge?"
+   "en": "Was it you punks who took[nl][color:3]Tomoyo[color:0] from the bridge?"
   },
   {
    "id": "D4283",
@@ -7984,7 +7984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お前ら、[wait:10]何やってんだ",
-   "en": "Hey, you lot,[wait:10] what are you doing?"
+   "en": "Hey, you guys,[wait:10] what's going on?"
   },
   {
    "id": "D4298",

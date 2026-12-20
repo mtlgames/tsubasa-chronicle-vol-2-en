@@ -7,3 +7,6 @@ bmp/#04.ancg	eyecatch screen: only the ツバサクロニクル logo is text (D9
 bmp/#05.ancg	eyecatch screen: only the ツバサクロニクル logo is text (D9)
 bmp/#06.ancg	eyecatch screen: only the ツバサクロニクル logo is text (D9)
 0x0211C5A4	no Japanese text: ornament and effect art only (g_battle agent render, 2026-12-21)
+swf:132	使用禁止 stamp painted over a Kurogane battle pose: text baked into the character art; the BANNED cut-in letters (swf:425-428) carry it; check in phase 8
+swf:945	ツバサクロニクル opening logo: no official English game logo (D9)
+swf:378	・ separator sprite of the cut-in names, no text

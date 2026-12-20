@@ -31,7 +31,7 @@ A = {
 B = {
     0: "Secret Agents", 1: "Pops", 2: "Secret Arts Soldier", 3: "Town Hero", 4: "Soldier", 5: "Monster",
     6: "Kyle", 7: "Grosam", 8: "Princess Emeraude", 9: "Young Man", 10: "Mayor", 11: "Shopkeeper",
-    12: "Girl", 13: "Mother", 14: "Townsperson", 15: "Boy", 16: "Fei Wong", 17: "Seika", 18: "Clerk",
+    12: "Girl", 13: "Mother", 14: "Townsperson", 15: "Boy", 16: "Fei Wong", 17: "Xing Huo", 18: "Clerk",
     19: "Host Unit", 20: "Guest Unit", 21: "Yuzuriha", 22: "Kusanagi", 23: "Ryuoh", 24: "Soma",
     25: "Seishiro", 26: "Eriya", 27: "Assistant", 28: "Assistant", 29: "Caldina", 30: "Oriha",
     31: "Old Shopkeeper", 32: "Sanyun", 33: "Welcome Section", 34: "Do-It-Now Section", 35: "Sumomo",

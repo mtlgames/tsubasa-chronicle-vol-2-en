@@ -728,7 +728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……死なないんじゃなく[nl][wait:20]死ねないんだろう[nl][nl]お前は",
-   "en": "...It's not that you won't die.[nl][wait:20]You can't die, can you?[nl][nl]You, of all people."
+   "en": "...It's not that you won't die.[nl][wait:20]You can't die...[nl][nl]Can you."
   },
   {
    "id": "D1191",
@@ -752,7 +752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だがな……[nl][nl]まだ命数つきてねぇのに[nl][wait:10]自分から生きようとしねぇやつが[nl][nl][speed:03]この世で一番嫌ぇなんだよ",
-   "en": "But you know...[nl][nl]someone whose time isn't up[nl]yet, [wait:10]who won't even try to[nl][nl][speed:03]live, is the kind of person I[nl]hate most in this world."
+   "en": "But listen...[nl][nl]a guy whose time isn't up yet[nl][wait:10]who won't choose to live--[nl][nl][speed:03]that's what I hate most[nl]in this whole world."
   },
   {
    "id": "D1194",
@@ -928,7 +928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]「猫の目」[color:0]って読むの[nl][nl][color:3]侑子[color:0]にカフェ始めたって言ったら[nl][wait:10]お店の名前を決めてくれたの[nl][nl]かわいい名前でしょう？",
-   "en": "[color:6]\"Cat's Eye\"[color:0] is how it's read.[nl][nl]When I told [color:3]Yuko[color:0] about the cafe,[nl][wait:10]she thought up the name for us.[nl][nl]Cute name, don't you think?"
+   "en": "It says [color:6]\"Cat's Eye\"[color:0]![nl][nl]Mokona told [color:3]Yuko[color:0] about the cafe,[nl][wait:10]and she named it for us![nl][nl]Isn't it a cute name?"
   },
   {
    "id": "D1216",
@@ -1440,7 +1440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]俺はこのあいだ[nl]ロの五段階の[color:1]鬼児[color:0]を倒したぞ！",
-   "en": "[speed:03]The other day I took down[nl]a Ro stage five [color:1]Oni[color:0]!"
+   "en": "[speed:03]The other day I took down[nl]a Ro-5 [color:1]Oni[color:0]!"
   },
   {
    "id": "D1280",
@@ -1456,7 +1456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[wait:10][color:3]草蕪[color:0]んトコはそれより上の[nl]ロの四段階まで倒したんだよな",
-   "en": "But [wait:10][color:3]Kusanagi[color:0]'s crew went[nl]above that and beat a Ro four."
+   "en": "But [wait:10][color:3]Kusanagi[color:0]'s crew went[nl]above that and beat a Ro-4."
   },
   {
    "id": "D1282",
@@ -1768,7 +1768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]ロの四段階ですね",
-   "en": "[speed:03]A Ro stage four, huh."
+   "en": "[speed:03]That is a Ro-4."
   },
   {
    "id": "D1321",
@@ -1840,7 +1840,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]バカな！[fx8][nl][nl]ロの四段階は[nl]形態を変えないはずだぞ！！",
-   "en": "[speed:03][fx8]No way![fx8][nl][nl]A Ro stage four isn't[nl]supposed to change form!!"
+   "en": "[speed:03][fx8]No way![fx8][nl][nl]A Ro-4 isn't[nl]supposed to change form!!"
   },
   {
    "id": "D1330",
@@ -1984,7 +1984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "「ロ」より上の[color:1]鬼児[color:0]は[nl]素手じゃ倒せないだろ！[nl][nl]武器はどうした！",
-   "en": "[color:1]Oni[color:0] above \"Ro\" can't[nl]be beaten barehanded![nl][nl]Where's your weapon!"
+   "en": "Rank Ro [color:1]Oni[color:0] and up can't[nl]be beaten barehanded![nl][nl]Where's your weapon!?"
   },
   {
    "id": "D1348",
@@ -2144,7 +2144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "たしかにロの段階の[color:1]鬼児[color:0]なのに[nl]形を変えましたね",
-   "en": "It was a Ro class [color:1]Oni[color:0],[nl]yet it changed shape."
+   "en": "It was a Rank Ro [color:1]Oni[color:0],[nl]yet it changed shape."
   },
   {
    "id": "D1368",
@@ -2352,7 +2352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ロの段階以上の[color:1]鬼児[color:0]は[color:1]鬼児狩り用の[nl]武器[color:0]でしか倒せないらしいです",
-   "en": "Apparently, [color:1]Oni[color:0] of class[nl]Ro or higher can only be beaten[nl][nl]with [color:1]Oni Hunter[nl]weapons[color:0]."
+   "en": "Apparently, [color:1]Oni[color:0] of Rank Ro[nl]or higher can only be beaten[nl][nl]with [color:1]Oni Hunter[nl]weapons[color:0]."
   },
   {
    "id": "D1394",
@@ -5232,7 +5232,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "昨日の夜、[color:6]桜並木[color:0]で[nl][color:1]鬼児狩り[color:0]が一人消えたらしい[nl][nl]二人の[color:1]鬼児狩り[color:0]が[color:6]桜並木[color:0]を歩いてたら急に強い風が吹いて[nl][nl]一人が目を開けると[nl]そこには自分しかいなかったんだとよ",
-   "en": "Last night, at the [color:6]Cherry[nl]Blossom Path[color:0], one [color:1]Oni[nl][nl]Hunter[color:0] vanished, they say.[nl][nl]Two [color:1]Oni Hunters[color:0] were[nl]walking the [color:6]Cherry Blossom Path[color:0][nl][nl]when a strong wind blew.[nl][nl]He opened his eyes to find[nl]only himself there, they say."
+   "en": "Last night, at [color:6]Cherry Blossom[nl]Path[color:0], an [color:1]Oni Hunter[color:0] vanished.[nl][nl]Two [color:1]Oni Hunters[color:0] were walking[nl][color:6]Cherry Blossom Path[color:0] when a[nl][nl]strong wind suddenly blew.[nl][nl]When one opened his eyes, only[nl]he was left--or so I heard."
   },
   {
    "id": "D1754",
@@ -6520,7 +6520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "たぶん、この[color:1]試練[color:0]は[nl][color:1]鬼児狩り[color:0]が探している[nl][nl][color:1]鬼児[color:0]の情報を得るためのもの[nl]なんじゃないかな",
-   "en": "Maybe this [color:1]trial[color:0] is for getting[nl]info that [color:1]Oni Hunters[color:0] seek...[nl][nl]Maybe it's meant to give info[nl]on that [color:1]Oni[color:0], don't you think?"
+   "en": "Maybe this [color:1]Trial[color:0] gives [color:1]Oni[nl]Hunters[color:0] info on the [color:1]Oni[color:0][nl][nl]they're looking for, you know?"
   },
   {
    "id": "D1915",
@@ -7008,7 +7008,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]なかなか有望な[color:1]鬼児狩りさんたち[color:0]ね",
-   "en": "[speed:04]Quite promising [color:1]Oni Hunters-san[color:0]."
+   "en": "[speed:04]What promising [color:1]Oni Hunters[color:0]."
   },
   {
    "id": "D1976",
@@ -7128,7 +7128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]は、[wait:10]何か得体の知れない[nl]強い力を持っている……[nl][nl]私はそう考えているわ",
-   "en": "The [color:1]new Oni[color:0], [wait:10]has some strange,[nl]strong power...[nl][nl]That's what I believe."
+   "en": "The [color:1]new Oni[color:0] [wait:10]has some strange,[nl]strong power...[nl][nl]That's what I believe."
   },
   {
    "id": "D1991",
@@ -7184,7 +7184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "私との[color:4]カードバトル[color:0]に勝った[nl]有能な[color:1]鬼児狩りさんたち[color:0]に[nl][nl]プレゼントをあげるわ",
-   "en": "Here's a gift for beating me in a[nl][color:4]card battle[color:0], my capable[nl][nl][color:1]Oni Hunters-san[color:0]."
+   "en": "Here's a gift for beating me in a[nl][color:4]card battle[color:0], my capable[nl][nl][color:1]Oni Hunters[color:0]."
   },
   {
    "id": "D1998",
@@ -7288,7 +7288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]桜都国[color:0]の[color:1]鬼児[color:0]は[color:1]鬼児狩り[color:0]がまちがって一般市民を傷つけてしまわないように[nl]みな異形だって……",
-   "en": "In [color:6]Oto Country[color:0], all the [color:1]Oni[color:0][nl]are deformed, so [color:1]Oni Hunters[color:0][nl][nl]won't hurt civilians by mistake..."
+   "en": "In [color:6]Oto Country[color:0], all [color:1]Oni[color:0] have[nl]monstrous forms so [color:1]Oni Hunters[color:0][nl][nl]won't hurt civilians by mistake..."
   },
   {
    "id": "D2011",
@@ -7352,7 +7352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そして[color:1]新種の鬼児[color:0]が持っているという[nl]「何か得体の知れない強い力」[nl]というのは……",
-   "en": "So the 'eerie, strong power'[nl]the [color:1]new Oni[color:0] is said to have..."
+   "en": "So the \"strange, strong power\"[nl]the [color:1]new Oni[color:0] is said to have..."
   },
   {
    "id": "D2019",
@@ -7448,7 +7448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx4]　　　　　　　市街地[fx4][auto:45]",
-   "en": "[fx4]       Market District[fx4][auto:45]"
+   "en": "[fx4]       Downtown[fx4][auto:45]"
   },
   {
    "id": "D2031",
@@ -7696,7 +7696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]君なんて呼ばれたら[nl]ゾワゾワするっつーの！[nl][nl]名前で呼べよ[nl][wait:20]このあいだ名乗ったろ、[wait:10]ちゃんと！",
-   "en": "[speed:03]Quit being so formal![nl]It gives me the creeps![nl][nl]Call me by my name![nl][wait:20]I gave you my name before,[wait:10] okay?"
+   "en": "[speed:03]Calling me \"you\" like a stranger[nl]gives me the creeps![nl][nl]Use my name![nl][wait:20]I told you it before,[wait:10] remember?!"
   },
   {
    "id": "D2062",
@@ -7792,7 +7792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "もしも、今まで知らなかったモノを[nl]見つけたとしても[nl][nl]まだまだ、見たことも[nl]聞いたこともない[nl][nl]不思議なモノがたくさん[color:0]ある[nl][nl]少しずつでも[nl][wait:10]それを知ることができるのが[nl][nl]すごくうれしいんだ……",
-   "en": "Even if I find something I never[nl]knew about before,[nl][nl]there are still many wonders[nl]I've never seen or heard of.[nl][nl]There are many mysterious things[color:0].[nl][nl]Even if it's little by little,[nl][wait:10]being able to learn of them[nl][nl]makes me really happy..."
+   "en": "Even if I find something I never[nl]knew about before,[nl][nl]there are still so many wonders[nl]I've never seen or heard of[color:0].[nl][nl]Even if it's little by little,[nl][wait:10]getting to learn about them[nl][nl]makes me really happy..."
   },
   {
    "id": "D2074",
@@ -7936,7 +7936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]君たちも段階が上になると[nl][wait:10]なかなか制御が難しい……[nl][nl]御するには特別な力がいる……",
-   "en": "[speed:05]Even higher-rank ones like you[nl][wait:10]are pretty hard to control...[nl][nl]Taming you takes special power..."
+   "en": "[speed:05]Even you become quite hard to[nl][wait:10]control at higher ranks...[nl][nl]Taming you takes special power..."
   },
   {
    "id": "D2092",

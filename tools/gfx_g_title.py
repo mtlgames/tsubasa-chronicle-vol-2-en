@@ -231,7 +231,7 @@ def bevel_text(im, pts, x0, y0, c):
 
 # ---------------------------------------------------------------- g_title assets
 OUT = ROOT / "gfx" / "out" / "g_title"
-SCRATCH = Path("C:/Users/Nathan/AppData/Local/Temp/claude/s/539092468161/scratchpad/gfx_title")
+SCRATCH = ROOT / "work/qa/gfx_title"  # preview images only
 
 
 def thin_text(im, text, ox, oy, ink, edge):

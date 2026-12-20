@@ -4,8 +4,8 @@
 2. Reviewer pass: every batch work/tl/bNNN.tsv has work/review/bNNN.md and work/review/bNNN.done (written once its
    Critical/Important findings are fixed or ruled).
 3. Story pass: `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts` (every chapter ok/fixed).
-4. Graphics: every live survey key in docs/re/graphics.md sections 1-2 (bmp/*.ancg names, 0x0... VAs) has a row in
-   gfx/*.tsv or a line in docs/gfx_kept.tsv (`key<TAB>reason`).
+4. Graphics: every live survey key in docs/re/graphics.md sections 1-3 (bmp/*.ancg names, 0x0... VAs, swf:N chunk
+   indices) has a row in gfx/*.tsv or a line in docs/gfx_kept.tsv (`key<TAB>reason`).
 """
 import re
 import subprocess
@@ -21,8 +21,12 @@ PY = [sys.executable, "-X", "utf8"]
 
 def survey_keys():
     text = (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8")
-    live = text.split("## 3.")[0]  # sections 1-2: live assets
+    live = text.split("## 4.")[0]  # sections 1-3: live assets (3: SWF_DATA.R00 chunks, keys swf:N)
     keys = set()
+    for row in live.splitlines():
+        if row.startswith("| `swf:"):
+            for a, b in re.findall(r"`swf:(\d+)`(?:\.\.`swf:(\d+)`)?", row.split("|")[1]):
+                keys |= {f"swf:{n}" for n in range(int(a), int(b or a) + 1)}
     for row in live.splitlines():
         if not row.startswith("| `"):
             continue
@@ -37,7 +41,9 @@ def gfx_keys():
     for tsv in (ROOT / "gfx").glob("*.tsv"):
         for line in tsv.read_text(encoding="utf-8").splitlines():
             c = line.split("\t")
-            if len(c) > 2 and c[0] in ("ancg", "arm9"):
+            if len(c) > 2 and c[0] == "swf":
+                done.add(f"swf:{int(c[1])}")
+            elif len(c) > 2 and c[0] in ("ancg", "arm9"):
                 done.add(c[1].strip() if c[0] == "ancg" else c[1].strip().upper().replace("0X", "0x"))
     kept = ROOT / "docs/gfx_kept.tsv"
     if kept.exists():

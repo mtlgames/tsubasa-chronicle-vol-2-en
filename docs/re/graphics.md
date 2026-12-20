@@ -69,6 +69,18 @@ All blocks below are uncompressed 4bpp NDS 8x8 tile sheets (1D OBJ or 2D BG) dir
 ## 3. `SWF_DATA/SWF_DATA.R00` (Opening Movie & Animations)
 - In `work/qa/recon_story2/sheet_2.png`, the opening movie (played from `SWF_DATA.R00`) displays the **`ツバサクロニクル`** logo at the end of the intro animation.
 - In Phase 6, identify the exact chunk ID(s) in `SWF_DATA.R00` carrying that opening logo (and scan the 1,241 chunks for any other Japanese text frames, e.g. battle cut-ins or ending cards) and redraw them through the Arika-LZ packer + `0x02093B7C` offset table.
+- **Phase 6 scan (done, phase 6 review):** all 1,241 chunks decompressed; the 998 type-3 textures (header at 0x00: type, palette bytes, image bytes; tex w/h `0x0C`, visible w/h `0x10`; BGR555 palette `0x14`; linear 4bpp) rendered to contact sheets `work/qa/swf/sheet_00..20.png` and read; the other 243 chunks are animation scripts (types `0x2002..0x2004`). Japanese text found (keys `swf:N` = chunk index), redrawn by `tools/gfx_g_swf.py` -> `gfx/g_swf.tsv` (re-packed by `tools/final_build.py`; the greedy packer in `tools/gfx.py` reproduces the original chunk sizes):
+
+| Key | Content | Status |
+|---|---|---|
+| `swf:32`, `swf:33`, `swf:34` | battle rule banners エクストラルール / 完全決着戦 / エネミーラッシュ | redrawn |
+| `swf:45`, `swf:57`, `swf:69`, `swf:81`, `swf:459` | ターン turn counters (4 colours + Nth-turn set) | redrawn |
+| `swf:46`, `swf:58`, `swf:70`, `swf:82` | 残り (turns left) | redrawn |
+| `swf:373`..`swf:402`, `swf:409`..`swf:428` | 32x32 kanji cut-in letters of card effect / attack names (攻撃力, 防御, 地竜・陣円舞, 天魔・昇龍閃, 破魔・竜王刃, 蟹鍋旋回, 動落, 喰砲台, 回復, 特殊能力無効化, カード並び替え, 使用禁止); each word drawn across its sprites | redrawn (`378` ・ kept) |
+| `swf:132` | 使用禁止 stamp painted over a Kurogane battle pose | kept (`docs/gfx_kept.tsv`): text baked into the character art |
+| `swf:945` | ツバサクロニクル opening logo | kept (D9) |
+
+Not text: `swf:903` (decorative inscriptions on a backdrop), `swf:371/372/403..408` (U P D O W N H P, already Latin), digits, `st/nd/rd/th`, `LOSE`. Which sprites spell which attack (`動落`, `喰砲台` grouping) comes from the chunk order only: check in the phase 8 battle tour.
 
 ---
 
@@ -76,6 +88,7 @@ All blocks below are uncompressed 4bpp NDS 8x8 tile sheets (1D OBJ or 2D BG) dir
 These `.ancg` files in `bmp/` contain Japanese text, but have **0 filename hits** in `arm9.bin` (either unused leftover debug screens or superseded by the embedded `arm9.bin` C arrays in Section 2). Verify via poison/grep in Phase 6 before skipping:
 - **Unused leftover debug screens:** `menubg.ancg` (`テストモード` dev launcher), `config.ancg` (`CONFIGURATION` debug screen), `soundtest.ancg` (`サウンド・テスト`), `calc.ancg`.
 - **Superseded by `arm9.bin` arrays (confirm none loaded via `sprintf`):** `btl_nok_ret_btn1/10`, `deck_bot_end0/1`, `decked_sys1_mes`, `decked_sys2_mes`, `font_charactername1`, `font_countryname0`, `menu_bot_deck0/0_1`, `menu_bot_kau0/1`, `menu_bot_ketu0/1`, `menu_bot_konu0/1`, `menu_bot_next0/1`, `menu_bot_save0/1`, `menu_bot_uru0/1`, `menu_bot_yame0/1`, `menu_sbot_ketu0/1`, `notice`.
+- **Verified unused (phase 6 review):** the game opens `bmp/` files by literal name strings in `arm9.bin` (e.g. `menu_bot_moco0.ancg` at `0x020CDAF0`, `btl_nokoricd0.ancg` at `0x021021F8`). None of the names above (nor the prefixes `deck_bot`, `decked_sys`, `font_char`, `font_country`, `menu_sbot`, `menubg`, `soundtest`, `calc`, `config`, `notice`) occurs in `arm9.bin` or any overlay, and its only printf formats are numeric (`%d`, `%2d`, `%3d`, `SETUZOKU %d:%4X LV:%d`), so no name is built at runtime. Skipped.
 
 ## 5. Assets Verified Free of Japanese Text
 - **All 669 `bmp/*.atex` textures:** strictly character portraits (`c_*`, `bc_*`, `c\d+`, `b\d+`, `s_*`), cafe dishes (`a01..o05`), item icons (`item01..17`), cooking ingredients (`zai01..10`), and battle particles (`BKOUKA*`) — **0 graphics text**.

@@ -120,6 +120,41 @@ def decomp_arika(data, start=0):
     return bytes(out)
 
 
+def compress_arika(raw):
+    """Greedy Arika LZ (format: decomp_arika): back-refs of 3..34 bytes up to 1024 back, else literal runs <= 128."""
+    if len(raw) > 0xFFFFFF:
+        raise ValueError("too large for 24-bit Arika header")
+    out = bytearray([(len(raw) >> 16) & 0xFF, (len(raw) >> 8) & 0xFF, len(raw) & 0xFF])
+    lit = bytearray()
+
+    def flush():
+        for k in range(0, len(lit), 128):
+            out.append(len(lit[k:k + 128]) - 1)
+            out.extend(lit[k:k + 128])
+        lit.clear()
+    p = 0
+    while p < len(raw):
+        best, bdisp = 0, 0
+        for disp in range(1, min(1024, p) + 1):
+            n = 0
+            while n < 34 and p + n < len(raw) and raw[p + n] == raw[p + n - disp]:
+                n += 1
+            if n > best:
+                best, bdisp = n, disp
+                if n == 34:
+                    break
+        if best >= 3:
+            flush()
+            out += bytes([0x80 | ((best - 3) << 2) | ((bdisp - 1) >> 8), (bdisp - 1) & 0xFF])
+            p += best
+        else:
+            lit.append(raw[p])
+            p += 1
+    flush()
+    assert decomp_arika(bytes(out)) == bytes(raw)  # self-check: round-trips
+    return bytes(out)
+
+
 def compress_arika_literal(raw):
     if len(raw) > 0xFFFFFF:
         raise ValueError("too large for 24-bit Arika header")

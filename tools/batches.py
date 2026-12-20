@@ -24,6 +24,7 @@ Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>En
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
 import csv
+import functools
 import hashlib
 import json
 import re
@@ -46,7 +47,7 @@ BLANK = " 　"
 # `[u1][u2]...[u1][u5]`), so its [uN] is never a free newline.
 TOKEN = re.compile(r"\[u1\]\[u\d\]|\[[^\]\n]*\]")
 FREE = {"[nl]", "[u0]", "[u2]"}  # layout newline tokens: English may add/move/remove to wrap lines
-VARIABLE = r"\[(?:var|ui|call)[^\]]*\]"  # codes the engine fills at runtime
+VARIABLE = r"\[ph[^\]]*\]"  # codes the engine fills at runtime ([ph1000] etc., tbl/jp.tbl)
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # no printf strings in this game
 HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "君": "-kun", "様": "-sama", "先生": "-sensei"}
 NEWLINE = "\\n"  # literal backslash-n is rare; script line breaks are [nl] / [u0] / [u2] tokens
@@ -233,6 +234,17 @@ def glossary():
     return rows
 
 
+@functools.cache
+def character_names():
+    """JP forms from glossary.md's ## Characters table: the names the honorific rule applies to."""
+    if not GLOSSARY.exists():
+        return []
+    sect = GLOSSARY.read_text(encoding="utf-8").split("## Characters", 1)[-1].split("\n## ", 1)[0]
+    return [j.strip() for line in sect.splitlines() if line.startswith("|")
+            for j in line.strip("|").split("|")[0].split("/")
+            if j.strip() not in ("JP", "") and not set(j.strip()) <= set("-: ")]
+
+
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"]
@@ -277,7 +289,8 @@ def problems(entry, en, terms):
         out += [f"glossary Avoid: {a}" for a in avoid if (hit or not any(jps)) and re.search(rf"\b{re.escape(a)}\b", en)]
     # only right after a glossary name: お疲れさん, みなさん, 許さん are no honorifics (52 false hits on guardian);
     # a glossary row for name + honorific (a title: 海賊王様 | Pirate King) rules that pair itself
-    names = [j for jps, _, _ in terms for j in jps]
+    # character names only: 鬼児狩りさんたち (a term) is no name, "Oni Hunters-san" is not English (glossary.md:16)
+    names = character_names()
     for jp_form, en_form in HONORIFICS.items():
         if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")

@@ -416,7 +416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]おいしいですわ！[fx8][nl][nl]しっかりていねいに調理された[nl]真心のこもった優しい味…[nl][nl]本当においしかったですわ！",
-   "en": "[speed:03][fx8]It's delicious![fx8][nl][nl]Cooked so carefully, with a[nl]gentle, heartfelt taste...[nl][nl]It was truly delicious!"
+   "en": "[speed:03][fx8]It's delicious![fx8][nl][nl]Prepared with such care, with a[nl]gentle, heartfelt taste...[nl][nl]It was truly delicious!"
   },
   {
    "id": "D7752",
@@ -736,7 +736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]とてもおいしそうですね！[nl][wait:20]では、さっそくいただきます",
-   "en": "[speed:03]That looks delicious![nl][wait:20]Well then, I shall begin at once."
+   "en": "[speed:03]That looks delicious![nl][wait:20]Well then, I'll have a taste."
   },
   {
    "id": "D7792",
@@ -760,7 +760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]素晴らしいです！[fx8][nl][nl]しっかりていねいに調理された[nl]真心のこもった優しい味…[nl][nl]さすが噂のお店ですね[nl][wait:20]本当においしかったです",
-   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste...[nl][nl]Just like the rumors said![nl][wait:20]It was truly delicious."
+   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste...[nl][nl]This shop lives up to the rumors![nl][wait:20]It was truly delicious."
   },
   {
    "id": "D7795",
@@ -1112,7 +1112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]おいしい…！[fx8][nl][nl]しっかりていねいに調理された[nl]真心のこもった優しい味ですね[nl][nl]こんなにおいしいもの[nl]食べたことないです[nl][nl]本当においしかったです",
-   "en": "[speed:03][fx8]Delicious...![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]I've never eaten[nl]anything so delicious.[nl][nl]It was truly delicious."
+   "en": "[speed:03][fx8]So good...![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste.[nl][nl]I've never eaten[nl]anything this tasty.[nl][nl]It was truly delicious."
   },
   {
    "id": "D7839",
@@ -1456,7 +1456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]見事だわ！[fx8][nl][nl]しっかりていねいに調理された[nl]真心のこもった優しい味[nl][nl]さすが評判になっている店ね[nl][wait:20]本当においしかったわよ",
-   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]No wonder this place is famous.[nl][wait:20]It was truly delicious."
+   "en": "[speed:03][fx8]Superb![fx8][nl][nl]Made with such care,[nl]a gentle, heartfelt taste.[nl][nl]No wonder this place is famous.[nl][wait:20]It was truly delicious."
   },
   {
    "id": "D7882",
@@ -1648,7 +1648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ここにお金をおいておくわ…[nl][wait:20]それじゃ",
-   "en": "I'll leave the money here...[nl][wait:20]Well then."
+   "en": "I'll leave the money here...[nl][wait:20]I'll be going."
   },
   {
    "id": "D7906",
@@ -1712,7 +1712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "んーそうだなー[nl][wait:20]それじゃ[nl][nl][color:1]クレープ[color:0]を頼むよ！[nl]よろしく！",
-   "en": "Hmm, let me think.[nl][wait:20]Well then,[nl][nl]I'll have a [color:1]crepe[color:0]![nl]Thanks a lot!"
+   "en": "Hmm, let's see...[nl][wait:20]All right,[nl][nl]I'll take a [color:1]crepe[color:0]![nl]Make it a good one!"
   },
   {
    "id": "D7914",
@@ -1800,7 +1800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]うまい！[fx8][nl][nl]しっかりていねいに調理されてて[nl]真心のこもった優しい味だ！[nl][nl]こんなにうまいもの食べたことない！[nl][wait:20]すげーうまかった！",
-   "en": "[speed:03][fx8]Delicious![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste![nl][nl]I've never had anything so good![nl][wait:20]That was amazing!"
+   "en": "[speed:03][fx8]Awesome![fx8][nl][nl]You made this with real care,[nl]and it's got such a warm taste![nl][nl]I've never had anything so good![nl][wait:20]That was amazing!"
   },
   {
    "id": "D7925",
@@ -1896,7 +1896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、うまいよ[nl][nl]こんど来る時も期待してるよ！[nl][wait:20]じゃ、ごちそうさま！",
-   "en": "[speed:04]Yeah, that's good.[nl][nl]I'll look forward to next time![nl][wait:20]Well then, thanks!"
+   "en": "[speed:04]Yeah, that's good![nl][nl]Expecting big things next time![nl][wait:20]All right, thanks for the treat!"
   },
   {
    "id": "D7937",
@@ -2160,7 +2160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]うまい！[fx8][nl][nl]しっかり調理されてて[nl]心のこもった優しい味だ[nl][nl]いやー、ここのお菓子は絶品だな[nl][wait:20]本当にうまい！",
-   "en": "[speed:03][fx8]Delicious![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]Man, the sweets here are superb![nl][wait:20]Really delicious!"
+   "en": "[speed:03][fx8]So good![fx8][nl][nl]You can tell it was made with[nl]real care--such a gentle taste.[nl][nl]Man, the sweets here are unreal![nl][wait:20]Seriously good!"
   },
   {
    "id": "D7970",
@@ -2232,7 +2232,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそうだな[nl][wait:20]それじゃ、いただくよ",
-   "en": "Looks good.[nl][wait:20]Well then, let's eat."
+   "en": "Looks good.[nl][wait:20]Well then, I'll dig in."
   },
   {
    "id": "D7979",
@@ -2320,7 +2320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそうだな[nl][wait:20]それじゃ、いただくよ",
-   "en": "Looks good.[nl][wait:20]Well then, let's eat."
+   "en": "Looks good.[nl][wait:20]Well then, I'll dig in."
   },
   {
    "id": "D7990",
@@ -2344,7 +2344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]………[nl][wait:20]ん？なんだかいつもの味と違うな…",
-   "en": "[speed:04]...[nl][wait:20]Huh? This tastes different..."
+   "en": "[speed:04]...[nl][wait:20]Huh? Doesn't taste like usual..."
   },
   {
    "id": "D7993",
@@ -2856,7 +2856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
   },
   {
    "id": "D8057",
@@ -3016,7 +3016,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうね[nl][wait:20]それじゃ…[nl][nl][color:1]クリームパフェ[color:0]を[nl]お願いしようかしら",
-   "en": "Let's see.[nl][wait:20]Well then...[nl][nl]I'll have the [color:1]cream parfait[color:0],[nl]I suppose."
+   "en": "Let's see.[nl][wait:20]Well then...[nl][nl]I think I'll have the[nl][color:1]cream parfait[color:0], please."
   },
   {
    "id": "D8077",
@@ -3080,7 +3080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]あら、すごくおいしそう！[nl][wait:20]それじゃ、いただくわね",
-   "en": "[speed:03]Oh, that looks wonderful![nl][wait:20]Well then, let me have some."
+   "en": "[speed:03]Oh, that looks wonderful![nl][wait:20]Well then, I'll have a taste."
   },
   {
    "id": "D8085",
@@ -3104,7 +3104,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]見事だわ！[fx8][nl][nl]しっかりていねいに調理された[nl]真心のこもった優しい味[nl][nl]さすが評判になっている店ね[nl][wait:20]本当においしかったわよ",
-   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]No wonder this place is famous.[nl][wait:20]It was truly delicious."
+   "en": "[speed:03][fx8]Splendid![fx8][nl][nl]Prepared with such care--a truly[nl]gentle, heartfelt flavor.[nl][nl]It lives up to its reputation.[nl][wait:20]Truly delicious."
   },
   {
    "id": "D8088",
@@ -3176,7 +3176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あら、おいしそうね[nl][wait:20]それじゃ、いただくわ",
-   "en": "Oh, that looks delicious.[nl][wait:20]Well then, let me have some."
+   "en": "Oh, that looks delicious.[nl][wait:20]Well then, I'll have a taste."
   },
   {
    "id": "D8097",
@@ -3264,7 +3264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あら、おいしそうね[nl][wait:20]それじゃ、いただくわ",
-   "en": "Oh, that looks delicious.[nl][wait:20]Well then, let me have some."
+   "en": "Oh, that looks delicious.[nl][wait:20]Well then, I'll have a taste."
   },
   {
    "id": "D8108",
@@ -3640,7 +3640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]うまい！[fx8][nl][nl]しっかり調理されてて[nl]心のこもった優しい味だ[nl][nl]いやー、ここのお菓子は絶品だな[nl][wait:20]本当にうまい！",
-   "en": "[speed:03][fx8]Delicious![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]Man, the sweets here are superb![nl][wait:20]Really delicious!"
+   "en": "[speed:03][fx8]Delicious![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste.[nl][nl]Man, the sweets here are superb![nl][wait:20]Really delicious!"
   },
   {
    "id": "D8155",
@@ -3840,7 +3840,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]んー…うまい！[nl][nl][color:1]バター[color:0]が減るとさらにうまそうだ！[nl]こんど特別に作ってくれないか？",
-   "en": "[speed:04]Mmm... good![nl][nl]Less [color:1]butter[color:0] would be even better![nl]Make a special one for me?"
+   "en": "[speed:04]Mmm... good![nl][nl]Less [color:1]butter[color:0] would be even better![nl]Make a special one next time?"
   },
   {
    "id": "D8180",
@@ -4544,7 +4544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
   },
   {
    "id": "D8268",
@@ -4792,7 +4792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]フォフォ、これは見事じゃ[fx8][nl][nl]しっかりていねいに調理されておる[nl]真心のこもった優しい味じゃ[nl][nl]ふむ、こんなおいしいものは[nl]食べたことないのぉ",
-   "en": "[speed:03][fx8]Ho ho, splendid![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]Hmm, I've never eaten[nl]anything this delicious."
+   "en": "[speed:03][fx8]Ho ho, splendid![fx8][nl][nl]Made with such care, a gentle[nl]and heartfelt flavor indeed.[nl][nl]Hmm, I've never eaten[nl]anything this delicious."
   },
   {
    "id": "D8299",
@@ -5136,7 +5136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]わわ！おいしい！[fx8][nl][nl]しっかりていねいに調理されていて[nl]真心のこもった優しい味ですね[nl][nl]こんなにおいしいものは[nl]食べたことないです！",
-   "en": "[speed:03][fx8]Whoa! Delicious![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]I've never eaten[nl]anything this delicious!"
+   "en": "[speed:03][fx8]Whoa! Delicious![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste.[nl][nl]I've never eaten[nl]anything this delicious!"
   },
   {
    "id": "D8342",
@@ -5456,7 +5456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]とてもおいしそうですね！[nl][wait:20]では、さっそくいただきます",
-   "en": "[speed:03]That looks delicious![nl][wait:20]Well then, I shall begin at once."
+   "en": "[speed:03]That looks delicious![nl][wait:20]Well then, I'll have a taste."
   },
   {
    "id": "D8382",
@@ -5480,7 +5480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]素晴らしいです！[fx8][nl][nl]しっかりていねいに調理された[nl]真心のこもった優しい味…[nl][nl]さすが噂のお店ですね[nl][wait:20]本当においしかったです",
-   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste...[nl][nl]Just like the rumors said![nl][wait:20]It was truly delicious."
+   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste...[nl][nl]Just like the rumors said![nl][wait:20]It was truly delicious."
   },
   {
    "id": "D8385",
@@ -5824,7 +5824,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]さすが噂の店だな[fx8][nl][nl]しっかりていねいに調理されてて[nl]真心のこもった優しい味がする[nl][nl]こんなうまいもの、なかなかないな[nl][wait:20]ほんと、うまかったよ",
-   "en": "[speed:03][fx8]Just like the rumors said![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]You rarely find food this good.[nl][wait:20]Really tasty."
+   "en": "[speed:03][fx8]Just like the rumors said![fx8][nl][nl]Made with real care, and it's[nl]got a nice, gentle flavor.[nl][nl]You rarely find food this good.[nl][wait:20]Really tasty."
   },
   {
    "id": "D8428",
@@ -6168,7 +6168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]うん、さすが噂の店ですね[fx8][nl][nl]しっかりていねいに調理されていて[nl]真心のこもった優しい味がします[nl][nl]こんなにおいしいものを食べられて[nl]本当に来てよかった",
-   "en": "[speed:03][fx8]No wonder it's so famous![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste.[nl][nl]I'm so glad I came[nl]to eat something this good."
+   "en": "[speed:03][fx8]No wonder it's so famous![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste.[nl][nl]I'm so glad I came[nl]to eat something this good."
   },
   {
    "id": "D8471",
@@ -6856,7 +6856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
   },
   {
    "id": "D8557",
@@ -7104,7 +7104,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]こ、これは！おいしすぎる！[fx8][nl][nl]しっかりていねいに調理されていて[nl]真心のこもった優しい味…[nl][nl]こんなにおいしいものは[nl]食べたことない！",
-   "en": "[speed:03][fx8]Th-This is too delicious![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste...[nl][nl]I've never eaten[nl]anything this delicious!"
+   "en": "[speed:03][fx8]Th-This is too delicious![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste...[nl][nl]I've never eaten[nl]anything this delicious!"
   },
   {
    "id": "D8588",
@@ -7448,7 +7448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]おぉ！すげーうまそーだな！[nl][wait:20]んじゃ、さっそく…いっただきまーす",
-   "en": "[speed:03]Whoa! That looks awesome![nl][wait:20]Well then, let's dig in!"
+   "en": "[speed:03]Whoa! That looks awesome![nl][wait:20]All right, time to dig in!"
   },
   {
    "id": "D8631",
@@ -7608,7 +7608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、うまい！[nl][nl]また来るから次もうまいお菓子[nl]期待してるぜ[nl][nl]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Yeah, tasty![nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Well then, see ya, thanks!"
+   "en": "[speed:04]Yeah, tasty![nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Anyway, see ya, thanks!"
   },
   {
    "id": "D8651",
@@ -7704,7 +7704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おい、今日はどうしちまったんだ？[nl][nl]次はがんばれよ[nl][wait:20]楽しみにしてるからな",
-   "en": "Hey, what's wrong with you today?[nl][nl]Do better next time.[nl][wait:20]I'm counting on it."
+   "en": "Hey, what happened to you today?[nl][nl]Give it your best next time.[nl][wait:20]I'm looking forward to it!"
   },
   {
    "id": "D8663",
@@ -7712,7 +7712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…お金、ここにおいとくからな[nl][wait:20]んじゃ、またな",
-   "en": "...I'll leave the money here.[nl][wait:20]Well then, see ya."
+   "en": "...I'll leave the money here.[nl][wait:20]Catch ya later."
   },
   {
    "id": "D8664",
@@ -7888,7 +7888,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]おいしいです！[fx8][nl][nl]しっかりていねいに調理されてて、[nl]真心のこもった優しい味です[nl][nl]ここのお菓子は素晴らしいですね[nl][wait:20]本当においしい…",
-   "en": "[speed:03][fx8]It's delicious![fx8][nl][nl]Cooked so carefully, with[nl]a gentle, heartfelt taste.[nl][nl]The sweets here are wonderful.[nl][wait:20]Truly delicious..."
+   "en": "[speed:03][fx8]It's delicious![fx8][nl][nl]Prepared with such care, with[nl]a gentle, heartfelt taste.[nl][nl]The sweets here are wonderful.[nl][wait:20]Truly delicious..."
   },
   {
    "id": "D8686",
@@ -8240,7 +8240,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]おぉ！すげーうまそーだな！[nl][wait:20]んじゃ、さっそく…いっただきまーす",
-   "en": "[speed:03]Whoa! That looks awesome![nl][wait:20]Well then, let's dig in!"
+   "en": "[speed:03]Whoa! That looks awesome![nl][wait:20]All right, time to dig in!"
   },
   {
    "id": "D8730",
@@ -8488,7 +8488,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、うまい！[nl][nl]また来るから次もうまいお菓子[nl]期待してるぜ[nl][nl]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Yeah, tasty![nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Well then, see ya, thanks!"
+   "en": "[speed:04]Yeah, tasty![nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Anyway, see ya, thanks!"
   },
   {
    "id": "D8761",
@@ -8576,7 +8576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]オーダーとは違うけど[nl]うまいなーこれ[nl][nl]また来るから次もうまいお菓子[nl]期待してるぜ[nl][nl]できたら[color:1]チョコレート[color:0]を[nl]減らしてみてくれよな[nl][nl]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Not what I ordered, but[nl]this is tasty.[nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Try using less [color:1]chocolate[color:0][nl]if you can.[nl][nl]Well then, see ya, thanks!"
+   "en": "[speed:04]Not what I ordered, but[nl]this is tasty.[nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Try using less [color:1]chocolate[color:0][nl]if you can.[nl][nl]Anyway, see ya, thanks!"
   },
   {
    "id": "D8772",
@@ -8664,7 +8664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]オーダーとは違うけど[nl]うまいなーこれ[nl][nl]また来るから次もうまいお菓子[nl]期待してるぜ[nl][nl]できたら[color:1]カスタード[color:0]を[nl]いっぱい入れてくれよな[nl][nl]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Not what I ordered, but[nl]this is tasty.[nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Put in lots of [color:1]custard[color:0][nl]if you can.[nl][nl]Well then, see ya, thanks!"
+   "en": "[speed:04]Not what I ordered, but[nl]this is tasty.[nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Put in lots of [color:1]custard[color:0][nl]if you can.[nl][nl]Anyway, see ya, thanks!"
   },
   {
    "id": "D8783",
@@ -8760,7 +8760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おい、今日はどうしちまったんだ？[nl][nl]次はがんばれよ[nl][wait:20]楽しみにしてるからな",
-   "en": "Hey, what's wrong with you today?[nl][nl]Do better next time.[nl][wait:20]I'm counting on it."
+   "en": "Hey, what happened to you today?[nl][nl]Give it your best next time.[nl][wait:20]I'm looking forward to it!"
   },
   {
    "id": "D8795",
@@ -8768,7 +8768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…お金、ここにおいとくからな[nl][wait:20]んじゃ、またな",
-   "en": "...I'll leave the money here.[nl][wait:20]Well then, see ya."
+   "en": "...I'll leave the money here.[nl][wait:20]Catch ya later."
   },
   {
    "id": "D8796",

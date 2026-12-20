@@ -1344,7 +1344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]ＳＥＴ！[fx8][nl][nl][fx8]ＧＯ！[fx8]",
-   "en": ""
+   "en": "[fx8]SET![fx8][nl][nl][fx8]GO![fx8]"
   },
   {
    "id": "D4568",
@@ -2288,7 +2288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]すんませーん[nl][wait:20]こっちブタ玉一枚ねー",
-   "en": "[speed:04]Excuse me~[nl][wait:20]One pork tama here~"
+   "en": "[speed:04]Excuse me~[nl][wait:20]One pork okonomiyaki here~"
   },
   {
    "id": "D4686",
@@ -2304,7 +2304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こっちはブタモダンー",
-   "en": "And one pork modan here~"
+   "en": "And a pork-and-noodle one here~"
   },
   {
    "id": "D4688",
@@ -3768,7 +3768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なんだ、そんなことかー",
-   "en": "What? That's all it is?"
+   "en": "Oh, is that all~?"
   },
   {
    "id": "D4871",
@@ -4952,7 +4952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]貴様！[fx8][nl][fx8][color:3]嵐[color:0]をどうした！[fx8]",
-   "en": "[speed:03][fx8]You![fx8][nl][fx8]What did you do with [color:3]Arashi[color:0]?![fx8]"
+   "en": "[speed:03][fx8]You bastard![fx8][nl][fx8]What did you do to [color:3]Arashi[color:0]?![fx8]"
   },
   {
    "id": "D5019",
@@ -5456,7 +5456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]領主が言ってたアレを操る力…[nl][wait:20]それはまだ他に何かいるってこと…",
-   "en": "[speed:04]The power to control that thing...[nl][wait:20]So someone else is still around..."
+   "en": "[speed:04]What the lord said--power to[nl]control that thing...[nl][nl][wait:20]That means something else is[nl]still out there..."
   },
   {
    "id": "D5082",
@@ -5776,7 +5776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あなたは記憶の中の世界で[nl]偽りを暴く力を示しました",
-   "en": "[speed:04]In the world within memory,[nl]you showed power to expose lies."
+   "en": "[speed:04]In the world of memories,[nl]you showed the power[nl][nl]to expose falsehoods."
   },
   {
    "id": "D5122",
@@ -5784,7 +5784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よって、[color:1]試練[color:0]達成となります",
-   "en": "Therefore, your [color:1]trial[color:0] is complete."
+   "en": "Therefore, the [color:1]Trial[color:0] is complete."
   },
   {
    "id": "D5123",
@@ -6192,7 +6192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "その世界は[nl]あなたの記憶の世界であって",
-   "en": "That world[nl]is a world inside your memories,"
+   "en": "That world is a world of[nl]your memories,"
   },
   {
    "id": "D5174",
@@ -6200,7 +6200,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "実際にあなたの知っている[nl]国ではありません",
-   "en": "It is not the country[nl]you actually know."
+   "en": "not the country you know[nl]in reality."
   },
   {
    "id": "D5175",
@@ -7176,7 +7176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（ここは記憶から作られた世界…[nl][wait:20][fx4]　前[fx4]のように悪人だとは限らないか）",
-   "en": "(This is a world made from[nl][wait:20]memory...[fx4] He[fx4] may not be bad.)"
+   "en": "(This is a world made from[nl]memory...[wait:20] [fx4]He[fx4] might not be[nl][nl]a villain like before...)"
   },
   {
    "id": "D5297",
@@ -8320,7 +8320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "魔物の封印された場所を[nl]探さないといけないけど[nl][nl][color:6]城[color:0]は崩れていて[nl][color:6]倉庫[color:0]しか入れなかった…[nl][nl][color:3]カイル先生[color:0]が[color:6]城[color:0]や伝説のことを[nl]調べたと言っていたから[nl][nl]何かわかるかもしれない",
-   "en": "I need to find where the[nl]monsters are sealed, but...[nl][nl]the [color:6]castle[color:0] has collapsed,[nl]only its [color:6]warehouse[color:0] was open...[nl][nl][color:3]Kyle-sensei[color:0] said he looked[nl]into the [color:6]castle[color:0] and the legend,[nl][nl]so he may know something."
+   "en": "I need to find where the[nl]monsters are sealed, but...[nl][nl]the [color:6]castle[color:0] has collapsed,[nl]only its [color:6]warehouse[color:0] was open...[nl][nl]They said [color:3]Kyle-sensei[color:0] looked[nl]into the [color:6]castle[color:0] and the legend,[nl][nl]so he may know something."
   },
   {
    "id": "D5440",

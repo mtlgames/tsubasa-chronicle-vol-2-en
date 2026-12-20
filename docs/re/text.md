@@ -81,6 +81,31 @@ All 11 overlays load at RAM `0x023197E0`. Overlay switcher `0x0201A378(slot)` ta
 - **Pointer count note (phase 4):** `0xFFFF` count is **1,531**; aligned-u32 scan excluding the overlay base literal `0x023197E0` finds **1,532** unique pointer targets (1,526 data refs + 160 code literal refs = 1,686 refs): `U0020` (a single fullwidth-space string at ov9_00+0x20) and one tail-shared suffix pointer `U6B0E` (at arm9 offset `0x144400`, targeting the suffix of `U6AB0`); 1,531 distinct terminators result. Both overlapping entries are extracted in `script/ui.json`.
 - **Relocation rule:** Because every pointer into `ov9_00` is a plain aligned 32-bit VA in `0x023197E0..0x02327C1E` (both in data tables and in code literal pools), Phase 4/7 must update **both** data-table pointers and the 160 code literal-pool pointers whenever `ov9_00` strings move. Also update the overlapping `U6B0E` pointer slot.
 
+### 3. UI messages built from fragments (**verified** from disassembly, phase 6 review; in-game check in phase 8)
+
+Arm9 data refs in `0x020F7xxx..0x02101xxx` are mostly one big all-strings index; a string's real uses are its
+code literal-pool refs and small tables next to code. Findings that bind the English (fixed in `ui.json`):
+- **Draw call `0x020477D8` / `0x02047778` (coloured)**: `r0` string, `r2`,`r3` = x,y px, `[sp+8]` = window width in
+  cells = the JP length. Fragments of one sentence sit at fixed x (JP glyphs x 12 px), so each English piece must
+  fill its own cells. **Phase 7: check whether text past `[sp+8]` cells is clipped**; many UI strings are longer than
+  their JP in cells (e.g. trade notices `0x0202CE70..`, card effect lines `0x020B4900` table where the u32 after each
+  string pointer is its cell count).
+- **Battle result `0x02064A00`** (table `0x02103290`, index x4): `memcpy` (`0x02006730`, byte count) of JP-sized
+  lengths: `U09A4` prefix (0x80 B, number at cell 3) + number + `U04D4` (6 B = 2 cells) / `U1C58` (14 B = 6 cells);
+  `U101C` (number at cell 4) + `U2688` (18 B); `U09B4` (number at cell 3) + `U2168` (16 B); card name + `U1034`, then
+  `U33AC` or `U2178`. English prefixes are exactly 3/4 cells; suffixes fit their byte caps.
+- **Numbers are drawn as glyph `0x92 + digit`** (`0x020650A8`, also shop `0x02054CC0`): **phase 7 must keep glyph ids
+  `0x92..0x9B` as digits** (`tools/final_build.py` reserves only `0x35`/`0x36`).
+- **Wireless notices `0x0202D3C4`, `0x0202DC20`**: name, then `U0EE4` at name+0 cells, then the activity at name+4 cells,
+  then `U246C` / `U2DAC`: `U0EE4` holds at most 4 cells.
+- **Card change `0x0204F030` / `0x0204F1B8`**: template `U3BC4` / `U3E34` at x=16 with `U076C` drawn at cell 2
+  (3 cells) and `U0D4C` at cell 6 (4 cells).
+- **New-game warning `0x0203E21C`**: `U3DEC` / `U2268` + `U2700` (cell 7) / `U3C84` / `U2AAC` / `U22A0` + `U228C`
+  (cell 8). **Save prompt** (`0x02045F98`, `0x0204DF5C`, `0x0207F9A0`): `U3A64` / `U1460`. **Mokona hand-over**
+  `0x0204F968`: `U1F38` / `U075C` (3 cells) + `U1394` (x=52). **Shop coins** `0x02054C38`: `U0D40` (4 cells),
+  number at x=96, `U0224`, then `U1F28` on the next line. Battle goal `0x020678B0`: `U2188` / `U1C68`.
+- `U2714` has no code ref (only string lists): likely unused.
+
 ---
 
 ## Control Codes (**verified** from disassembly; tokenized in script/ by `tools/extract.py`)

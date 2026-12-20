@@ -17,6 +17,7 @@ import ndspy.rom  # noqa: E402
 import ndsrom  # noqa: E402
 import extract  # noqa: E402
 import engfont  # noqa: E402
+import gfx  # noqa: E402
 
 ROM_PATH = extract.ROM_PATH
 OUT_DEFAULT = ROOT / "build" / "tsubasa2_en.nds"
@@ -239,14 +240,17 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
 
     # Redrawn graphics text: gfx/<group>.tsv rows `kind key file tiles_w note` (docs/graphics-brief.md).
     n_gfx = 0
+    swf = {}  # SWF_DATA.R00 chunk index -> new decompressed chunk (`swf` rows)
     for tsv in sorted((ROOT / "gfx").glob("*.tsv")):
         for line in tsv.read_text(encoding="utf-8").splitlines():
             cols = line.split("\t")
-            if len(cols) < 3 or cols[0] not in ("ancg", "arm9"):
+            if len(cols) < 3 or cols[0] not in ("ancg", "arm9", "swf"):
                 continue  # header / comment rows
             kind, key, path = cols[0], cols[1].strip(), ROOT / cols[2].strip()
             data = path.read_bytes()
-            if kind == "arm9":
+            if kind == "swf":
+                swf[int(key)] = data
+            elif kind == "arm9":
                 off = int(key, 16) - 0x02000000
                 if arm9[off:off + len(data)] != orig_arm9[off:off + len(data)]:
                     raise ValueError(f"{tsv.name}: arm9 {key} overlaps an earlier edit")
@@ -254,6 +258,16 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
             else:
                 rom.files[rom.filenames.idOf(key)] = data
             n_gfx += 1
+    if swf:  # repack: chunks 4-byte aligned (0x00 pad), (offset, size) table at arm9 0x02093B7C (docs/re/compression.md)
+        fid = rom.filenames.idOf("SWF_DATA/SWF_DATA.R00")
+        old, out = rom.files[fid], bytearray()
+        for i in range(1241):
+            o, s = struct.unpack_from("<II", orig_arm9, 0x93B7C + 8 * i)
+            out += b"\0" * (-len(out) % 4)
+            comp = gfx.compress_arika(swf[i]) if i in swf else old[o:o + s]
+            struct.pack_into("<II", arm9, 0x93B7C + 8 * i, len(out), len(comp))
+            out += comp
+        rom.files[fid] = bytes(out)
     if verbose:
         print(f"  graphics: {n_gfx} rows applied")
 

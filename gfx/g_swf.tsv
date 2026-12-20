@@ -1,0 +1,62 @@
+# kind	key	file	tiles_w	note (tools/gfx_g_swf.py)
+swf	32	gfx/out/g_swf/0032.bin	-	EXTRA RULES
+swf	33	gfx/out/g_swf/0033.bin	-	FIGHT TO THE FINISH
+swf	34	gfx/out/g_swf/0034.bin	-	ENEMY RUSH
+swf	45	gfx/out/g_swf/0045.bin	-	TURNS
+swf	57	gfx/out/g_swf/0057.bin	-	TURNS
+swf	69	gfx/out/g_swf/0069.bin	-	TURNS
+swf	81	gfx/out/g_swf/0081.bin	-	TURNS
+swf	46	gfx/out/g_swf/0046.bin	-	LEFT
+swf	58	gfx/out/g_swf/0058.bin	-	LEFT
+swf	70	gfx/out/g_swf/0070.bin	-	LEFT
+swf	82	gfx/out/g_swf/0082.bin	-	LEFT
+swf	459	gfx/out/g_swf/0459.bin	-	TURN
+swf	373	gfx/out/g_swf/0373.bin	-	ATTACK (1/3)
+swf	374	gfx/out/g_swf/0374.bin	-	ATTACK (2/3)
+swf	375	gfx/out/g_swf/0375.bin	-	ATTACK (3/3)
+swf	376	gfx/out/g_swf/0376.bin	-	DEF (1/2)
+swf	377	gfx/out/g_swf/0377.bin	-	DEF (2/2)
+swf	379	gfx/out/g_swf/0379.bin	-	EARTH / DRAGON (1/2)
+swf	380	gfx/out/g_swf/0380.bin	-	EARTH / DRAGON (2/2)
+swf	381	gfx/out/g_swf/0381.bin	-	CIRCLE / DANCE (1/3)
+swf	382	gfx/out/g_swf/0382.bin	-	CIRCLE / DANCE (2/3)
+swf	383	gfx/out/g_swf/0383.bin	-	CIRCLE / DANCE (3/3)
+swf	384	gfx/out/g_swf/0384.bin	-	SKY / DEMON (1/2)
+swf	385	gfx/out/g_swf/0385.bin	-	SKY / DEMON (2/2)
+swf	386	gfx/out/g_swf/0386.bin	-	RISING / DRAGON (1/3)
+swf	387	gfx/out/g_swf/0387.bin	-	RISING / DRAGON (2/3)
+swf	388	gfx/out/g_swf/0388.bin	-	RISING / DRAGON (3/3)
+swf	389	gfx/out/g_swf/0389.bin	-	DEMON / BANE (1/2)
+swf	390	gfx/out/g_swf/0390.bin	-	DEMON / BANE (2/2)
+swf	391	gfx/out/g_swf/0391.bin	-	DRAGON / KING (1/3)
+swf	392	gfx/out/g_swf/0392.bin	-	DRAGON / KING (2/3)
+swf	393	gfx/out/g_swf/0393.bin	-	DRAGON / KING (3/3)
+swf	394	gfx/out/g_swf/0394.bin	-	CRAB HOTPOT / SPIN (1/4)
+swf	395	gfx/out/g_swf/0395.bin	-	CRAB HOTPOT / SPIN (2/4)
+swf	396	gfx/out/g_swf/0396.bin	-	CRAB HOTPOT / SPIN (3/4)
+swf	397	gfx/out/g_swf/0397.bin	-	CRAB HOTPOT / SPIN (4/4)
+swf	398	gfx/out/g_swf/0398.bin	-	QUAKE / DROP (1/2)
+swf	399	gfx/out/g_swf/0399.bin	-	QUAKE / DROP (2/2)
+swf	400	gfx/out/g_swf/0400.bin	-	DEVOUR / CANNON (1/3)
+swf	401	gfx/out/g_swf/0401.bin	-	DEVOUR / CANNON (2/3)
+swf	402	gfx/out/g_swf/0402.bin	-	DEVOUR / CANNON (3/3)
+swf	409	gfx/out/g_swf/0409.bin	-	HEAL (1/2)
+swf	410	gfx/out/g_swf/0410.bin	-	HEAL (2/2)
+swf	411	gfx/out/g_swf/0411.bin	-	SKILLS SEALED (1/7)
+swf	412	gfx/out/g_swf/0412.bin	-	SKILLS SEALED (2/7)
+swf	413	gfx/out/g_swf/0413.bin	-	SKILLS SEALED (3/7)
+swf	414	gfx/out/g_swf/0414.bin	-	SKILLS SEALED (4/7)
+swf	415	gfx/out/g_swf/0415.bin	-	SKILLS SEALED (5/7)
+swf	416	gfx/out/g_swf/0416.bin	-	SKILLS SEALED (6/7)
+swf	417	gfx/out/g_swf/0417.bin	-	SKILLS SEALED (7/7)
+swf	418	gfx/out/g_swf/0418.bin	-	CARD (1/3)
+swf	419	gfx/out/g_swf/0419.bin	-	CARD (2/3)
+swf	420	gfx/out/g_swf/0420.bin	-	CARD (3/3)
+swf	421	gfx/out/g_swf/0421.bin	-	SHUFFLE (1/4)
+swf	422	gfx/out/g_swf/0422.bin	-	SHUFFLE (2/4)
+swf	423	gfx/out/g_swf/0423.bin	-	SHUFFLE (3/4)
+swf	424	gfx/out/g_swf/0424.bin	-	SHUFFLE (4/4)
+swf	425	gfx/out/g_swf/0425.bin	-	BANNED (1/4)
+swf	426	gfx/out/g_swf/0426.bin	-	BANNED (2/4)
+swf	427	gfx/out/g_swf/0427.bin	-	BANNED (3/4)
+swf	428	gfx/out/g_swf/0428.bin	-	BANNED (4/4)
