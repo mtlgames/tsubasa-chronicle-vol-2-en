@@ -401,3 +401,31 @@ Minor review findings, deferred to one polish pass (translation.md). Tick each [
 - [ ] UE240 - クリームと生地にチョコを使用したオーソドックスなケーキ ("A standard cake with chocolate in the cream and the sponge.") - 生地 rendered as raw batter in a finished cake description. - Ingredients:[u0]Eggs, butter, flour, chocolate,[u0]fresh cream[u0][u0]A standard cake with chocolate in the[u0]cream and the sponge. In America,[u0]a pure white chocolate cake is called[u0]angel food cake; a pure black one is[u0]called devil's food cake.
 - [ ] D6759 - "fondant chocolat" vs "chocolate fondant" (D0480/D1145): pick one (also D6921)
 - [ ] D2922 - ちっこいにゃんこさん: "Little kitty" vs "little kitty lady" elsewhere; unify (also D3220)
+- [ ] D7794 - さすが噂のお店 - calque. Suggest: `No wonder this shop is the talk of the town.`
+- [ ] D7838 - 本当においしかった - "delicious" x3 in one speech. Suggest: `It was truly wonderful.`
+- [ ] D7956 - よぅ！邪魔するぜ - "I'm comin' in!" forceful; consider `Yo! Mind if I come in?` (also D8141)
+- [ ] D7966 - それじゃ - "Well then," repeated across customers; vary (D7921, D7936, D8151)
+- [ ] D7981 - 次もうまいお菓子、期待してるよ - stiff; `Can't wait for your next batch!` (D8168, D8181, D8192, D8030, D8044, D8056, D8255)
+- [ ] D8028 - だめ？ - "Please?" vs "Is that a no?" (D8042, D8239, D8253), optional
+- [ ] D8110 - 生クリーム - "whipped cream" more natural (D8166, D8167)
+- [ ] D7783 - おいしいアイス - title case "Yummy Ice Cream" vs lowercase elsewhere
+- [ ] D8179 - こんど特別に - drops "next time": `Could you make me a special one next time?`
+- [ ] D8931 - Kansai customer (せやなー, おおきに, あかん) - Kansai flavour mostly lost; add mild casual tone (D8923, D8934, D8937, D8943, D8946, D8957)
+- [ ] D8957 - オーダー間違えたらあかんわ - `You can't mess up an order.`
+- [ ] D8915 - stray capital after comma: `Um,[nl][wait:20]were you off your game today?` (D9032)
+- [ ] D8875 - 試してみてほしいな - `I'd love for you to try it.` (D8889, D8992, D9006)
+- [ ] D8958 - missing space after ellipsis: `I'll leave the bill here... See ya.`
+- [ ] D9040 - polite customer: `Excuse me.[nl][wait:20]May I place an order?`
+- [ ] D9051 - refined woman customer too casual: `Let me enjoy it right away.` (D9312)
+- [ ] D9117 - 調子の悪い日に来てしまって - `I'm sorry I came on a bad day for you...`
+- [ ] D9142 - 優しい味 - `a gentle, heartfelt taste` (D9280)
+- [ ] D9304 - すもも、退場するです - `Sumomo will take her leave now...`
+- [ ] D8813 - "Well then" repeated; vary (D8819, D8825, D8878, D9063, D9068, D9157, D9196)
+- [ ] U1460 - しますか？ - ` -- do it?` odd; ` -- proceed?`
+- [ ] U22A0 - ＳＴＡＲＴボタン / を押して下さい - clunky split; `START button:` + ` please press it.` (U228C)
+- [ ] U2158 - オレこんな所で - `Not in a place like this...`
+- [ ] U1598 - それだけだ - `That's all.`
+- [ ] U2318 - レアチーズケーキ - `No-Bake Cheesecake`
+- [ ] U1ED8 - 小悪魔のゼリー - `Imp Jelly` optional
+- [ ] U15B0 - 誉めてやる - `Consider yourself praised.` optional
+- [ ] U1160 - unverified staff/card names: Arika, Ryonfi (U17CC), Goujeil (U1B58), Bonde (U13E8)
