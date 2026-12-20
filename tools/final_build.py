@@ -92,6 +92,9 @@ def load_entries():
     return entries, docs
 
 
+RESERVED_GLYPHS = {0x00, 0x08, 0x35, 0x36} | set(range(0x92, 0x9C))
+
+
 def make_codec(texts, wireless_texts):
     wireless_pairs = set()
     for t in wireless_texts:
@@ -99,9 +102,8 @@ def make_codec(texts, wireless_texts):
     all_pairs = engfont.collect_pairs(texts)
     all_pairs.update(wireless_pairs)
     all_pairs.update(engfont.plain_pairs("?"))
-    # preserve Shift-JIS quote background glyph ids 0x35 '「' and 0x36 '」'
-    reserved = {0x35, 0x36}
-    free_ids = [i for i in range(engfont.GLYPH_COUNT) if i not in reserved]
+    # Preserve hardcoded glyphs: 0x00 space, 0x08 fallback, 0x35/0x36 quotes, 0x92..0x9B digits (0x02065108 / 0x02054CC0).
+    free_ids = [i for i in range(engfont.GLYPH_COUNT) if i not in RESERVED_GLYPHS]
     priority = sorted(wireless_pairs)
     rest = sorted(all_pairs - set(priority))
     ordered = priority + rest
@@ -138,7 +140,18 @@ def pack_overlay(orig_data, items):
     return bytes(buf), mapping, new_size
 
 
-def build_final(out_path=OUT_DEFAULT, verbose=True):
+def ui_single_line_cells(raw):
+    """Number of 12-px glyph cells before the first control/terminator halfword (<0 or >=0xFFFE)."""
+    n = 0
+    for i in range(0, len(raw), 2):
+        h = struct.unpack_from("<H", raw, i)[0]
+        if h >= 0x8000:
+            break
+        n += 1
+    return n
+
+
+def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=None):
     entries, docs = load_entries()
     eff = {eid: effective_text(e) for eid, e in entries.items()}
     # Collect pair cells from dialogue/UI texts and wireless prompts.
@@ -155,6 +168,18 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
     ov = {fid: bytes(rom.files[fid]) for fid in range(11)}
     orig_sizes = {fid: len(ov[fid]) for fid in range(11)}
 
+    writes = []
+
+    def put(off, data, by, expect=None):
+        """Route every arm9 write through one logger; fails on wrong original bytes or overlapping edits."""
+        cur = bytes(orig_arm9[off:off + len(data)])
+        if expect is not None and cur != expect:
+            raise ValueError(f"{by}: arm9+{off:#x} expected {expect.hex()}, found {cur.hex()}")
+        if bytes(arm9[off:off + len(data)]) != cur:
+            raise ValueError(f"{by}: arm9+{off:#x}..{off + len(data):#x} overlaps an earlier write")
+        writes.append(f"{off:X} {cur.hex()} {bytes(data).hex()} {by}")
+        arm9[off:off + len(data)] = data
+
     # Dialogue overlays.
     ptrs = struct.unpack_from(f"<{extract.DLG_COUNT}I", orig_arm9, extract.DLG_PTR_OFF)
     dlg_groups = {fid: [] for fid in range(1, 11)}
@@ -167,6 +192,7 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
         raw = codec.encode(eff[eid], "dialogue")
         dlg_groups[fid].append((old_off, eid, raw))
         dlg_old[mid] = (fid, old_off)
+    assert sum(len(v) for v in dlg_groups.values()) == extract.DLG_COUNT
     dlg_new = {}
     new_sizes = {}
     for fid in range(1, 11):
@@ -177,26 +203,107 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
         new_sizes[fid] = new_size
         if verbose:
             print(f"  ov fid {fid:2d}: {len(items)} dialogue strings, bytes {new_size:#x} (orig {orig_sizes[fid]:#x})")
+    dlg_ptr_block = bytearray()
+    string_rows = []
     for mid in range(extract.DLG_COUNT):
         fid, old_off = dlg_old[mid]
-        struct.pack_into("<I", arm9, extract.DLG_PTR_OFF + 4 * mid, extract.OVA + dlg_new[fid][old_off])
+        assert ptrs[mid] == extract.OVA + old_off
+        new_va = extract.OVA + dlg_new[fid][old_off]
+        dlg_ptr_block += struct.pack("<I", new_va)
+        string_rows.append(f"D{mid:04d}\t{new_va:08X}")
+    put(extract.DLG_PTR_OFF, bytes(dlg_ptr_block), "dlg_ptrs")
 
     # UI overlay.
     starts, refs, base_refs = extract.scan_ui_starts(orig_arm9, orig_sizes[0])
     ui_items = []
+    ui_cells = {}
+    ui_raw_by_va = {}
     for old_off in starts:
         eid = f"U{old_off:04X}"
         raw = codec.encode(eff[eid], "ui")
         ui_items.append((old_off, eid, raw))
+        ui_cells[eid] = ui_single_line_cells(raw)
+        ui_raw_by_va[extract.OVA + old_off] = (eid, raw)
+    assert len(ui_items) == len([k for k in entries if k.startswith("U")])
     new0, uimap, new_size0 = pack_overlay(ov[0], ui_items)
     ov[0] = new0
     new_sizes[0] = new_size0
     if verbose:
         print(f"  ov fid  0: {len(ui_items)} UI strings, bytes {new_size0:#x} (orig {orig_sizes[0]:#x})")
-    for old_off, slots in refs.items():
-        newval = extract.OVA + uimap[old_off]
+    for old_off in starts:
+        string_rows.append(f"U{old_off:04X}\t{extract.OVA + uimap[old_off]:08X}")
+    for old_off, slots in sorted(refs.items()):
+        old_va = extract.OVA + old_off
+        new_va = extract.OVA + uimap[old_off]
+        expect = struct.pack("<I", old_va)
+        new_b = struct.pack("<I", new_va)
         for slot in slots:
-            struct.pack_into("<I", arm9, slot, newval)
+            put(slot, new_b, f"ui_ptr_U{old_off:04X}", expect=expect)
+
+    # Patch card ability table (0x020B43DC..0x020B49A8, 53 records x 28 B) cell counts so English lines aren't clipped.
+    # Slots in 0x02036F40: trigger = 0..11 (max 12), effect line 1 = 0x0C..0x19 (max 14), line 2 = 0x1A.. (max 12).
+    ABILITY_CAPS = (12, 14, 12)
+    for pos in range(0xB43DC, 0xB49A8, 28):
+        aid, p1, c1, p2, c2, p3, c3 = struct.unpack_from("<7I", orig_arm9, pos)
+        for idx_k, (p_off, p_va, orig_c) in enumerate(((pos + 8, p1, c1), (pos + 16, p2, c2), (pos + 24, p3, c3))):
+            if p_va == 0:
+                continue
+            eid, _ = ui_raw_by_va[p_va]
+            nc = ui_cells[eid]
+            if nc > ABILITY_CAPS[idx_k]:
+                raise ValueError(f"ability {aid:#x} field {idx_k} ({eid}) needs {nc} cells > slot cap {ABILITY_CAPS[idx_k]}")
+            if nc != orig_c:
+                put(p_off, struct.pack("<I", nc), f"ability_cap_{aid:#x}_{eid}", expect=struct.pack("<I", orig_c))
+
+    # Patch the 14 clipped literal 0x020477D8/0x02047778 draw calls (mov r0, #imm / slot literal pool words).
+    def mov_r0(imm):
+        assert 0 <= imm <= 0xFF
+        return struct.pack("<I", 0xE3A00000 | imm)
+
+    def patch_mov(va, orig_imm, new_imm, label):
+        if new_imm != orig_imm:
+            put(va - 0x02000000, mov_r0(new_imm), label, expect=mov_r0(orig_imm))
+
+    def patch_u32(va, orig_val, new_val, label):
+        if new_val != orig_val:
+            put(va - 0x02000000, struct.pack("<I", new_val), label, expect=struct.pack("<I", orig_val))
+
+    # Group 1: Save & quit prompt (0x0203356C: U3004, then U301C)
+    c_u3004 = max(11, ui_cells["U3004"])
+    patch_mov(0x0203354C, 11, c_u3004, "cap_U3004")
+    patch_mov(0x02033578, 11, c_u3004, "slot_U301C")
+    # Group 2: Save load / corrupt / touch notices (0x0203EF60, 0x0203EFDC, 0x0203F410)
+    patch_mov(0x0203EF38, 11, max(11, ui_cells["U2FEC"]), "cap_U2FEC")
+    patch_mov(0x0203EFB4, 15, max(15, ui_cells["U3C64"]), "cap_U3C64")
+    patch_mov(0x0203F3F0, 10, max(10, ui_cells["U2CD4"]), "cap_U2CD4")
+    # Group 3: Unreadable save 3-line notice (0x0203F028: U34B8, U1DA8, U3988)
+    c_u34b8 = max(12, ui_cells["U34B8"])
+    c_u1da8 = max(7, ui_cells["U1DA8"])
+    patch_mov(0x0203F000, 12, c_u34b8, "cap_U34B8")
+    patch_mov(0x0203F034, 12, c_u34b8, "slot_U1DA8")
+    patch_mov(0x0203F03C, 7, c_u1da8, "cap_U1DA8")
+    patch_mov(0x0203F070, 19, c_u34b8 + c_u1da8, "slot_U3988")
+    # Group 4: Bottom-left status box labels (0x02046010: U2890 Saving., 0x02046404: U050C Settings)
+    patch_mov(0x02045FF0, 3, max(3, ui_cells["U2890"]), "cap_U2890")
+    patch_mov(0x020463E4, 2, max(2, ui_cells["U050C"]), "cap_U050C")
+    # Group 5: Card-change dialog (0x0204F0EC: U232C at slot 0x1C2, then U0D1C Cancel at pool 0x0204F45C)
+    c_u232c = max(8, ui_cells["U232C"])
+    patch_mov(0x0204F0CC, 8, c_u232c, "cap_U232C")
+    patch_u32(0x0204F45C, 0x1CA, 0x1C2 + c_u232c, "slot_U0D1C")
+    # Group 6: Battle rule banner (0x02067854: U2A34 at slot 0x1C2, U33DC at pool 0x02068444)
+    c_u2a34 = max(9, ui_cells["U2A34"])
+    patch_mov(0x02067834, 9, c_u2a34, "cap_U2A34")
+    patch_u32(0x02068444, 0x1CB, 0x1C2 + c_u2a34, "slot_U33DC")
+    patch_mov(0x02067868, 11, max(11, ui_cells["U33DC"]), "cap_U33DC")
+    # Group 7: Wireless battle rule settings (0x0207088C: U33F4, U21A8, U15D4)
+    c_u33f4 = max(11, ui_cells["U33F4"])
+    c_u21a8 = max(7, ui_cells["U21A8"])
+    patch_mov(0x0207086C, 11, c_u33f4, "cap_U33F4")
+    patch_mov(0x02070898, 11, c_u33f4, "slot_U21A8")
+    patch_mov(0x020708CC, 18, c_u33f4 + c_u21a8, "slot_U15D4")
+    patch_mov(0x020708D4, 5, max(5, ui_cells["U15D4"]), "cap_U15D4")
+    # Group 8: Cafe ingredients header (0x02074D6C: U07F4)
+    patch_mov(0x02074D44, 3, max(3, ui_cells["U07F4"]), "cap_U07F4")
 
     # Overlay table sizes (ramSize = word 2 at entry offset 8).
     ovt = bytearray(rom.arm9OverlayTable)
@@ -211,7 +318,7 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
         new_arena = (extract.OVA + max_ov + 0xFF) & ~0xFF
         if new_arena >= 0x02400000:
             raise ValueError("expanded overlays exceed main RAM: arena lo %#x" % new_arena)
-        struct.pack_into("<I", arm9, 0x5814, new_arena)
+        put(0x5814, struct.pack("<I", new_arena), "arena_lo", expect=struct.pack("<I", 0x02329C80))
         if verbose:
             print(f"  raised arena lo to {new_arena:#x}")
 
@@ -227,16 +334,16 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
         raw = encode_wireless(eff[eid])
         if len(raw) > 0x20:
             raise ValueError("wireless prompt too long for 32-byte slot (%d bytes): %s" % (len(raw), eid))
-        arm9[off:off + 0x20] = raw + b"\x00" * (0x20 - len(raw))
+        put(off, raw + b"\x00" * (0x20 - len(raw)), f"wireless_{eid}")
         if verbose:
             print(f"  wireless {eid}: {eff[eid]!r} -> {len(raw)-1} bytes")
 
-    # Replace font table; keep original quote glyphs 0x35/0x36.
+    # Replace font table; keep reserved hardcoded glyphs verbatim from original ROM.
     font = bytearray(codec.font_table())
     orig_font = orig_arm9[engfont.FONT_OFFSET:engfont.FONT_OFFSET + engfont.FONT_BYTES]
-    for g in (0x35, 0x36):
+    for g in RESERVED_GLYPHS:
         font[g * 18:(g + 1) * 18] = orig_font[g * 18:(g + 1) * 18]
-    arm9[engfont.FONT_OFFSET:engfont.FONT_OFFSET + engfont.FONT_BYTES] = font
+    put(engfont.FONT_OFFSET, bytes(font), "eng_font_table")
 
     # Redrawn graphics text: gfx/<group>.tsv rows `kind key file tiles_w note` (docs/graphics-brief.md).
     n_gfx = 0
@@ -252,24 +359,24 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
                 swf[int(key)] = data
             elif kind == "arm9":
                 off = int(key, 16) - 0x02000000
-                if arm9[off:off + len(data)] != orig_arm9[off:off + len(data)]:
-                    raise ValueError(f"{tsv.name}: arm9 {key} overlaps an earlier edit")
-                arm9[off:off + len(data)] = data
+                put(off, data, f"gfx_{tsv.stem}_{key}")
             else:
                 rom.files[rom.filenames.idOf(key)] = data
             n_gfx += 1
     if swf:  # repack: chunks 4-byte aligned (0x00 pad), (offset, size) table at arm9 0x02093B7C (docs/re/compression.md)
         fid = rom.filenames.idOf("SWF_DATA/SWF_DATA.R00")
         old, out = rom.files[fid], bytearray()
+        swf_tbl = bytearray()
         for i in range(1241):
             o, s = struct.unpack_from("<II", orig_arm9, 0x93B7C + 8 * i)
             out += b"\0" * (-len(out) % 4)
             comp = gfx.compress_arika(swf[i]) if i in swf else old[o:o + s]
-            struct.pack_into("<II", arm9, 0x93B7C + 8 * i, len(out), len(comp))
+            swf_tbl += struct.pack("<II", len(out), len(comp))
             out += comp
+        put(0x93B7C, bytes(swf_tbl), "swf_offset_table")
         rom.files[fid] = bytes(out)
     if verbose:
-        print(f"  graphics: {n_gfx} rows applied")
+        print(f"  graphics: {n_gfx} rows applied, arm9 writes: {len(writes)}")
 
     rom.arm9 = bytes(arm9)
     rom.arm9OverlayTable = bytes(ovt)
@@ -279,6 +386,16 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_bytes(data)
+    if write_log is None and out_path.resolve() == OUT_DEFAULT.resolve():
+        write_log = ROOT / "build" / "arm9_writes.txt"
+    if write_log is not None:
+        Path(write_log).parent.mkdir(parents=True, exist_ok=True)
+        Path(write_log).write_text("\n".join(writes) + "\n", encoding="utf-8", newline="\n")
+    if strings_tsv is None and out_path.resolve() == OUT_DEFAULT.resolve():
+        strings_tsv = ROOT / "build" / "strings.tsv"
+    if strings_tsv is not None:
+        Path(strings_tsv).parent.mkdir(parents=True, exist_ok=True)
+        Path(strings_tsv).write_text("\n".join(string_rows) + "\n", encoding="utf-8", newline="\n")
     if verbose:
         print("wrote", out_path, len(data), "bytes")
     return out_path

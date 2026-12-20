@@ -85,17 +85,12 @@ All 11 overlays load at RAM `0x023197E0`. Overlay switcher `0x0201A378(slot)` ta
 
 Arm9 data refs in `0x020F7xxx..0x02101xxx` are mostly one big all-strings index; a string's real uses are its
 code literal-pool refs and small tables next to code. Findings that bind the English (fixed in `ui.json`):
-- **Draw call `0x020477D8` / `0x02047778` (coloured)**: `r0` string, `r2`,`r3` = x,y px, `[sp+8]` = window width in
-  cells = the JP length. Fragments of one sentence sit at fixed x (JP glyphs x 12 px), so each English piece must
-  fill its own cells. **Phase 7: check whether text past `[sp+8]` cells is clipped**; many UI strings are longer than
-  their JP in cells (e.g. trade notices `0x0202CE70..`, card effect lines `0x020B4900` table where the u32 after each
-  string pointer is its cell count).
+- **Draw call `0x020477D8` / `0x02047778` (coloured) -> core `0x020475CC`**: `r0` string, `r2`,`r3` = x,y px, `[sp+8]` = cell count (`r4`). **Verified in phase 7**: `0x020475CC` clears/uploads/displays exactly `r4` cells (clipping anything past `r4` and overflowing into subsequent tile slots). `tools/final_build.py` patches all 53 card-ability table cell counts (`0x020B43DC..0x020B49A8`, fitting existing VRAM slots `0..11`/`12..25`/`26+`) and all 14 clipped literal draw call sites (21 instructions/pool words with original-byte checks).
 - **Battle result `0x02064A00`** (table `0x02103290`, index x4): `memcpy` (`0x02006730`, byte count) of JP-sized
   lengths: `U09A4` prefix (0x80 B, number at cell 3) + number + `U04D4` (6 B = 2 cells) / `U1C58` (14 B = 6 cells);
   `U101C` (number at cell 4) + `U2688` (18 B); `U09B4` (number at cell 3) + `U2168` (16 B); card name + `U1034`, then
   `U33AC` or `U2178`. English prefixes are exactly 3/4 cells; suffixes fit their byte caps.
-- **Numbers are drawn as glyph `0x92 + digit`** (`0x020650A8`, also shop `0x02054CC0`): **phase 7 must keep glyph ids
-  `0x92..0x9B` as digits** (`tools/final_build.py` reserves only `0x35`/`0x36`).
+- **Numbers are drawn as glyph `0x92 + digit`** (`0x020650A8`, also shop `0x02054CC0`): **fixed in phase 7** (`tools/final_build.py` preserves `RESERVED_GLYPHS = {0x00, 0x08, 0x35, 0x36} | 0x92..0x9B` verbatim from the original font table).
 - **Wireless notices `0x0202D3C4`, `0x0202DC20`**: name, then `U0EE4` at name+0 cells, then the activity at name+4 cells,
   then `U246C` / `U2DAC`: `U0EE4` holds at most 4 cells.
 - **Card change `0x0204F030` / `0x0204F1B8`**: template `U3BC4` / `U3E34` at x=16 with `U076C` drawn at cell 2
