@@ -1,0 +1,18 @@
+{
+ "source": "arm9.bin Shift-JIS live wireless prompts",
+ "encoding": "shift_jis",
+ "entries": [
+  {
+   "id": "W020A02E8",
+   "ptr": "0x020A02E8",
+   "jp": "このカードでトレードしますか？",
+   "en": ""
+  },
+  {
+   "id": "W020A0308",
+   "ptr": "0x020A0308",
+   "jp": "このカードでトレードしますか？",
+   "en": ""
+  }
+ ]
+}

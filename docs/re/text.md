@@ -32,7 +32,7 @@ Strings in `ov9_00..ov9_10` are arrays of little-endian `s16` (`uint16`) values:
 | `0x0123..0x0161` | `0x8340..0x837E` | `-0x821D` | Katakana `ァ`..`ミ` |
 | `0x0162..0x0178` | `0x8380..0x8396` | `-0x821E` | Katakana `ム`..`ヶ` |
 
-- **`0x0179..0x06FF` (1,415 kanji):** custom-ordered subset (NOT Shift-JIS order; e.g., `0x017D..0x0185` are `一二三四五六七八九`, `[01D8]=次`, `[03BB]=世`, `[03BC]=界`, `[019C]=出`, `[0280]=発` — verified in-game on `msg[1]` = `次の世界に出発だよ～！` in `work/qa/recon_story3/sheet.png`). No kanji-to-SJIS table exists in `arm9.bin`; Phase 4 will build and cross-check `tbl/jp.tbl` for all 1,415 kanji from rendered 12x12 glyph bitmaps + script context.
+- **`0x0179..0x06FF` (1,415 kanji):** custom-ordered subset (NOT Shift-JIS order; e.g., `0x017D..0x0185` are `一二三四五六七八九`, `[01D8]=次`, `[03BB]=世`, `[03BC]=界`, `[019C]=出`, `[0280]=発` — verified in-game on `msg[1]` = `次の世界に出発だよ～！` in `work/qa/recon_story3/sheet.png`). No kanji-to-SJIS table exists in `arm9.bin`; Phase 4 built and cross-checked `tbl/jp.tbl` for all 1,415 kanji from rendered 12x12 glyph bitmaps + script context (all 1,792 glyph mappings are distinct; `tools/extract_check.py` verifies). Font/script quirk: glyph `0x0465` is the `園` bitmap and is used by the script as the yen symbol in `千園`/`園（えん）` lines, while `0x0554` is the `円` bitmap (used in `陣円舞`); the literal glyph text is preserved.
 - **Special positive placeholders in `ov9_00`:** `0x1014` (192x), `0x1000` (1x), `0x2000` (1x). Renderer `0x020227D0` checks `if (code > 0x800) code = 8` (`0x0008` = `？`), so these are blank/unmapped placeholder codes. Preserve verbatim unless proven otherwise.
 
 ---
@@ -60,9 +60,10 @@ All 11 overlays load at RAM `0x023197E0`. Overlay switcher `0x0201A378(slot)` ta
 
 - Every single pointer (`0` bad out of 9,980) lands inside its assigned overlay at an even offset and matches `0xFFFF` count 1:1.
 
-### 2. System/UI Overlay (`ov9_00`, `slot = 1`, 1,531 strings) (**verified**)
+### 2. System/UI Overlay (`ov9_00`, `slot = 1`, 1,531 terminated spans; 1,532 pointer targets) (**verified**)
 - Size `0x0E440` (`0x023197E0..0x02327C20`), `0xFFFF` count = **1,531**.
-- Referenced by **1,526** `u32` pointers in `arm9.bin` data tables (`0x02080000..0x021839B8`, excluding `0x020F7E04..0x021019F4`) PLUS **160** `u32` literal-pool pointers in `arm9.bin` code (`0x02000000..0x02080000`, excluding `0x023197E0` base and `0x02329C80` arena-lo). Zero pointers outside `ov9_00`!
+- Referenced by **1,526** `u32` pointers in `arm9.bin` data tables (`0x02080000..0x021839B8`, excluding `0x020F7E04..0x021019F4`) PLUS **160** `u32` literal-pool pointers in `arm9.bin` code (`0x02000000..0x02080000`, excluding `0x023197E0` base and `0x02329C80` arena-lo): 1,686 pointer refs (excluding the single base literal at arm9 offset `0xB5C`, value `0x023197E0`). Zero pointers outside `ov9_00`!
+- The refs hit **1,532 unique pointer-target offsets**: 1,531 distinct `0xFFFF`-terminated spans plus one extra pointer (`0x02144400` -> `ov9_00+0x6B0E`) to a tail-shared suffix (`教えてくれるかもしれないよ！`) of `U6AB0` (`ov9_00+0x6AB0`). Both are extracted as separate script entries so the shared suffix can be translated independently; `tools/extract_check.py` allows only exact shared-suffix overlaps and requires every real pointer target and every `0xFFFF` to be covered (all gaps are `0x00` padding).
 - Major `arm9.bin` data tables pointing into `ov9_00`:
   - `0x0209013C` (52 ptrs): card effects / abilities
   - `0x0209101C` (359 ptrs): card names / list
@@ -77,12 +78,14 @@ All 11 overlays load at RAM `0x023197E0`. Overlay switcher `0x0201A378(slot)` ta
   - `0x0216CFD0` (99 ptrs): location / area / shop names
   - `0x02171F70` (160 ptrs): Mokona's Fortune (`モコナ占い`) readings
   - `0x021829F4` (117 ptrs): **Ending credits / staff roll** (`「ツバサクロニクル　Ｖｏｌ．２」`, `■原作`, `ＣＬＡＭＰ`, ...)
-- **Relocation rule:** Because every pointer into `ov9_00` is a plain aligned 32-bit VA in `0x023197E0..0x02327C1E` (both in data tables and in code literal pools), Phase 4/7 must update **both** data-table pointers and the 160 code literal-pool pointers whenever `ov9_00` strings move.
+- **Pointer count note (phase 4):** `0xFFFF` count is **1,531**; aligned-u32 scan excluding the overlay base literal `0x023197E0` finds **1,532** unique pointer targets (1,526 data refs + 160 code literal refs = 1,686 refs): `U0020` (a single fullwidth-space string at ov9_00+0x20) and one tail-shared suffix pointer `U6B0E` (at arm9 offset `0x144400`, targeting the suffix of `U6AB0`); 1,531 distinct terminators result. Both overlapping entries are extracted in `script/ui.json`.
+- **Relocation rule:** Because every pointer into `ov9_00` is a plain aligned 32-bit VA in `0x023197E0..0x02327C1E` (both in data tables and in code literal pools), Phase 4/7 must update **both** data-table pointers and the 160 code literal-pool pointers whenever `ov9_00` strings move. Also update the overlapping `U6B0E` pointer slot.
 
 ---
 
-## Control Codes (**verified** from disassembly)
-**Critical distinction:** There are **TWO** `0xFFFE` encodings depending on whether the string is in `ov9_01..ov9_10` (dialogue) or `ov9_00` (UI/system)!
+## Control Codes (**verified** from disassembly; tokenized in script/ by `tools/extract.py`)
+**Critical distinction:** There are **TWO** `0xFFFE` encodings depending on whether the string is in `ov9_01..ov9_10` (dialogue) or `ov9_00` (UI/system).
+In `script/*.json`, dialogue controls are `[name:digits]` tokens (e.g. `[nl]`, `[color:1]`, `[wait:02]`, `[call:00102]`; each argument is one decimal digit 0..9), UI controls are `[u0]`/`[u1]`/`[u2]`/`[u3]`/`[u5]`, and the three special placeholder codes are `[ph1000]`/`[ph1014]`/`[ph2000]`.
 
 ### A. Dialogue Control Codes (`ov9_01..ov9_10`, tokenizer `0x020532F4`)
 - `0xFFFF` (`-1`): end of string (token `0x15`).
