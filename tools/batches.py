@@ -42,7 +42,9 @@ JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
-TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
+# control codes and placeholders; must survive translation. UI [u1][uN] is one colour code (N = colour, U5810
+# `[u1][u2]...[u1][u5]`), so its [uN] is never a free newline.
+TOKEN = re.compile(r"\[u1\]\[u\d\]|\[[^\]\n]*\]")
 FREE = {"[nl]", "[u0]", "[u2]"}  # layout newline tokens: English may add/move/remove to wrap lines
 VARIABLE = r"\[(?:var|ui|call)[^\]]*\]"  # codes the engine fills at runtime
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # no printf strings in this game
@@ -134,7 +136,7 @@ def limit_label(entry):
 
 def lines(en):
     """The English as the box shows it, one string per line (our newline tokens split lines)."""
-    s = re.sub(r"\[(?:nl|u0|u2)\]", "\n", en)
+    s = re.sub(r"(?<!\[u1\])\[(?:nl|u0|u2)\]", "\n", en)
     return TOKEN.sub("", s.replace(NEWLINE, "\n")).split("\n")
 
 

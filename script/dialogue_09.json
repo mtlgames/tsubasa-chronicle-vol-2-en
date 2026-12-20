@@ -8248,7 +8248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やったぁ、ありがとう！[nl][wait:20]次もおいしいお菓子、期待してるね！",
-   "en": "Yay, thank you![nl][wait:20]Expect tasty sweets next time!"
+   "en": "Yay, thank you![nl][wait:20]Can't wait for more tasty sweets!"
   },
   {
    "id": "D9831",
@@ -8256,7 +8256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Well then, thanks for the meal![nl][wait:20]Bye, [color:3]little kitty lady[color:0]!"
+   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
   },
   {
    "id": "D9832",
@@ -8344,7 +8344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ん〜〜[nl][nl]どれもおいしいけど[nl][wait:20]これも最高〜〜！[nl][nl]次は[color:1]チョコレート[color:0]を減らしてくれたらもっと最高になるかも！[nl][nl]試してみてほしいな[nl][wait:20]だめ？",
-   "en": "[speed:04]Mmm~[nl][nl]It's all tasty, but[nl][wait:20]this is the best~~![nl][nl]Next time, less [color:1]chocolate[color:0] might[nl]make it even better![nl][nl]I'd love you to try it.[nl][wait:20]Okay?"
+   "en": "[speed:04]Mmm~[nl][nl]It's all tasty, but[nl][wait:20]this is the best~~![nl][nl]Next time, less [color:1]chocolate[color:0] might[nl]make it even better![nl][nl]I'd love you to try it.[nl][wait:20]Would you mind?"
   },
   {
    "id": "D9843",
@@ -8360,7 +8360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やったぁ、ありがとう！[nl][wait:20]次もおいしいお菓子、期待してるね！",
-   "en": "Yay, thank you![nl][wait:20]Expect tasty sweets next time!"
+   "en": "Yay, thank you![nl][wait:20]Can't wait for more tasty sweets!"
   },
   {
    "id": "D9845",
@@ -8368,7 +8368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Well then, thanks for the meal![nl][wait:20]Bye, [color:3]little kitty lady[color:0]!"
+   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
   },
   {
    "id": "D9846",
@@ -8528,7 +8528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お邪魔します[nl][wait:20]オーダーよろしいですか？",
-   "en": "Excuse me.[nl][wait:20]Are you ready to order?"
+   "en": "Excuse me.[nl][wait:20]May I order?"
   },
   {
    "id": "D9866",
@@ -8552,7 +8552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]フォンダンショコラ[color:0]を[nl]よろしくお願いします",
-   "en": "I'll have the[nl][color:1]Fondant Chocolat[color:0], please."
+   "en": "I'll have the[nl][color:1]Fondant au Chocolat[color:0], please."
   },
   {
    "id": "D9869",
@@ -8560,7 +8560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]フォンダンショコラ[color:0]ですね",
-   "en": "[color:1]Fondant Chocolat[color:0], right?"
+   "en": "[color:1]Fondant au Chocolat[color:0], right?"
   },
   {
    "id": "D9870",

@@ -86,6 +86,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 黒わんわん | Kuro-wan-wan | | Fai's nickname for Kurogane | Kuro-wan-pup, Kuro-wanwan |
 | めきょ | Bweep! | | Mokona's eye-pop SFX | Mekyo |
 | 黒網 | Kurogane | | game typo for 黒鋼 | Kuroami |
+| 星火 | Xing Huo | | official name | Seika |
 | 蒼氷 | Sohi | | Kurogane's sword (Del Rey) | Souhi |
 | 志勇草薙 | Kusanagi Shiyu | | Western order | Shiyuu |
 | すぐやる課 | Do-It-Now Section | | City Hall section | Quick Action Desk |

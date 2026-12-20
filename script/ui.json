@@ -2087,7 +2087,7 @@
    "box": "ui",
    "max": 38,
    "jp": "星火",
-   "en": "Seika"
+   "en": "Xing Huo"
   },
   {
    "id": "U04CC",
@@ -2351,7 +2351,7 @@
    "box": "ui",
    "max": 38,
    "jp": "星火",
-   "en": "Seika"
+   "en": "Xing Huo"
   },
   {
    "id": "U05D4",
@@ -3031,7 +3031,7 @@
    "box": "ui",
    "max": 38,
    "jp": "さんに",
-   "en": "-san's "
+   "en": "-san: "
   },
   {
    "id": "U087C",
@@ -3351,7 +3351,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＨＰが",
-   "en": "HP is now "
+   "en": "HP "
   },
   {
    "id": "U09BC",
@@ -7431,7 +7431,7 @@
    "box": "ui",
    "max": 38,
    "jp": "　　森野　あるじ",
-   "en": "  Morino Aruji"
+   "en": "  Aruji Morino"
   },
   {
    "id": "U2458",
@@ -7647,7 +7647,7 @@
    "box": "ui",
    "max": 38,
    "jp": "死ねないんだよね",
-   "en": "I can't afford to die."
+   "en": "I can't die, you know."
   },
   {
    "id": "U2674",
@@ -7663,7 +7663,7 @@
    "box": "ui",
    "max": 38,
    "jp": "に上がりました！",
-   "en": " went up to!"
+   "en": " reached!"
   },
   {
    "id": "U269C",
@@ -7727,7 +7727,7 @@
    "box": "ui",
    "max": 38,
    "jp": "を押してください。",
-   "en": "please press."
+   "en": " please press it."
   },
   {
    "id": "U273C",
@@ -8295,7 +8295,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ルームを見つけたの！",
-   "en": "I found a room!"
+   "en": "Mokona found a room!"
   },
   {
    "id": "U2D34",
@@ -8343,7 +8343,7 @@
    "box": "ui",
    "max": 38,
    "jp": "を申し込まれました。",
-   "en": " received a request."
+   "en": " request received."
   },
   {
    "id": "U2DC4",
@@ -8495,7 +8495,7 @@
    "box": "ui",
    "max": 38,
    "jp": "俺を本気にさせたのは",
-   "en": "The reason I got serious"
+   "en": "The one who got me serious..."
   },
   {
    "id": "U2F8C",
@@ -8503,7 +8503,7 @@
    "box": "ui",
    "max": 38,
    "jp": "強くなりてえんだよ！",
-   "en": "is I wanna get stronger!"
+   "en": "I wanna get stronger!"
   },
   {
    "id": "U2FA4",
@@ -8711,7 +8711,7 @@
    "box": "ui",
    "max": 38,
    "jp": "バトル演出　　　　オン",
-   "en": "Battle FX          ON"
+   "en": "Battle Effects     ON"
   },
   {
    "id": "U3214",
@@ -8719,7 +8719,7 @@
    "box": "ui",
    "max": 38,
    "jp": "バトル演出　　　　オフ",
-   "en": "Battle FX          OFF"
+   "en": "Battle Effects     OFF"
   },
   {
    "id": "U322C",
@@ -9255,7 +9255,7 @@
    "box": "ui",
    "max": 38,
    "jp": "相手にセーブがありません。",
-   "en": "Foe has no save data."
+   "en": "The other player has no save data."
   },
   {
    "id": "U3918",
@@ -9375,7 +9375,7 @@
    "box": "ui",
    "max": 38,
    "jp": "自分にトレードできるカードが",
-   "en": "Cards you can trade yourself"
+   "en": "Cards that can be traded to you"
   },
   {
    "id": "U3AE4",
@@ -9383,7 +9383,7 @@
    "box": "ui",
    "max": 38,
    "jp": "相手がトレードできるカードを",
-   "en": "Cards the foe can trade"
+   "en": "Cards the other player can trade"
   },
   {
    "id": "U3B04",
@@ -9463,7 +9463,7 @@
    "box": "ui",
    "max": 38,
    "jp": "相手がすでに持っているカードは",
-   "en": "Cards the foe already has"
+   "en": "Cards the other player already has"
   },
   {
    "id": "U3C44",
@@ -9519,7 +9519,7 @@
    "box": "ui",
    "max": 38,
    "jp": "相手にトレードを拒否されました。",
-   "en": "Foe refused the trade."
+   "en": "The other player refused the trade."
   },
   {
    "id": "U3D38",
@@ -9695,7 +9695,7 @@
    "box": "ui",
    "max": 38,
    "jp": "なの！[u2]攻撃力と防御力が上がったよ！",
-   "en": "Now![u2]Attack and Defense went up!"
+   "en": "![u2]Attack and Defense went up!"
   },
   {
    "id": "U4074",
@@ -9719,7 +9719,7 @@
    "box": "ui",
    "max": 38,
    "jp": "さぁ、今日のラッキーカードは[u2]何かなぁ？",
-   "en": "Now, I wonder what today's[u2]lucky card is?"
+   "en": "Now, Mokona wonders what today's[u2]lucky card is!"
   },
   {
    "id": "U40F4",
@@ -10303,7 +10303,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]最高の運勢かも！[u2][u2]なんでも思い通りになりそうな[u2]予感がするよ！[u2]",
-   "en": "Ta-da![u2]Top luck![u2][u2]I feel like everything will[u2]go your way![u2]"
+   "en": "Bweep![u2]Top luck![u2][u2]Mokona's got a feeling everything[u2]will go your way![u2]"
   },
   {
    "id": "U53E4",
@@ -10327,7 +10327,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]とってもいい日なの♪[u2][u2]おうちでじっとしてると、[u2]もったいないよ！[u2]",
-   "en": "Ta-da![u2]It's a very good day![u2][u2]Staying cooped up at home[u2]would be a waste![u2]"
+   "en": "Bweep![u2]It's a very good day![u2][u2]Staying cooped up at home[u2]would be a waste![u2]"
   },
   {
    "id": "U54F8",
@@ -10351,7 +10351,7 @@
    "box": "ui",
    "max": 38,
    "jp": "キミの努力に応じて、[u2]運命が変化していく予感がするの[u2][u2]素直な気持ちでがんばってみて！[u2]",
-   "en": "I feel fate will change[u2]according to your efforts.[u2][u2]Try with an honest heart![u2]"
+   "en": "Mokona feels fate will change[u2]according to your efforts.[u2][u2]Try with an honest heart![u2]"
   },
   {
    "id": "U561C",
@@ -10367,7 +10367,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]新しい友だちが[u2]増えそうな予感がするの！[u2][u2]付き合いの輪が広がりそうだよ！[u2]",
-   "en": "Ta-da![u2]I feel you may make[u2]new friends![u2][u2]Your circle may grow wider![u2]"
+   "en": "Bweep![u2]Mokona feels you may make[u2]new friends![u2][u2]Your circle may grow wider![u2]"
   },
   {
    "id": "U56E4",
@@ -10399,7 +10399,7 @@
    "box": "ui",
    "max": 38,
    "jp": "[u1][u2]『口は災いの元』[u1][u5]！[u2][u2]冗談をいうときは、[u2]気をつけて言うように心がけてね[u2]",
-   "en": "[u1][u2]'Loose lips sink ships'[u1][u5]![u2][u2]When telling jokes,[u2]be careful how you say them.[u2]"
+   "en": "[u1][u2]'A careless tongue brings trouble'[u1][u5]![u2][u2]When telling jokes,[u2]be careful how you say them.[u2]"
   },
   {
    "id": "U5874",
@@ -10431,7 +10431,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]難しいことを覚えるのに、[u2]とってもいい日なの！[u2][u2]いろいろな事に挑戦してみてね[u2]",
-   "en": "Ta-da![u2]A great day to learn[u2]difficult things![u2][u2]Try all sorts of challenges![u2]"
+   "en": "Bweep![u2]A great day to learn[u2]difficult things![u2][u2]Try all sorts of challenges![u2]"
   },
   {
    "id": "U5A14",
@@ -10439,7 +10439,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]新しいことに挑戦してみて！[u2][u2]苦手なことが、一気に得意に[u2]なるかもしれないよ！[u2]",
-   "en": "Ta-da![u2]Try something new![u2][u2]What you're bad at may suddenly[u2]become your strength![u2]"
+   "en": "Bweep![u2]Try something new![u2][u2]What you're bad at may suddenly[u2]become your strength![u2]"
   },
   {
    "id": "U5A7C",
@@ -10471,7 +10471,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは[u1][u2]『時間』[u1][u5]なの[u2][u2]約束の時間には遅れないよう、[u2]気をつけてね！[u2]",
-   "en": "Today's keyword is[u1][u2]'time'[u1][u5].[u2][u2]Be careful not to be late[u2]for your appointments![u2]"
+   "en": "Today's keyword is [u1][u2]'time'[u1][u5].[u2][u2]Be careful not to be late[u2]for your appointments![u2]"
   },
   {
    "id": "U5C24",
@@ -10527,7 +10527,7 @@
    "box": "ui",
    "max": 38,
    "jp": "[u1][u2]『残り物には福がある』[u1][u5][u2][u2]たまには慌てずに、[u2]ゆっくり行くのもいいかも[u2]しれないよ！",
-   "en": "[u1][u2]'Fortune comes to leftovers'[u1][u5][u2][u2]Sometimes it's fine to slow down[u2]and not rush.[u2]"
+   "en": "[u1][u2]'Good things come to those who wait'[u1][u5][u2][u2]Sometimes it's fine to slow down[u2]and not rush.[u2]"
   },
   {
    "id": "U5F1C",
@@ -10575,7 +10575,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、牛乳、[u0]チョコレート[u0]　[u0]　[u0]チョコを混ぜた珍しいプリン。甘すぎず、少し大人の味がする。",
-   "en": "Ingredients:[u0]Eggs, milk,[u0]Chocolate[u0] [u0] [u0]Chocolate pudding with a rich taste.[u0]Not too sweet--a bit grown-up."
+   "en": "Ingredients:[u0]Eggs, milk,[u0]chocolate[u0] [u0] [u0]An unusual chocolate pudding.[u0]Not too sweet--a bit grown-up."
   },
   {
    "id": "U61C4",
@@ -10607,7 +10607,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]なんだかドキドキすることが[u2]おこりそう！[u2][u2]なにか新しいことを[u2]発見できるかもしれないよ[u2]",
-   "en": "Pu![u2]Something to make your heart[u2]race might be coming![u2][u2]You might discover[u2]something new!"
+   "en": "Bweep![u2]Something to make your heart[u2]race might be coming![u2][u2]You might discover[u2]something new!"
   },
   {
    "id": "U6394",
@@ -10615,7 +10615,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]嬉しい知らせがありそうな[u2]予感がするの！[u2][u2]みんなで祝ってあげると、[u2]盛り上がると思うよ[u2]",
-   "en": "Pu![u2]Mokona has a feeling that[u2]good news is coming![u2][u2]Celebrate it with everyone,[u2]and it'll be even more fun!"
+   "en": "Bweep![u2]Mokona has a feeling that[u2]good news is coming![u2][u2]Celebrate it with everyone,[u2]and it'll be even more fun!"
   },
   {
    "id": "U6408",
@@ -10631,7 +10631,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]一気に飛躍していける[u2]運気を感じるの！[u2][u2]チャンスを逃さないよう、[u2]集中して過ごすといいよ[u2]",
-   "en": "Pu![u2]I sense luck that will let[u2]you leap forward![u2][u2]Don't miss your chance--[u2]stay focused all day!"
+   "en": "Bweep![u2]Mokona senses luck that will let[u2]you leap forward![u2][u2]Don't miss your chance--[u2]stay focused all day!"
   },
   {
    "id": "U64F4",
@@ -10703,7 +10703,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]いつもと違う行動を心がけて[u2]みるといいかも！[u2][u2]今まで知らなかったことに[u2]出会えるかもしれないよ[u2]",
-   "en": "Pu![u2]Try doing something different[u2]from usual today![u2][u2]You might run into things[u2]you never knew before!"
+   "en": "Bweep![u2]Try doing something different[u2]from usual today![u2][u2]You might run into things[u2]you never knew before!"
   },
   {
    "id": "U693C",
@@ -10711,7 +10711,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]いろいろな人から、[u2]幸運を分けてもらえそうなの！[u2][u2]びっくりするような事を[u2]教えてもらえるかも！[u2]",
-   "en": "Pu![u2]Mokona feels like you'll get[u2]luck from all kinds of people![u2][u2]Someone might teach you[u2]something amazing!"
+   "en": "Bweep![u2]Mokona feels like you'll get[u2]luck from all kinds of people![u2][u2]Someone might teach you[u2]something amazing!"
   },
   {
    "id": "U69B8",
@@ -10768,7 +10768,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]今日はとってもいい日なの！[u2][u2]たくさんのお友達が一緒だと、[u2]今までよりずぅ〜っと仲良く[u2]なれるよ♪[u2]",
-   "en": "Pu![u2]Today is a super great day![u2][u2]With lots of friends around,[u2]you'll get way, way closer[u2]than ever before!"
+   "en": "Bweep![u2]Today is a super great day![u2][u2]With lots of friends around,[u2]you'll get way, way closer[u2]than ever before!"
   },
   {
    "id": "U6CA4",
@@ -10776,7 +10776,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]お友達と、とっても楽しい[u2]思い出が作れそうな予感がするの[u2][u2]別れる時には、[u2]ちゃんとお礼を言おうね[u2]",
-   "en": "Pu![u2]Mokona has a feeling[u2]you'll make wonderful memories[u2]with your friends![u2][u2]When you part, be sure to[u2]say thank you properly!"
+   "en": "Bweep![u2]Mokona has a feeling[u2]you'll make wonderful memories[u2]with your friends![u2][u2]When you part, be sure to[u2]say thank you properly!"
   },
   {
    "id": "U6D24",
@@ -10856,7 +10856,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]みんなと一緒にいると[u2][u2]楽しいことが[u2]いっぱい起こるかも！[u2][u2]でも、[u2]仲間はずれは絶対にダメだよ！[u2]",
-   "en": "Pu![u2]When you're with everyone,[u2][u2]lots of fun things[u2]might happen![u2][u2]But never, ever[u2]leave anyone out!"
+   "en": "Bweep![u2]When you're with everyone,[u2][u2]lots of fun things[u2]might happen![u2][u2]But never, ever[u2]leave anyone out!"
   },
   {
    "id": "U7234",
@@ -10864,7 +10864,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]いつもと、ちょっと違う考え方に[u2]挑戦してみて！[u2][u2]びっくりするくらい、[u2]いい結果がでるかもしれないよ！[u2]",
-   "en": "Pu![u2]Try a way of thinking that's[u2]a little different![u2][u2]You might get an amazing result!"
+   "en": "Bweep![u2]Try a way of thinking that's[u2]a little different![u2][u2]You might get an amazing result!"
   },
   {
    "id": "U72B8",
@@ -10888,7 +10888,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]今日のキーワードは、[u2][u1][u2]『幸せ探し』[u1][u5]なの♪[u2][u2]意外と近くにあったりするから、[u2]探してみてね[u2]",
-   "en": "Pu![u2]Today's keyword is:[u2][u1][u2]'Happiness hunt'[u1][u5]![u2][u2]It might be surprisingly close[u2]by, so look for it!"
+   "en": "Bweep![u2]Today's keyword is:[u2][u1][u2]'Happiness hunt'[u1][u5]![u2][u2]It might be surprisingly close[u2]by, so look for it!"
   },
   {
    "id": "U7444",
@@ -11024,7 +11024,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、牛乳、バター、[u0]小麦粉、チョコレート生クリーム、フルーツ　[u0]チョコレートと相性が抜群のバナナを材料に使ったクレープ。",
-   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]flour, chocolate cream, fruit[u0]A crepe made with banana,[u0]a perfect match for chocolate."
+   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]flour, chocolate, fresh cream, fruit[u0]A crepe made with banana,[u0]a perfect match for chocolate."
   },
   {
    "id": "U7D40",
@@ -11096,7 +11096,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]思いがけないプレゼントが[u2]あるかもしれないの！[u2][u2]素直に喜んでいいよ！[u2]でも、感謝の気持ちを忘れちゃ[u2]だめだよ[u2]",
-   "en": "Pu![u2]An unexpected present[u2]might be waiting for you![u2][u2]It's okay to be happy![u2]But don't forget to feel[u2]grateful!"
+   "en": "Bweep![u2]An unexpected present[u2]might be waiting for you![u2][u2]It's okay to be happy![u2]But don't forget to feel[u2]grateful!"
   },
   {
    "id": "U822C",
@@ -11152,7 +11152,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]なんだか、いいことがたくさん[u2]おきそうなの！[u2][u2]身の回りの整頓をしてみると[u2]懐かしい物が見つかるかも[u2]しれないよ[u2]",
-   "en": "Pu![u2]Mokona thinks lots of good[u2]things are coming![u2][u2]If you tidy up your things,[u2]you might find something[u2]nostalgic!"
+   "en": "Bweep![u2]Mokona thinks lots of good[u2]things are coming![u2][u2]If you tidy up your things,[u2]you might find something[u2]nostalgic!"
   },
   {
    "id": "U860C",
@@ -11232,7 +11232,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2][u2]新しい友だちができたり、[u2]今までの仲間と楽しい思い出を[u2]作るチャンスがありそうなの！[u2][u2]積極的な態度が決め手だよ[u2]",
-   "en": "Pu![u2][u2]You might make new friends,[u2]or make fun memories with[u2]your current friends![u2][u2]A positive attitude is key!"
+   "en": "Bweep![u2][u2]You might make new friends,[u2]or make fun memories with[u2]your current friends![u2][u2]A positive attitude is key!"
   },
   {
    "id": "U8BAC",
@@ -11256,7 +11256,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]人のために何かをやってあげると[u2]いいことがあるかもしれないよ！[u2][u2]少しくらい大変なことでも、[u2]一生懸命やってあげてね♪[u2]",
-   "en": "Pu![u2]Doing something for others[u2]might bring something good![u2][u2]Even if it's a little hard,[u2]give it your best for them!"
+   "en": "Bweep![u2]Doing something for others[u2]might bring something good![u2][u2]Even if it's a little hard,[u2]give it your best for them!"
   },
   {
    "id": "U8D64",
@@ -11264,7 +11264,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]滅多にないチャンスがくるかも！[u2]夢や希望が膨らみそう！[u2][u2]幸運におぼれずがんばっておくと[u2]もっと良くなるからがんばって[u2]",
-   "en": "Pu![u2]A rare chance might come![u2]Dreams and hopes may grow![u2][u2]Don't get drunk on luck--keep[u2]working, and things will get[u2]even better!"
+   "en": "Bweep![u2]A rare chance might come![u2]Dreams and hopes may grow![u2][u2]Don't get drunk on luck--keep[u2]working, and things will get[u2]even better!"
   },
   {
    "id": "U8DF8",
@@ -11272,7 +11272,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2][u2]みんなと一緒に行動すると、[u2]信じられないくらい、[u2]楽しいことが起こるかも！[u2][u2]最高に幸せな気分に[u2]なれそうなの！[u2]",
-   "en": "Pu![u2][u2]When you act together[u2]with everyone, incredibly[u2]fun things might happen![u2][u2]Mokona thinks you'll feel[u2]super happy!"
+   "en": "Bweep![u2][u2]When you act together[u2]with everyone, incredibly[u2]fun things might happen![u2][u2]Mokona thinks you'll feel[u2]super happy!"
   },
   {
    "id": "U8E8C",
@@ -11280,7 +11280,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]なんだか、とぉ〜っても[u2]うれしいことが起きそうなの！[u2][u2]お友達も喜んでくれて、[u2]すっごく幸せな気分に[u2]なりそうなの♪[u2]",
-   "en": "Pu![u2]Mokona feels something[u2]super, super wonderful[u2]is about to happen![u2][u2]Your friends will be happy,[u2]and you'll feel so very happy!"
+   "en": "Bweep![u2]Mokona feels something[u2]super, super wonderful[u2]is about to happen![u2][u2]Your friends will be happy,[u2]and you'll feel so very happy!"
   },
   {
    "id": "U8F20",
@@ -11288,7 +11288,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]とってもいい日がやってきそう[u2]なの！[u2][u2]でも、自慢はだめだよ！[u2]みんなに感謝すると、[u2]もっと楽しい日になりそうだよ！[u2]",
-   "en": "Pu![u2]A really great day seems[u2]to be on its way![u2][u2]But no bragging, okay?[u2]If you thank everyone,[u2]the day will be even more fun!"
+   "en": "Bweep![u2]A really great day seems[u2]to be on its way![u2][u2]But no bragging, okay?[u2]If you thank everyone,[u2]the day will be even more fun!"
   },
   {
    "id": "U8FB4",
@@ -11296,7 +11296,7 @@
    "box": "ui",
    "max": 38,
    "jp": "人の話はよく聞いてみてね[u2][u2]なんでもない話の中に、[u2]誰も気づかなかった[u1][u2]『ひらめき』[u1][u5]が[u2]たくさん隠れてるかもしれないよ[u2]",
-   "en": "Listen carefully to what others[u2]say![u2][u2]Even in ordinary talk,[u2][u1][u2]'flash of insight'[u1][u5] that[u2]nobody noticed could be[u2]hidden all around!"
+   "en": "Listen carefully to what others[u2]say![u2][u2]Even in ordinary talk,[u2]lots of [u1][u2]'flashes of insight'[u1][u5][u2]that nobody noticed could be[u2]hidden away!"
   },
   {
    "id": "U9048",
@@ -11352,7 +11352,7 @@
    "box": "ui",
    "max": 38,
    "jp": "あまり気分の乗らない日に[u2]なりそうなの！[u2][u2]そんな時は[u1][u2]『正座』[u1][u5]をして、[u2]背筋を伸ばしてみるといいよ！[u2]気合いが入るかも",
-   "en": "It might be a day when you[u2]don't feel much like it![u2][u2]When that happens, try[u1][u2]'sitting on your heels'[u1][u5],[u2]straighten your back,[u2]and you might get fired up!"
+   "en": "It might be a day when you[u2]don't feel like doing much![u2][u2]When that happens, try[u2][u1][u2]'sitting on your heels'[u1][u5],[u2]straighten your back,[u2]and you might get fired up!"
   },
   {
    "id": "U9454",
@@ -11376,7 +11376,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、牛乳、バター、[u0]チョコレート[u0]　[u0]　[u0]チョコチップが散りばめられたアイスクリーム。アイスとチョコレートの食感がおもしろい。",
-   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]chocolate[u0] [u0] [u0]Ice cream sprinkled with[u0]chocolate chips. The mix of ice[u0]and chocolate textures is fun."
+   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]chocolate[u0] [u0] [u0]Ice cream sprinkled with[u0]chocolate chips. The mix of[u0]ice cream and chocolate is fun."
   },
   {
    "id": "U9610",
@@ -11408,7 +11408,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは、[u2][u1][u2]『誠実さ』[u1][u5]なの！[u2]人に接する態度がポイントだよ[u2][u2]ラッキーカラーは[u1][u3]『ベージュ』[u1][u5][u2]だよ",
-   "en": "Today's keyword is:[u2][u1][u2]'Sincerity'[u1][u5]![u2]The key is how you treat others.[u2][u2]The lucky color is[u1][u3]'Beige'[u1][u5][u2]for you!"
+   "en": "Today's keyword is:[u2][u1][u2]'Sincerity'[u1][u5]![u2]The key is how you treat others.[u2][u2]The lucky color is [u1][u3]'Beige'[u1][u5][u2]for you!"
   },
   {
    "id": "U986C",
@@ -11480,7 +11480,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、牛乳、バター、[u0]小麦粉、チョコレート生クリーム[u0]　[u0]チョコレートを材料に使ったクレープ。溶けかけのチョコレートがとてもおいしそう。",
-   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]flour, chocolate cream[u0] [u0]A crepe made with chocolate.[u0]The half-melted chocolate[u0]looks so delicious."
+   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]flour, chocolate, fresh cream[u0] [u0]A crepe made with chocolate.[u0]The half-melted chocolate[u0]looks so delicious."
   },
   {
    "id": "U9DC8",
@@ -11512,7 +11512,7 @@
    "box": "ui",
    "max": 38,
    "jp": "イヤなことが、パッ！って、[u2]なくなっちゃう日なの[u2][u2]キミが笑ってると、[u2]みんなも楽しく過ごせるの[u2]大事なのは、[u1][u2]『笑顔』[u1][u5]だよ[u2]",
-   "en": "A day when bad things vanish[u2]in a flash![u2][u2]When you smile,[u2]everyone can have a good time.[u2]What matters is[u1][u2]'your smile'[u1][u5]!"
+   "en": "A day when bad things vanish[u2]in a flash![u2][u2]When you smile,[u2]everyone can have a good time.[u2]What matters is [u1][u2]'your smile'[u1][u5]!"
   },
   {
    "id": "UA038",
@@ -11584,7 +11584,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ひどくがっかりしちゃうことが[u2]あるかも……[u2][u2]でも[u1][u2]『つまんないなぁ』[u1][u5]って[u2]思うと、ツキを逃がしちゃう[u2]から、がんばってみて！[u2]",
-   "en": "You might be terribly[u2]disappointed...[u2][u2]But if you think[u1][u2]'this is boring'[u1][u5],[u2]your luck will slip away,[u2]so hang in there!"
+   "en": "You might be terribly[u2]disappointed...[u2][u2]But if you think [u1][u2]'this is no fun'[u1][u5],[u2]your luck will slip away,[u2]so hang in there!"
   },
   {
    "id": "UA5B4",
@@ -11592,7 +11592,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]自由な気持ちで、[u2]のんびりできそうなの！[u2][u2]お部屋で好きなことをしても[u2]いいし、お友達とどこかへ[u2]出かけてもいいかもしれないよ！[u2]",
-   "en": "Pu![u2]You can relax and feel[u2]free today![u2][u2]You can do what you like[u2]in your room, or go out[u2]somewhere with friends!"
+   "en": "Bweep![u2]You can relax and feel[u2]free today![u2][u2]You can do what you like[u2]in your room, or go out[u2]somewhere with friends!"
   },
   {
    "id": "UA654",
@@ -11624,7 +11624,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは[u1][u2]『光』[u1][u5]なの！[u2][u2]苦手な科目の宿題も[u1][u2][u2]『スタンドの明かり』[u1][u5]をつけて[u2]勉強すると、はかどりそうだよ[u2]",
-   "en": "Today's keyword is[u1][u2]'Light'[u1][u5]![u2][u2]Homework for subjects you dislike[u1][u2][u2]should go well with 'a desk lamp'[u1][u5][u2]lit while you study![u2]"
+   "en": "Today's keyword is [u1][u2]'Light'[u1][u5]![u2][u2]Even homework in your weak subjects[u2]goes well if you study by[u1][u2][u2]'desk lamp light'[u1][u5]![u2]"
   },
   {
    "id": "UA8D4",
@@ -11640,7 +11640,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]今日のキーワードは、[u2][u1][u2]『収拾』[u1][u5]なの！[u2][u2]今までキミが育ててきた知識や[u2]友情が、喜びや楽しみとなって[u2]あらわれるかも[u2]",
-   "en": "Ta-da![u2]Today's keyword is,[u2][u1][u2]'Tidying up'[u1][u5]![u2][u2]The knowledge and friendship you have[u2]nurtured may appear as joy and fun![u2]"
+   "en": "Bweep![u2]Today's keyword is[u2][u1][u2]'Pulling together'[u1][u5]![u2][u2]The knowledge and friendships you've[u2]built up may turn into joy and fun![u2]"
   },
   {
    "id": "UAA14",
@@ -11672,7 +11672,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]な〜んにも心配がなくって、[u2]とっても幸せな日になりそうなの[u2][u2]みんなに優しくしてあげると、[u2]キミの中の幸せも、もっと大きく[u2]なるよ♪[u2]",
-   "en": "Ta-da![u2]There's nothing at all to worry about,[u2]so it looks like a very happy day![u2][u2]If you are kind to everyone,[u2]the happiness inside you will grow[u2]even bigger![u2]"
+   "en": "Bweep![u2]Nothing at all to worry about![u2]Looks like a super happy day![u2][u2]If you're kind to everyone,[u2]the happiness inside you will grow[u2]even bigger![u2]"
   },
   {
    "id": "UAC9C",
@@ -11704,7 +11704,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]楽しいこといっぱい！[u2]幸せ気分もい〜っぱいなの♪[u2][u2]今までやりたくなかったことも、[u2]いまなら、簡単に出来ちゃうかも[u2]チャレンジしてみて[u2]",
-   "en": "Ta-da![u2]Lots of fun things![u2]And so much happiness![u2][u2]Even things you never felt like doing[u2]might be easy now![u2]Give them a try![u2]"
+   "en": "Bweep![u2]Lots of fun things![u2]And so much happiness![u2][u2]Even things you never felt like doing[u2]might be easy now![u2]Give them a try![u2]"
   },
   {
    "id": "UAF2C",
@@ -11736,7 +11736,7 @@
    "box": "ui",
    "max": 38,
    "jp": "がんばってもダメな時は[u2]ガッカリするよね[u2][u2]そんな時は[u1][u1]『テレビ』[u1][u5]を観て、気分[u2]転換すると、何かのきっかけが[u2]つかめるかもしれないよ！[u2]",
-   "en": "When you try hard and it still fails,[u2]you feel let down, right?[u2][u2]At times like that, watch[u1][u1]'TV'[u1][u5][u2]and change your mood. You might find[u2]a clue to something![u2]"
+   "en": "When you try hard and it still fails,[u2]you feel let down, right?[u2][u2]At times like that, watch [u1][u1]'TV'[u1][u5][u2]to refresh yourself. You might just[u2]find a breakthrough![u2]"
   },
   {
    "id": "UB1BC",
@@ -11752,7 +11752,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]みんなから、一目おかれそうな[u2]予感がするの！[u2][u2]でも、油断は大敵なの！まわりに[u2]気を配ることを忘れないでいると[u2]さらに実力がつくハズだよ[u2]",
-   "en": "Ta-da![u2]I sense that everyone will look up[u2]to you![u2][u2]But carelessness is your worst enemy![u2]If you keep an eye on people around[u2]you, your skills will grow even more![u2]"
+   "en": "Bweep![u2]Mokona has a feeling everyone will[u2]look up to you![u2][u2]But don't let your guard down![u2]Stay considerate of those around you,[u2]and your skills will grow even more![u2]"
   },
   {
    "id": "UB30C",
@@ -11768,7 +11768,7 @@
    "box": "ui",
    "max": 38,
    "jp": "意外な出来事にあわてそうな[u2]感じがするの[u2][u2]予定どおりに物事が進まず、[u2]不愉快に思うかもしれないけど、[u2][u2]しっかり片付けておけば[u2]きっと大丈夫だよ！[u2]",
-   "en": "I feel like an unexpected event[u2]might leave you flustered.[u2][u2]Things may not go as planned,[u2]and you may feel upset, but[u2][u2]if you tidy things up properly,[u2]it will surely be all right![u2]"
+   "en": "Mokona feels like a surprise might[u2]leave you flustered.[u2][u2]Things may not go as planned,[u2]and you may feel upset, but[u2][u2]if you sort everything out properly,[u2]it'll surely be fine![u2]"
   },
   {
    "id": "UB45C",
@@ -11784,7 +11784,7 @@
    "box": "ui",
    "max": 38,
    "jp": "みんなに注目される[u2]いい出来事がありそうな[u2]予感がするの！[u2][u2]でも、嬉しくなって、大袈裟な事[u2]を言ったり、嘘をついたりすると[u2]信用をなくすから気をつけてね！",
-   "en": "I have a feeling something good[u2]will happen that makes everyone[u2]pay attention to you![u2][u2]But if joy makes you exaggerate,[u2]say something overblown or tell lies,[u2]you will lose trust, so be careful![u2]"
+   "en": "Mokona has a feeling something good[u2]will happen and get everyone's[u2]attention![u2][u2]Just don't get carried away and[u2]exaggerate or tell lies, or you'll[u2]lose their trust! Be careful![u2]"
   },
   {
    "id": "UB5B0",
@@ -11808,7 +11808,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは、[u2][u1][u2]『目に見えないもの』[u1][u5]なの[u2][u2][u1][u2]『声』[u1][u5]とか、[u1][u2]『思いやり』[u1][u5]とか[u2]考えてみると色々ありそうだね[u2]",
-   "en": "Today's keyword is,[u2][u1][u2]'Things you cannot see'[u1][u5].[u2][u2][u1][u2]'Voices'[u1][u5], for example,[u1][u2]'kindness'[u1][u5], and so on.[u2]If you think about it, there are many![u2]"
+   "en": "Today's keyword is[u2][u1][u2]'Things you can't see'[u1][u5].[u2][u2]Like [u1][u2]'voices'[u1][u5] or [u1][u2]'kindness'[u1][u5]![u2]Think about it--there are lots![u2]"
   },
   {
    "id": "UB7B4",
@@ -11944,7 +11944,7 @@
    "box": "ui",
    "max": 38,
    "jp": "楽しみにしていた予定が[u2]変わってしまいそうなの[u2][u2]でも、楽しいことがちょっと先に[u2]なっただけだよ！[u2][u2]けっして、[u1][u2]『つまんないな』[u1][u5]って[u2]思わないでね！[u2]",
-   "en": "A plan you were looking forward to[u2]may have to change.[u2][u2]But fun things are only a little[u2]further ahead![u2][u2]Never let yourself think,[u1][u2]'How boring!'[u1][u5][u2]"
+   "en": "A plan you were looking forward to[u2]may have to change.[u2][u2]But fun things are only a little[u2]further ahead![u2][u2]Don't ever think [u1][u2]'How boring!'[u1][u5][u2]"
   },
   {
    "id": "UC39C",
@@ -11960,7 +11960,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]とてもいいことがおきそうなの！[u2][u2]もしプレゼントとかもらった時は[u2]きちんとお礼を言うことを[u2]忘れないでね[u2][u2]相手の人にも、[u2]いい気持ちを返してあげられるよ[u2]",
-   "en": "Ta-da![u2]Something very good is sure to happen![u2][u2]If you get a present or the like,[u2]do not forget to say thank you[u2]properly![u2][u2]You can send good feelings back[u2]to the other person too![u2]"
+   "en": "Bweep![u2]Something really good is going[u2]to happen![u2][u2]If you get a present or something,[u2]don't forget to say thank you[u2]properly![u2][u2]You can send good feelings back[u2]to the other person too![u2]"
   },
   {
    "id": "UC514",
@@ -11976,7 +11976,7 @@
    "box": "ui",
    "max": 38,
    "jp": "キミの実力を試されることが[u2]おきそうな予感がするの！[u2][u2]精一杯がんばれば、[u2]がんばっただけの評価を受ける[u2]ことができそうだよ[u2][u2]でも、がんばっている「フリ」は[u2]だめだよ[u2]",
-   "en": "I have a feeling your true ability[u2]is about to be tested![u2][u2]If you give it your all,[u2]you should receive praise for all[u2]your effort.[u2][u2]But \"pretending\" to work hard[u2]will not do![u2]"
+   "en": "Mokona has a feeling your real skills[u2]are about to be tested![u2][u2]If you give it your all,[u2]you'll get credit for all[u2]your effort.[u2][u2]But just \"pretending\" to work hard[u2]won't cut it![u2]"
   },
   {
    "id": "UC694",
@@ -11984,7 +11984,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]昔出来なかった事に、[u2]チャレンジしてみるといいかも！[u2][u2]とってもカンタンにできるかも[u2]しれないよ[u2][u2]１度できれば[u2]２度目からは簡単だから、[u2]がんばってみて♪[u2]",
-   "en": "Ta-da![u2]You might want to try something[u2]you could not do in the past![u2][u2]It might be really easy for you now![u2][u2]Once you do it,[u2]the second time is easy, so[u2]give it your best shot![u2]"
+   "en": "Bweep![u2]Try doing something you couldn't[u2]do before![u2][u2]It might be really easy for you now![u2][u2]Once you do it,[u2]the second time's a breeze, so[u2]give it your best shot![u2]"
   },
   {
    "id": "UC754",
@@ -12000,7 +12000,7 @@
    "box": "ui",
    "max": 38,
    "jp": "人からいい影響を[u2]受けやすい時期だよ[u2][u2]でも自分のチカラを過信しないで[u2]広く感謝する気持ちを忘れちゃ[u2]いけないよ[u2][u2]周囲に気を配って、[u2]落ち着いた気持ちで[u2]過ごすといいの[u2]",
-   "en": "This is a time when you easily absorb[u2]good influence from others.[u2][u2]But do not overestimate your strength;[u2]never forget to feel grateful to all.[u2][u2]Pay attention to those around you,[u2]and spend your days with a calm heart.[u2]"
+   "en": "Right now it's easy to pick up[u2]good influences from others![u2][u2]Just don't get overconfident,[u2]and remember to be grateful to[u2]everyone around you![u2][u2]Look out for others, and try to[u2]keep your heart nice and calm![u2]"
   },
   {
    "id": "UC8D8",
@@ -12080,7 +12080,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]心に潜めていた願いが叶う[u2]予感がするの！[u2][u2]「今だ！」と思った、その瞬間を[u2]のがさないで[u2][u2]ぐずぐずしていると、チャンスは[u2]逃げていっちゃうよ[u2]判断力と実行力が決め手なの！[u2]",
-   "en": "Ta-da![u2]I have a feeling a wish hidden[u2]in your heart will come true![u2][u2]Do not miss it when you think \"Now!\"[u2][u2]If you dawdle, the chance will[u2]run away![u2]Judgment and quick action are the key![u2]"
+   "en": "Bweep![u2]Mokona has a feeling a secret wish[u2]in your heart will come true![u2][u2]Don't miss the moment you think[u2]\"Now!\"[u2][u2]If you dawdle, the chance will[u2]run away![u2]Judgment and quick action are the key![u2]"
   },
   {
    "id": "UD0B0",
@@ -12088,7 +12088,7 @@
    "box": "ui",
    "max": 38,
    "jp": "だれかと競争しそうな[u2]予感がするの！[u2][u2]今は、１番になることだけを[u2]目標にしないで！[u2][u2]ビリでもいいから[u2]ゴールを目標にまっすぐ確実に[u2]進むことを考えたほうがいいよ[u2][u2]あせりは禁物だよ！",
-   "en": "I have a feeling you may end up[u2]competing with someone![u2][u2]For now, do not make being first[u2]your only goal![u2][u2]Even last place is fine, so it is[u2]better to move straight and surely[u2]toward the goal![u2][u2]Rushing is a big no-no!"
+   "en": "Mokona has a feeling you might end up[u2]competing with someone![u2][u2]Right now, don't make being first[u2]your only goal![u2][u2]Even last place is fine, so just[u2]head straight and steady for the[u2]finish![u2][u2]Rushing is a big no-no!"
   },
   {
    "id": "UD180",
@@ -12104,7 +12104,7 @@
    "box": "ui",
    "max": 38,
    "jp": "変化の時が近づいている[u2]感じがするの！[u2][u2]今までのんびり過ごしてきた人は[u2]忙しくなって、[u2][u2]忙しかった人は[u2]落ち着いて考えなければいけない[u2]事態になりそう[u2][u2]気持ちの切り替えが決め手だよ！",
-   "en": "I feel like a time of change is[u2]approaching![u2][u2]Those who have taken it easy until now[u2]will become busy,[u2][u2]and those who were busy may face[u2]a situation where they must calm down[u2]and think.[u2][u2]Switching your mindset is the key!"
+   "en": "Mokona feels a time of change is[u2]coming up![u2][u2]If you've been taking it easy,[u2]things'll get busy,[u2][u2]and if you've been busy, you might[u2]need to slow down and think![u2][u2]Switching gears is the key!"
   },
   {
    "id": "UD328",
@@ -12120,7 +12120,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、バター、小麦粉、カスタード、フルーツ　[u0]　[u0]カスタードクリームといちごを使用したミルフィーユ。ナポレオン皇帝が被っていた帽子に似ていた事などから、ニホン国では長いことこの名で親しまれていた。",
-   "en": "Ingredients:[u0]Eggs, butter, flour, custard, fruit[u0][u0]A mille-feuille with custard cream and[u0]strawberries. In Nihon, this name has[u0]long been loved, as it looked like the[u0]hat Emperor Napoleon wore."
+   "en": "Ingredients:[u0]Eggs, butter, flour, custard, fruit[u0][u0]A mille-feuille with custard cream and[u0]strawberries. In Nihon Country, this[u0]name has long been loved, as it looked[u0]like the hat Emperor Napoleon wore."
   },
   {
    "id": "UD4D0",
@@ -12160,7 +12160,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、バター、小麦粉、カスタード、フルーツ　[u0]　[u0]生地を特徴的な格子模様で焼き上げたフランスのパイ。その名には会話という意味があり、一説には１８世紀の流行小説エミリーの会話からつけられたといわれている。",
-   "en": "Ingredients:[u0]Eggs, butter, flour, custard, fruit[u0][u0]A French pie with its crust baked in a[u0]distinctive lattice pattern. Its name[u0]means conversation; one theory says[u0]it comes from the conversations in[u0]Emily, a popular 18th-century novel."
+   "en": "Ingredients:[u0]Eggs, butter, flour, custard, fruit[u0][u0]A French pie with its crust baked in a[u0]distinctive lattice pattern. Its name[u0]means conversation; one theory says[u0]it comes from the popular 18th-century[u0]novel 'Emily's Conversations.'"
   },
   {
    "id": "UD910",
@@ -12192,7 +12192,7 @@
    "box": "ui",
    "max": 38,
    "jp": "気持ちが落ち着かない日なの[u2]何をしても上手にできない[u2]感じがするかも…[u2][u2]でも、そんな時は大きく深呼吸[u2]して、[u1][u2]『絶対にだいじょうぶ』[u1][u5][u2]って、自分に言ってみて[u2][u2]きっと何とかなるはずだよ！[u2]",
-   "en": "Today is a day when you feel restless.[u2]You may feel you cannot do anything[u2]well...[u2][u2]But at times like that, take a[u2]deep breath and[u1][u2]'It'll be just fine!'[u1][u5] say to yourself.[u2][u2]It will surely work out![u2]"
+   "en": "Today is a day when you feel restless.[u2]You may feel you can't do anything[u2]well...[u2][u2]But at times like that, take a big[u2]deep breath and tell yourself,[u2][u1][u2]'It'll be just fine!'[u1][u5][u2][u2]It'll surely work out![u2]"
   },
   {
    "id": "UDC88",
@@ -12216,7 +12216,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、牛乳、バター、[u0]小麦粉、生クリーム[u0]　[u0]　[u0]小麦粉に牛乳や卵を加えた生地を、鉄板で薄く丸く焼いたお菓子。元はフランスのブルターニュ地方の郷士食であったが、１６世紀に聖母マリアの祝祭日に食べたことから一般家庭に広まった。",
-   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]flour, fresh cream[u0][u0][u0]A sweet of batter from flour, milk and[u0]eggs, baked thin and round on a hot[u0]griddle. Originally a country-gentry[u0]dish of Brittany, France, it spread to[u0]ordinary homes because it was eaten[u0]on the Virgin Mary's feast day in[u0]the 16th century."
+   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]flour, fresh cream[u0][u0][u0]A sweet of batter from flour, milk and[u0]eggs, baked thin and round on a hot[u0]griddle. Originally a regional[u0]dish of Brittany, France, it spread to[u0]ordinary homes because it was eaten[u0]on the Virgin Mary's feast day in[u0]the 16th century."
   },
   {
    "id": "UDF50",
@@ -12256,7 +12256,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、バター、小麦粉、生クリーム、フルーツ　[u0]　[u0]皿状の生地にクリームやフルーツを詰めたフランスのお菓子。ローマ時代の皿状のお菓子に由来するといわれる。ドイツ語ではトルテと呼び、ザッハトルテのようなスポンジ状のものに意味合いも変わってくる。",
-   "en": "Ingredients:[u0]Eggs, butter, flour, cream, fruit[u0][u0]A French sweet of cream and fruit in a[u0]dish-shaped crust, from Roman dish[u0]sweets. The German Torte also covers[u0]sponge cakes like Sachertorte."
+   "en": "Ingredients:[u0]Eggs, butter, flour,[u0]fresh cream, fruit[u0][u0]A French sweet of cream and fruit in a[u0]dish-shaped crust, from Roman dish[u0]sweets. The German Torte also covers[u0]sponge cakes like Sachertorte."
   }
  ]
 }
