@@ -72,7 +72,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "同じなんじゃねえか？[nl][wait:20]見てるやつと教えたやつが",
-   "en": "Ain't it the same guy?[nl][wait:20]The watcher and the teller."
+   "en": "Ain't it the same guy?[nl][wait:20]Whoever's watching told him."
   },
   {
    "id": "D0009",
@@ -256,7 +256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]妹を……[wait:30][speed:03][fx8]頼む！[fx8]",
-   "en": "[speed:05]My sister...[wait:30][speed:03][fx8]Please![fx8]"
+   "en": "[speed:05]My sister...[nl][wait:30][speed:03][fx8]Take care of her![fx8]"
   },
   {
    "id": "D0032",
@@ -336,7 +336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]てめーっ！[fx8][nl][nl][fx8][fx1:00]覚えてろよ――――――ッ！[fx1:00][fx8]",
-   "en": "[speed:03][fx8]You--![fx8][nl][nl][fx8][fx1:00]Remember this--![fx1:00][fx8]"
+   "en": "[speed:03][fx8]Damn you--![fx8][nl][nl][fx8][fx1:00]You'll pay for this--![fx1:00][fx8]"
   },
   {
    "id": "D0042",
@@ -1120,7 +1120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あはは[nl][wait:10]オレ、[wait:10]この国の字わかんないやー",
-   "en": "Ahaha. [wait:10]I,[wait:10] I can't read[nl]this country's writing at all~"
+   "en": "Ahaha. [wait:10]I,[wait:10] I don't know[nl]this country's writing at all~"
   },
   {
    "id": "D0140",
@@ -2112,7 +2112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "まかせとけ！",
-   "en": "Leave it to me!"
+   "en": "Leave it to Mokona!"
   },
   {
    "id": "D0264",
@@ -2128,7 +2128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ホントに少しだけど、[wait:10]感じる……",
-   "en": "It's faint, but,[wait:10] I feel it..."
+   "en": "It's really faint, but[nl][wait:10]Mokona feels it..."
   },
   {
    "id": "D0266",
@@ -2240,7 +2240,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:4]スペシャルカード[color:0]のこと！",
-   "en": "I mean [color:4]Special Cards[color:0]!"
+   "en": "Mokona means [color:4]Special Cards[color:0]!"
   },
   {
    "id": "D0280",
@@ -2272,7 +2272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それは持ってる人しか使えない[nl]特別な[color:4]カード[color:0]みたいなの[nl][nl]それに[color:4]カード[color:0]によって[nl]効果がちがうんだよ！",
-   "en": "They are special [color:4]cards[color:0] that[nl]only the owner can use.[nl][nl]And each [color:4]card[color:0] has a[nl]different effect!"
+   "en": "They're special [color:4]cards[color:0] that[nl]only the owner can use![nl][nl]And each [color:4]card[color:0] has a[nl]different effect!"
   },
   {
    "id": "D0284",
@@ -2304,7 +2304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:4]チィカード[color:0]は[nl][color:4]ダブルアタック[color:0]の時に…[nl][nl]全部の[color:4]カード[color:0]と[nl][color:4]ダブルアタック[color:0]ができて",
-   "en": "The [color:4]Chii Card[color:0], on a[nl][color:4]Double Attack[color:0]...[nl][nl]lets you Double Attack with every[nl][color:4]card[color:0], and your [color:4]Double Attack[color:0] gets:"
+   "en": "The [color:4]Chii Card[color:0], during a[nl][color:4]Double Attack[color:0]...[nl][nl]lets you pair with any [color:4]card[color:0][nl]to [color:4]Double Attack[color:0], giving you:"
   },
   {
    "id": "D0288",
@@ -2344,7 +2344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "二つあるテキスト欄の[nl]上の欄に書かれた条件を満たすと",
-   "en": "When you meet the condition in[nl]the top of its two text fields,"
+   "en": "When you meet what's written[nl]in the top of the two boxes,"
   },
   {
    "id": "D0293",
@@ -2352,7 +2352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "下の欄に書いてある特別な効果を[nl]発揮する強力な[color:4]カード[color:0]だよ",
-   "en": "it triggers the special effect in[nl]the lower field.[nl][nl]They are powerful [color:4]cards[color:0]!"
+   "en": "it triggers the special effect[nl]in the bottom box![nl][nl]They're super strong [color:4]cards[color:0]!"
   },
   {
    "id": "D0294",
@@ -2384,7 +2384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:4]カード[color:0]の[color:4]成長タイプ[color:0]は全部で[nl]４つのタイプがあるの！",
-   "en": "The [color:4]Growth Types[color:0] of your [color:4]cards[color:0][nl]come in four kinds in all!"
+   "en": "Your [color:4]cards[color:0] have four[nl][color:4]Growth Types[color:0] in total!"
   },
   {
    "id": "D0298",
@@ -2416,7 +2416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "「能力重視」は攻撃力と防御力が[nl]あんまり上がらないけど[nl][nl]強力な[color:4]特殊能力[color:0]が使えるの！",
-   "en": "\"Ability Focus\" does not raise[nl]attack or defense much, but[nl][nl]it can use powerful[nl][color:4]Special Abilities[color:0]!"
+   "en": "\"Ability Focus\" doesn't raise[nl]attack or defense much, but[nl][nl]it lets you use super strong[nl][color:4]Special Abilities[color:0]!"
   },
   {
    "id": "D0302",
@@ -2528,7 +2528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あのね、[color:3]侑子[color:0]！[nl][nl][color:4]カード[color:0]の[color:4]成長タイプ[color:0]を[nl]変えてほしいの！",
-   "en": "Hey, [color:3]Yuko[color:0]![nl][nl]I want you to change a[nl][color:4]card[color:0]'s [color:4]Growth Type[color:0]!"
+   "en": "Hey, [color:3]Yuko[color:0]![nl][nl]Mokona wants you to change[nl]a [color:4]card[color:0]'s [color:4]Growth Type[color:0]!"
   },
   {
    "id": "D0316",
@@ -2696,7 +2696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あいつ…！",
-   "en": "That guy...!"
+   "en": "That kid...!"
   },
   {
    "id": "D0337",
@@ -2864,7 +2864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]てめー！[fx8][nl][fx8]その呼び方やめろっつってんだろ！[fx8]",
-   "en": "[speed:03][fx8]You![fx8][nl][fx8]I told ya to stop calling me that![fx8]"
+   "en": "[speed:03][fx8]You bastard![fx8][nl][fx8]I told ya to stop calling me that![fx8]"
   },
   {
    "id": "D0358",
@@ -2960,7 +2960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児[color:0]の動きを[color:6]市役所[color:0]が[nl]把握しているのは当然ですが？",
-   "en": "The [color:1]Oni[color:0] movements are naturally[nl]tracked by the [color:6]City Hall[color:0]?"
+   "en": "Isn't tracking [color:1]Oni[color:0] movements[nl]only natural for [color:6]City Hall[color:0]?"
   },
   {
    "id": "D0370",
@@ -3048,7 +3048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それって他の仕事よりー……",
-   "en": "Is that more... than other[nl]jobs...?"
+   "en": "Compared to other jobs,[nl]is that..."
   },
   {
    "id": "D0381",
@@ -3632,7 +3632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こりゃ袴だ",
-   "en": "That's a hakama."
+   "en": "This is a hakama."
   },
   {
    "id": "D0454",
@@ -3736,7 +3736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やっぱり、[wait:10]カフェには[nl]ウエイトレスさんだねー",
-   "en": "As expected, [wait:10]a cafe needs[nl]waitresses, huh~"
+   "en": "Knew it, [wait:10]a cafe just needs[nl]a waitress~"
   },
   {
    "id": "D0467",
@@ -3928,7 +3928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]侑子[color:0]に言おうーっと",
-   "en": "[color:3]Yuko[color:0]'s gonna hear about this~"
+   "en": "Mokona's gonna tell [color:3]Yuko[color:0]~"
   },
   {
    "id": "D0491",
@@ -4104,7 +4104,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]心配されるの、[wait:10]いや？",
-   "en": "[speed:05]You don't like people[nl]worrying about you,[wait:10] huh?"
+   "en": "[speed:05]Being worried about...[nl][wait:10]you don't like it?"
   },
   {
    "id": "D0513",
@@ -4128,7 +4128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さっき、[wait:10]父さん[color:0]が心配してくれて[nl]「すみません」って言ったら[nl][nl]こまった顔になってました[nl][nl][speed:05]こまらせたくないのに…[nl][wait:30]…うまくいかない",
-   "en": "Earlier, [wait:10]Father[color:0] worried about me[nl]and I said \"I'm sorry,\"[nl][nl]and he looked troubled.[nl][nl][speed:05]I don't want to trouble him...[nl][wait:30]...but it doesn't work out."
+   "en": "Earlier, [wait:10]Father[color:0] worried about me[nl]and I said \"I'm sorry,\"[nl][nl]and he looked upset.[nl][nl][speed:05]I don't want to trouble him...[nl][wait:30]...but I can't get it right."
   },
   {
    "id": "D0516",
@@ -4368,7 +4368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]お店もすぐ近くだし[nl][wait:10]なにより[color:3]黒様[color:0]の活躍を見たくてねぇ",
-   "en": "[speed:04]The shop is close by, and[nl][wait:10]I wanted to see [color:3]Kuro-sama[color:0] fight."
+   "en": "[speed:04]The shop's right nearby, and[nl][wait:10]I had to see [color:3]Kuro-sama[color:0] in action~"
   },
   {
    "id": "D0546",
@@ -4912,7 +4912,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よくも…",
-   "en": "How dare you..."
+   "en": "You've got some nerve..."
   },
   {
    "id": "D0614",
@@ -4920,7 +4920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]妙な名前つけてくれやがったな！[fx8]",
-   "en": "[speed:03][fx8]...stick me with such a[nl]ridiculous name![fx8]"
+   "en": "[speed:03][fx8]...sticking me with a stupid[nl]name like that![fx8]"
   },
   {
    "id": "D0615",
@@ -5040,7 +5040,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]よくも妙な名前つけて[nl]くれやがったな！[fx8]",
-   "en": "[speed:03][fx8]How dare you give me[nl]such a ridiculous name![fx8]"
+   "en": "[speed:03][fx8]You've got some nerve sticking[nl]me with a name like that![fx8]"
   },
   {
    "id": "D0630",
@@ -5048,7 +5048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]市役所[color:0]の子が[nl]偽名でもいいって言うからさー[nl][nl]でも、[wait:10]この国の字わかんないからー[nl][wait:10]だからコレ描いて",
-   "en": "[speed:04][color:6]City Hall[color:0]'s girl said[nl]a fake name would be fine~[nl][nl]But [wait:10]I can't read this country's[nl]writing~ [wait:10]so I drew these!"
+   "en": "[speed:04]The girl at [color:6]City Hall[color:0] said[nl]a fake name would be fine~[nl][nl]But [wait:10]I don't know this country's[nl]writing~ [wait:10]so I drew these!"
   },
   {
    "id": "D0631",
@@ -5400,7 +5400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "今日はサービスでー[nl][wait:20]その代わりって言ったらアレだけど",
-   "en": "It's on the house today~[nl][nl][wait:20]Though it's a bit much to[nl]ask for something back..."
+   "en": "It's on the house today~[nl][nl][wait:20]In return--if you don't mind[nl]me asking..."
   },
   {
    "id": "D0675",
@@ -5456,7 +5456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "感じるけど、[wait:10]すごく弱いから[nl][wait:10]やっぱり場所まではわからないの…[nl][nl]…ごめんなさい",
-   "en": "I feel it, but [wait:10]it's really weak,[nl][wait:10]so I still can't tell where...[nl][nl]...I'm sorry."
+   "en": "Mokona feels it, but[wait:10] it's so[nl]weak,[wait:10] Mokona can't tell where...[nl][nl]...Mokona's sorry."
   },
   {
    "id": "D0682",
@@ -5488,7 +5488,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "心配してくれてありがとう",
-   "en": "Thanks for worrying about me."
+   "en": "Thank you for worrying about me."
   },
   {
    "id": "D0686",
@@ -5544,7 +5544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]サクラ姫[color:0]……",
-   "en": "[color:3]Sakura-hime[color:0]..."
+   "en": "[color:3]Princess Sakura[color:0]..."
   },
   {
    "id": "D0693",
@@ -5680,7 +5680,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]本当は…",
-   "en": "[speed:04]Actually..."
+   "en": "[speed:04]The truth is..."
   },
   {
    "id": "D0710",
@@ -5688,7 +5688,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "すごく……[nl][wait:30][speed:03]すごく大切なひとなんじゃ…！",
-   "en": "You're...[nl][wait:30][speed:03]a truly, truly special person...!"
+   "en": "You're someone...[nl][wait:30][speed:03]so, so precious to me...!"
   },
   {
    "id": "D0711",
@@ -5784,7 +5784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "記憶をなくす以前の過去を[nl][wait:10]たとえ誰かが教えても[nl][nl][color:3]サクラちゃん[color:0]の中で[nl]その情報はすぐに消去される[nl][nl][color:3]サクラちゃん[color:0]が自分で[nl]思い出そうとしても同じなんだね",
-   "en": "Even if someone told her[nl][wait:10]about her past before the loss,[nl][nl]that info would be erased[nl]inside [color:3]Sakura-chan[color:0] right away.[nl][nl]The same goes if [color:3]Sakura-chan[color:0][nl]tries to remember on her own."
+   "en": "Even if someone tells her[nl][wait:10]about the past she lost,[nl][nl]that memory is erased inside[nl][color:3]Sakura-chan[color:0] right away.[nl][nl]The same happens if [color:3]Sakura-chan[color:0][nl]tries to remember on her own."
   },
   {
    "id": "D0723",
@@ -5816,7 +5816,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼くん[color:0]と自分の関係に[nl]疑問を持っても[nl][nl]差し出した対価はもどらない",
-   "en": "Even if she questions her[nl]past with [color:3]Syaoran-kun[color:0],[nl][nl]the price he paid won't come back."
+   "en": "Even if she wonders what she[nl]was to [color:3]Syaoran-kun[color:0],[nl][nl]what he gave up as his price[nl]will never come back."
   },
   {
    "id": "D0727",
@@ -5856,7 +5856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]その思い出におれがいなくても……[nl][wait:20]必ず[color:1]羽根[color:0]は取りもどします",
-   "en": "[speed:05]Even if I'm not in those[nl]memories...[nl][nl][wait:20]I will get the [color:1]feathers[color:0] back."
+   "en": "[speed:05]Even if I'm not in those[nl]memories...[nl][nl][wait:20]I'll get the [color:1]feathers[color:0] back,[nl]no matter what."
   },
   {
    "id": "D0732",
@@ -6496,7 +6496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]………はい？",
-   "en": "[speed:05]......Huh?"
+   "en": "[speed:05]......Excuse me?"
   },
   {
    "id": "D0812",
@@ -6792,7 +6792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "これがお仕事の説明だけど、大丈夫？[nl][nl][flag6]大丈夫です[state:01][nl][flag7]もう一度[state:02]",
-   "en": "That's the job explanation.[nl]Did you get all that?[nl][nl][flag6]I'm okay[state:01][nl][flag7]One more time[state:02]"
+   "en": "That's the job explanation.[nl]Did you get all that?[nl][nl][flag6]I've got it[state:01][nl][flag7]One more time[state:02]"
   },
   {
    "id": "D0849",
@@ -7112,7 +7112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]モコナ[color:0]も〜",
-   "en": "[color:3]Mokona[color:0] too~"
+   "en": "[color:3]Mokona[color:0]'s going too~"
   },
   {
    "id": "D0889",
@@ -7288,7 +7288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おめぇらも[color:1]鬼児[color:0]か？",
-   "en": "Are you lot [color:1]Oni[color:0] too?"
+   "en": "You bastards [color:1]Oni[color:0] too?"
   },
   {
    "id": "D0911",
@@ -7336,7 +7336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]合格おめでとう！[nl][wait:10]ありがとう！",
-   "en": "[speed:03]Congrats on passing![nl][wait:10]Thanks!"
+   "en": "[speed:03]Congrats on passing![nl][wait:10]Why, thank you!"
   },
   {
    "id": "D0917",
@@ -7752,7 +7752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "んー……[nl][nl]ここから強い力は感じない",
-   "en": "Hmm...[nl][nl]I don't feel any strong[nl]power from here."
+   "en": "Hmm...[nl][nl]Mokona doesn't feel any[nl]strong power from here."
   },
   {
    "id": "D0969",
@@ -7768,7 +7768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…どうすんだ？[nl][wait:20]ここに[color:1]羽根[color:0]はなさそうだぞ",
-   "en": "...What now?[nl][wait:20]There's no [color:1]feather[color:0] here, it seems."
+   "en": "...What now?[nl][wait:20]Looks like there's no [color:1]feather[color:0]."
   },
   {
    "id": "D0971",
@@ -8168,7 +8168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]あー！！[fx8][nl][wait:20]わけわかんなくなってきた！",
-   "en": "[speed:03][fx8]Aaaah!![fx8][nl][wait:20]Now I'm totally confused!"
+   "en": "[speed:03][fx8]Aaaah!![fx8][nl][wait:20]Mokona's totally confused now!"
   },
   {
    "id": "D1021",
@@ -8440,7 +8440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]ファイ[color:0]ってば、お茶目さん",
-   "en": "[color:3]Fai[color:0] is such a mischief-maker~"
+   "en": "[color:3]Fai[color:0] is such a goofball~"
   },
   {
    "id": "D1055",
@@ -8456,7 +8456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]何がお茶目だ！[fx8][nl][wait:20][fx8]あいつ、ぶった切ってやる！[fx8]",
-   "en": "[speed:03][fx8]Like hell he is![fx8][nl][wait:20][fx8]I'm gonna slice him in half![fx8]"
+   "en": "[speed:03][fx8]Like hell he's a goofball![fx8][nl][wait:20][fx8]I'm gonna slice him in half![fx8]"
   },
   {
    "id": "D1057",
@@ -8568,7 +8568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]てめぇ、[color:1]試練[color:0]ってのはなんだ？",
-   "en": "[speed:03]Hey, what's this [color:1]Trial[color:0] thing?"
+   "en": "[speed:03]You bastard, what's this[nl][color:1]Trial[color:0] thing?"
   },
   {
    "id": "D1071",
@@ -8584,7 +8584,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]とぼけんな！[fx8][nl][nl]受付の女がお前に説明したって[nl]言ってたぞ！",
-   "en": "[speed:03][fx8]Don't play dumb![fx8][nl][nl]The receptionist lady said[nl]she explained it to you!"
+   "en": "[speed:03][fx8]Don't play dumb![fx8][nl][nl]The woman at the desk said[nl]she explained it to you!"
   },
   {
    "id": "D1073",
@@ -8784,7 +8784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]ハンシン共和国[color:0]に…？",
-   "en": "[color:6]To the Hanshin Republic[color:0]...?"
+   "en": "To the [color:6]Hanshin Republic[color:0]...?"
   },
   {
    "id": "D1098",

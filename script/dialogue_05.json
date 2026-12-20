@@ -128,7 +128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]その影に、[wait:10]こいつの知り合いが[nl]連れさられたらしいんだ",
-   "en": "[speed:04]That shadow,[wait:10] it seems, took[nl]a friend of his."
+   "en": "[speed:04]Sounds like that shadow[wait:10] took[nl]someone he knows."
   },
   {
    "id": "D4416",
@@ -296,7 +296,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "っと…[nl][wait:20]来てたんかいな",
-   "en": "Oh...[nl][wait:20]So you were here."
+   "en": "Whoa...[nl][wait:20]Didn't know ya were here."
   },
   {
    "id": "D4437",
@@ -328,7 +328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こっちも有力な情報はつかめんかった",
-   "en": "We couldn't get any solid[nl]info either."
+   "en": "No luck diggin' up solid[nl]leads on my end either."
   },
   {
    "id": "D4441",
@@ -336,7 +336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ちらほら影の話は聞くんやけど[nl][nl]誰もそれがなんなのか[nl]わかるやつはおらんのや[nl][nl][color:1]巧断[color:0]かどうかも[nl]はっきりせぇへんしな…",
-   "en": "We hear bits and pieces about[nl]the shadow,[nl][nl]but nobody knows what it[nl]actually is.[nl][nl]We can't even tell if it's a[nl][color:1]Kudan[color:0]..."
+   "en": "We hear bits and pieces about[nl]the shadow,[nl][nl]but nobody's got a clue what it[nl]really is.[nl][nl]Can't even tell if it's a[nl][color:1]Kudan[color:0] or not..."
   },
   {
    "id": "D4442",
@@ -360,7 +360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "影ってことは[nl]人間って可能性はねぇのか？",
-   "en": "A shadow? So there's no[nl]chance it's human?"
+   "en": "If it's a shadow, couldn't[nl]it be human?"
   },
   {
    "id": "D4445",
@@ -368,7 +368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの形は人とは程遠かったわ[nl][wait:20]あんな人間おったら不気味やで",
-   "en": "That shape was hardly human.[nl][wait:20]A human like that would be creepy."
+   "en": "No way that shape was human.[nl][wait:20]A guy like that'd be real creepy."
   },
   {
    "id": "D4446",
@@ -400,7 +400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ハニー、それは……",
-   "en": "Honey, what's..."
+   "en": "Honey, you mean..."
   },
   {
    "id": "D4450",
@@ -440,7 +440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "人のいない場所か…[nl][nl][color:6]ハンシン城[color:0]周辺はあんま人がおらんな",
-   "en": "A place with no people...[nl][nl]There aren't many people[nl]around [color:6]Hanshin Castle[color:0]."
+   "en": "Someplace with no people...[nl][nl]Hardly anybody hangs around[nl][color:6]Hanshin Castle[color:0]."
   },
   {
    "id": "D4455",
@@ -472,7 +472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ほな、[wait:10]さっそく行動開始や！",
-   "en": "Well then,[wait:10] let's get moving[nl]right away!"
+   "en": "All right,[wait:10] let's get movin'[nl]right away!"
   },
   {
    "id": "D4459",
@@ -480,7 +480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]ハンシン城[color:0]の近くなら[nl]あいつらが何か知ってるかもな",
-   "en": "As for the [color:6]Hanshin Castle[color:0] area,[nl]those guys might know something."
+   "en": "Near [color:6]Hanshin Castle[color:0]...[nl]those guys might know something."
   },
   {
    "id": "D4460",
@@ -544,7 +544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]巧断[color:0]だったら[nl]人といっしょにいるんじゃないの？",
-   "en": "If it's a [color:1]Kudan[color:0], wouldn't it be[nl]with its host?"
+   "en": "If it's a [color:1]Kudan[color:0], wouldn't it be[nl]with a person?"
   },
   {
    "id": "D4468",
@@ -648,7 +648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]さっきの借りを返しに来たぜ！[nl][nl]お前に借りがあると[nl]気持ち悪いんでな！",
-   "en": "[speed:03]We came to return the favor![nl][nl]It feels bad owing you one!"
+   "en": "[speed:03]We came to settle our debt![nl][nl]Can't stand owing you anything!"
   },
   {
    "id": "D4481",
@@ -1136,7 +1136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]強いっす！[wait:10]やばいっす！[fx8]",
-   "en": "[speed:03][fx8]It's strong![wait:10] It's bad![fx8]"
+   "en": "[speed:03][fx8]It's crazy strong![wait:10] We're toast![fx8]"
   },
   {
    "id": "D4542",
@@ -1192,7 +1192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "………[fx8]あ！[fx8][nl][wait:20]お、[wait:10]置いていかれたっス！",
-   "en": "......[fx8]Ah![fx8][nl][wait:20]Th-[wait:10]they left me behind!"
+   "en": "......[fx8]Ah![fx8][nl][wait:20]Th-[wait:10]they left us behind!"
   },
   {
    "id": "D4549",
@@ -1200,7 +1200,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]ま、[wait:10]待ってくれっす〜〜〜！[fx8]",
-   "en": "[fx8]W-[wait:10]wait up for me~~~![fx8]"
+   "en": "[fx8]W-[wait:10]wait up for us~~~![fx8]"
   },
   {
    "id": "D4550",
@@ -1216,7 +1216,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ぐわぁ――――！！[fx8]",
-   "en": "[speed:03][fx8]Gwaaaah!![fx8]"
+   "en": "[speed:03][fx8]Gaaaah!![fx8]"
   },
   {
    "id": "D4552",
@@ -1456,7 +1456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]きゃあ！？[fx8]",
-   "en": "[fx8]Kyaa!?[fx8]"
+   "en": "[fx8]Eek!?[fx8]"
   },
   {
    "id": "D4582",
@@ -1552,7 +1552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それより、[wait:20][color:1]巧断[color:0]は宿主の精神体だろ[nl][wait:20]お前らはどうするんだ？",
-   "en": "Wait,[wait:20] a [color:1]Kudan[color:0] is its host's[nl]spirit.[wait:20] What about you lot?"
+   "en": "Wait,[wait:20] a [color:1]Kudan[color:0] is its host's[nl]spirit.[wait:20] What about you guys?"
   },
   {
    "id": "D4594",
@@ -1712,7 +1712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]置いていかれたっす…",
-   "en": "[speed:04]They left me behind..."
+   "en": "[speed:04]They left us behind..."
   },
   {
    "id": "D4614",
@@ -1720,7 +1720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]置いていかれたッス！",
-   "en": "[speed:03]They left me behind!"
+   "en": "[speed:03]They left us behind!"
   },
   {
    "id": "D4615",
@@ -1832,7 +1832,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お前たちにも礼を言うぜ",
-   "en": "I've got to thank you lot too."
+   "en": "I've got to thank you guys too."
   },
   {
    "id": "D4629",
@@ -1888,7 +1888,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]良かったっすね",
-   "en": "[speed:04]Good for you."
+   "en": "[speed:04]Glad it worked out, man!"
   },
   {
    "id": "D4636",
@@ -1896,7 +1896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]俺に勝ったんだから当然の結果だ！",
-   "en": "[speed:03]You beat me, so of course[nl]this was the result!"
+   "en": "[speed:03]You beat me, so of course[nl]you pulled it off!"
   },
   {
    "id": "D4637",
@@ -2008,7 +2008,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ああ、頼む",
-   "en": "Yeah, please do."
+   "en": "Yeah, I'm counting on it."
   },
   {
    "id": "D4651",
@@ -2104,7 +2104,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]あいつがなんか気付いたかもしれねぇ[wait:20][color:6]下宿[color:0]に行ってみるか",
-   "en": "[speed:03]He may have noticed something.[wait:20][nl]Let's go to the [color:6]boarding house[color:0]."
+   "en": "[speed:03]He may have noticed something.[wait:20][nl]Better check the [color:6]boarding house[color:0]."
   },
   {
    "id": "D4663",
@@ -2256,7 +2256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]わいはこの辺の情報収集してるわ[nl][wait:20][speed:03]自分は、街の外を頼んだで！",
-   "en": "[speed:04]I'll gather info around here.[nl][wait:20][speed:03]You check outside town, got it!"
+   "en": "[speed:04]I'll dig up info 'round here.[nl][wait:20][speed:03]Countin' on ya outside town!"
   },
   {
    "id": "D4682",
@@ -2320,7 +2320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "忙しそうだな[nl][wait:20]他んとこへ行くか",
-   "en": "They look busy.[nl][wait:20]Let's go somewhere else."
+   "en": "They look busy.[nl][wait:20]Guess I'll try somewhere else."
   },
   {
    "id": "D4690",
@@ -2456,7 +2456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わいがついてくと[nl]足手まといになりそうやな[nl][nl][fx8]がんばりや！[fx8]",
-   "en": "If I came along, I'd just[nl]slow you down.[nl][nl][fx8]Do your best![fx8]"
+   "en": "If I tag along, I'll just[nl]slow ya down.[nl][nl][fx8]Go give 'em hell![fx8]"
   },
   {
    "id": "D4707",
@@ -2664,7 +2664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "国の状況…[nl][wait:20]人物の関係…[nl][nl]あなたの知っている国とはちがいます",
-   "en": "The state of the country...[nl][wait:20]People's relationships...[nl][nl]It's different from the country[nl]you know."
+   "en": "The state of the country...[nl][wait:20]People's relationships...[nl][nl]It differs from the country[nl]you know."
   },
   {
    "id": "D4733",
@@ -2752,7 +2752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ということは、[color:1]鬼児[color:0]がこの国に[nl]悪い影響を与えてるってことかな？[nl][nl][color:3]黒わん[color:0]の[color:1]試練[color:0]も[nl]最後に[color:1]鬼児[color:0]が出てきたって言うしー",
-   "en": "Does that mean [color:1]Oni[color:0] are[nl]badly affecting this country?[nl][nl][color:3]Kuro-wan[color:0] said an [color:1]Oni[color:0] showed[nl]up at the end of his [color:1]Trial[color:0] too~"
+   "en": "So the [color:1]Oni[color:0] are causing trouble[nl]for this country too, maybe?[nl][nl][color:3]Kuro-wan[color:0] said an [color:1]Oni[color:0] showed[nl]up at the end of his [color:1]Trial[color:0] too~"
   },
   {
    "id": "D4744",
@@ -2824,7 +2824,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]（なるほどねー[nl][wait:20][fx4]　本当[fx4]に向こうは知らないのか）",
-   "en": "[speed:04](I see~[nl][wait:20][fx4]So [fx4]they really don't know.)"
+   "en": "[speed:04](I see~[nl][wait:20][fx4]So [fx4]they really don't know me.)"
   },
   {
    "id": "D4753",
@@ -2896,7 +2896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おじゃましま〜す",
-   "en": "Sorry for the intrusion~"
+   "en": "Thanks for having me~"
   },
   {
    "id": "D4762",
@@ -3200,7 +3200,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "何が口のきき方だ！[nl][nl]お前たちこそ[nl]この町から早く出て行け！",
-   "en": "Don't talk to me about[nl]manners![nl][nl]You're the ones who should[nl]get out of this town!"
+   "en": "\"Watch my tongue\"?![nl][nl]You're the ones who should[nl]get out of this town!"
   },
   {
    "id": "D4800",
@@ -3496,7 +3496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（記憶の世界でも、その人の本質は[nl][fx4]　変[fx4]わらないんだねー）",
-   "en": "(Even in a memory world,[nl]one's [fx4]true[fx4] self never changes~)"
+   "en": "(Even in a memory world, who[nl]people [fx4]really[fx4] are never changes~)"
   },
   {
    "id": "D4837",
@@ -3536,7 +3536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…わかりました",
-   "en": "...Understood."
+   "en": "...All right."
   },
   {
    "id": "D4842",
@@ -3688,7 +3688,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "話というのは何ですか？",
-   "en": "What did you want to discuss?"
+   "en": "So, what did you want[nl]to talk about?"
   },
   {
    "id": "D4861",
@@ -3904,7 +3904,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（ここからが[nl][fx4]　試[fx4]練開始って感じかなー）",
-   "en": "(Here comes[nl][fx4] the trial[fx4], I guess~)"
+   "en": "(Here comes[nl][fx4] the Trial[fx4], I guess~)"
   },
   {
    "id": "D4888",
@@ -3960,7 +3960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]きゃ―――！[fx8]",
-   "en": "[fx8]Kyaaa![fx8]"
+   "en": "[fx8]Aaaah![fx8]"
   },
   {
    "id": "D4895",
@@ -3968,7 +3968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8][color:3]嵐[color:0]！[fx8][nl][wait:20][fx8][color:3]嵐――――[color:0]！！[fx8]",
-   "en": "[fx8][color:3]Arashi[color:0]![fx8][nl][wait:20][fx8][color:3]Arashi--[color:0]!![fx8]"
+   "en": "[fx8][color:3]Arashi[color:0]![fx8][nl][wait:20][fx8][color:3]Arashiii[color:0]!![fx8]"
   },
   {
    "id": "D4896",
@@ -3984,7 +3984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この先へは、[wait:10]この[color:3]キィシム[color:0]を[nl]倒さなければ進めぬからな",
-   "en": "To go past here,[wait:10] you must[nl]defeat me, the great [color:3]Kiishimu[color:0]."
+   "en": "To go past here,[wait:10] you must[nl]first defeat me, [color:3]Kiishimu[color:0]."
   },
   {
    "id": "D4898",
@@ -4032,7 +4032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…お前はまだ、その才能を[nl]生かせていないようだな[nl][nl]今の力では[nl]まだまだ私の力にはおよばない",
-   "en": "...You still[nl]can't use that talent yet.[nl][nl]At your current strength,[nl]you're no match for me yet."
+   "en": "...It seems you have yet to[nl]harness that talent of yours.[nl][nl]As you are now, you are[nl]far from a match for me."
   },
   {
    "id": "D4904",
@@ -4384,7 +4384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃあ[nl]早く倒さなきゃいけないよねー",
-   "en": "Then we'd better[nl]beat her quickly, huh~"
+   "en": "Then I'd better[nl]beat her quickly, huh~"
   },
   {
    "id": "D4948",
@@ -4544,7 +4544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ただ、[wait:10]あの者の力で[nl]自由を奪われていたのだ",
-   "en": "It's just that,[wait:10] I had my freedom[nl]taken by that one's power."
+   "en": "It is merely that,[wait:10] his power[nl]had robbed me of my freedom."
   },
   {
    "id": "D4968",
@@ -4552,7 +4552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だが、お前のおかげで術が解けた[nl][wait:20]礼を言うぞ",
-   "en": "But thanks to you, the art broke.[nl][wait:20]You have my thanks."
+   "en": "But thanks to you, his spell is[nl]broken.[wait:20] You have my thanks."
   },
   {
    "id": "D4969",
@@ -4632,7 +4632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わかった…[nl][wait:20]必ず、お前と競える力をつける！",
-   "en": "Understood...[nl][wait:20]I'll gain the power to match you!"
+   "en": "Got it...[nl][wait:20]I'll gain the power to rival you!"
   },
   {
    "id": "D4979",
@@ -4880,7 +4880,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]きっと合流するんだぞ！[fx8]",
-   "en": "[speed:03][fx8]We'll definitely meet up again![fx8]"
+   "en": "[speed:03][fx8]Make sure you catch up with us![fx8]"
   },
   {
    "id": "D5010",
@@ -5128,7 +5128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ぐおぉ！！[fx8][nl][nl][speed:04]そ、[wait:20]そんな…[nl][wait:30][speed:03][fx8]バカなァ――――！[fx8]",
-   "en": "[speed:03][fx8]Gwaaah!![fx8][nl][nl][speed:04]I-[wait:20]impossible...[nl][wait:30][speed:03][fx8]No way----![fx8]"
+   "en": "[speed:03][fx8]Gaaah!![fx8][nl][nl][speed:04]I-[wait:20]impossible...[nl][wait:30][speed:03][fx8]No waaaay!![fx8]"
   },
   {
    "id": "D5041",
@@ -5376,7 +5376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]ぐわ！[fx8]",
-   "en": "[fx8]Gwa![fx8]"
+   "en": "[fx8]Gah![fx8]"
   },
   {
    "id": "D5072",
@@ -5504,7 +5504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そ、[wait:20]そうだな…",
-   "en": "G-[wait:20]good idea..."
+   "en": "R-[wait:20]right..."
   },
   {
    "id": "D5088",
@@ -6176,7 +6176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]そして、[wait:10]その記憶の中の世界で[nl]あなたに[color:1]試練[color:0]を与えます",
-   "en": "[speed:04]Then,[wait:10] within that memory world,[nl]I will give you a [color:1]trial[color:0]."
+   "en": "[speed:04]Then,[wait:10] within that memory world,[nl]I will give you a [color:1]Trial[color:0]."
   },
   {
    "id": "D5172",
@@ -6224,7 +6224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]記憶の中の世界で[nl][color:1]試練[color:0]を乗り越え",
-   "en": "[speed:04]In the world within your[nl]memories, overcome the [color:1]trial[color:0]"
+   "en": "[speed:04]In the world within your[nl]memories, overcome the [color:1]Trial[color:0]"
   },
   {
    "id": "D5178",
@@ -6272,7 +6272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]服も変わっている…[nl][wait:20]……これが記憶の世界[nl][nl]そしてすべてに挑む力を示すのが[nl][wait:20]おれの[color:1]試練[color:0]…",
-   "en": "[speed:04]My clothes changed too...[nl][wait:20]...So this is the memory world.[nl][nl]And showing the power to[nl][wait:20]face all is my [color:1]trial[color:0]..."
+   "en": "[speed:04]My clothes changed too...[nl][wait:20]...So this is the memory world.[nl][nl]And showing the power to[nl][wait:20]face it all is my [color:1]Trial[color:0]..."
   },
   {
    "id": "D5184",
@@ -6584,7 +6584,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]で、[wait:10]でも[color:3]グロサムさん[color:0]！[nl][wait:20]この人は、すごく強いんです！[nl][nl]俺、さっき手合わせしたんですが[nl]手も足も出ませんでした！[nl][nl]きっと伝説の…",
-   "en": "[speed:03]B-[wait:10]but [color:3]Grosam-san[color:0]![nl][wait:20]This one is really strong![nl][nl]I sparred with him just now,[nl]and I couldn't do a thing![nl][nl]He must be the legendary..."
+   "en": "[speed:03]B-[wait:10]but [color:3]Grosam-san[color:0]![nl][wait:20]He's really strong![nl][nl]I sparred with him just now,[nl]and I couldn't do a thing![nl][nl]He must be the legendary..."
   },
   {
    "id": "D5223",
@@ -6624,7 +6624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]…ふむ[nl][nl]どうやら、勘ちがいして[nl]連れてきたようじゃな",
-   "en": "[speed:04]...Hmm.[nl][nl]It seems he brought you here[nl]by mistake."
+   "en": "[speed:04]...Hmm.[nl][nl]Seems the lad brought you here[nl]by mistake, eh."
   },
   {
    "id": "D5228",
@@ -6656,7 +6656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "近ごろ町に魔物が[nl]現れるようになってのぅ…[nl][nl]どうやらこの町の[color:6]北にある城[color:0]に[nl]住み着いているようなのじゃ…",
-   "en": "Lately monsters have been[nl]appearing in our town...[nl][nl]It seems they've settled[nl]in the [color:6]castle north of town[color:0]..."
+   "en": "Monsters have started showing up[nl]in our town of late...[nl][nl]Seems they've made their nest in[nl]the [color:6]castle north of town[color:0]..."
   },
   {
    "id": "D5232",
@@ -6688,7 +6688,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この町には古くから[nl]言い伝えられている伝説があっての",
-   "en": "This town has a legend[nl]passed down since long ago."
+   "en": "This town has a legend, see,[nl]handed down since days of old."
   },
   {
    "id": "D5236",
@@ -6712,7 +6712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わしらにも詳しいことは[nl]わからないのじゃ…[nl][nl]なんせ、[wait:20]わしらはただの言い伝えだと思っていたのじゃからな…",
-   "en": "Even we don't know[nl]the details...[nl][nl]After all,[wait:20] we thought it[nl]was only a legend..."
+   "en": "Even we folk don't know[nl]the details, I'm afraid...[nl][nl]After all,[wait:20] we thought it was[nl]nothing more than an old tale..."
   },
   {
    "id": "D5239",
@@ -6776,7 +6776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そして、その日が今日だったんじゃ",
-   "en": "And today is that day."
+   "en": "And that day, it seems,[nl]has come today."
   },
   {
    "id": "D5247",
@@ -6792,7 +6792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（…[color:6]北の城[color:0]の[color:1]鬼児[color:0]を倒すことが[nl][fx4]　試[fx4]練の目的なのかもしれない）",
-   "en": "(...Beating [color:6]North Castle[color:0]'s [color:1]Oni[color:0][nl][fx4] might[fx4] be the trial's purpose.)"
+   "en": "(...Beating [color:6]North Castle[color:0]'s [color:1]Oni[color:0][nl][fx4] might[fx4] be the Trial's purpose.)"
   },
   {
    "id": "D5249",
@@ -6984,7 +6984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "気をつけて行くんじゃぞ",
-   "en": "Take care on your way."
+   "en": "Do take care on your way, now."
   },
   {
    "id": "D5273",
@@ -7144,7 +7144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "町のことを心配して[nl][color:6]城[color:0]や伝説のことを調べてくれたんだ",
-   "en": "He worried about the town[nl]and studied the [color:6]castle[color:0] legend."
+   "en": "He worried about the town and[nl]looked into the [color:6]castle[color:0] and legend."
   },
   {
    "id": "D5293",
@@ -7152,7 +7152,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（おれの知っている[color:3]カイル先生[color:0]は[nl][fx4]　正[fx4]体を隠し、[color:1]羽根[color:0]を狙っていた…）",
-   "en": "([color:3]Kyle-sensei[color:0] I knew hid his true[nl][fx4] self;[fx4] he wanted the [color:1]feather[color:0]...)"
+   "en": "(The [color:3]Kyle-sensei[color:0] I knew hid[nl][fx4]his true[fx4] self for the [color:1]feather[color:0]...)"
   },
   {
    "id": "D5294",
@@ -7696,7 +7696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お礼の品があるんじゃ[nl][wait:20]受け取って下され",
-   "en": "We have a gift for you.[nl][wait:20]Please accept it."
+   "en": "We've a token of thanks for you.[nl][wait:20]Please, do accept it."
   },
   {
    "id": "D5362",
@@ -7800,7 +7800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（おかしい…）[nl][nl]（[color:1]鬼児[color:0]は倒したはずなのに[nl][fx4]　[color:6]桜[fx4]都国[color:0]へもどれないなんて…）[nl][nl]（すべてに挑む力を示せというのは[nl][fx4]　[color:6]城[color:0][fx4]の[color:1]鬼児[color:0]をすべて倒すことじゃ…）",
-   "en": "(Something is wrong...)[nl][nl](I beat the [color:1]Oni[color:0], yet I can't[nl][fx4]return to[fx4] [color:6]Oto Country[color:0]...)[nl][nl](Didn't \"power to face all\" mean[nl][fx4]beating all [color:6]castle[color:0][fx4] [color:1]Oni[color:0]...?)"
+   "en": "(Something is wrong...)[nl][nl](We beat the [color:1]Oni[color:0], yet I still[nl][fx4]can't return to[fx4] [color:6]Oto Country[color:0]...)[nl][nl](Wasn't \"face it all\" about[nl][fx4]beating all the [color:6]castle[color:0][fx4] [color:1]Oni[color:0]...?)"
   },
   {
    "id": "D5375",
@@ -7816,7 +7816,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おにいちゃん",
-   "en": "Big brother."
+   "en": "Excuse me, mister."
   },
   {
    "id": "D5377",
@@ -7832,7 +7832,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あのね、[wait:20]おにいちゃんに[nl]話したいことがあるから",
-   "en": "Um, [wait:20]I have something[nl]I want to tell you, big brother."
+   "en": "Um,[wait:20] I have something[nl]I want to tell you, mister."
   },
   {
    "id": "D5379",
@@ -7872,7 +7872,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、おにいちゃん[nl][wait:20]待ってるね",
-   "en": "Well then, big brother,[nl][wait:20]I'll be waiting."
+   "en": "Well then, mister,[nl][wait:20]I'll be waiting."
   },
   {
    "id": "D5384",
@@ -8192,7 +8192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あ…[nl][wait:20]おにいちゃん…",
-   "en": "Ah...[nl][wait:20]Big brother..."
+   "en": "Ah...[nl][wait:20]Mister..."
   },
   {
    "id": "D5424",
@@ -8248,7 +8248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あのね、[wait:20]お姫様がおにいちゃんと[nl]お話ししたいって言っててね",
-   "en": "Um,[wait:20] the princess said she[nl]wanted to talk to him."
+   "en": "Um,[wait:20] the princess said she[nl]wanted to talk to you, mister."
   },
   {
    "id": "D5431",
@@ -8408,7 +8408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この記憶の世界の[color:1]歴史書[color:0]は[nl][nl]城にあったと[nl][color:3]エメロード姫[color:0]は言っていた…[nl][nl]それじゃ、[color:3]エメロード姫[color:0]の言った通り[color:3]カイル先生[color:0]が魔物を…！？",
-   "en": "The [color:1]history book[color:0] of this[nl]memory world...[nl][nl][color:3]Princess Emeraude[color:0] said it[nl]was in the castle...[nl][nl]Then, as [color:3]Princess Emeraude[color:0] said...[nl][color:3]Kyle-sensei[color:0] freed the monsters!?"
+   "en": "The [color:1]history book[color:0] of this[nl]memory world...[nl][nl][color:3]Princess Emeraude[color:0] said it[nl]was in the castle...[nl][nl]Then [color:3]Princess Emeraude[color:0] was right.[nl]So [color:3]Kyle-sensei[color:0] really is the one[nl][nl]who freed the monsters...!?"
   },
   {
    "id": "D5451",
@@ -8480,7 +8480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "もしかしたら、ガレキで入口が[nl]埋まっているのかもしれないな[nl][nl]ガレキをどけて探してみよう",
-   "en": "Maybe the entrance is buried[nl]under the rubble...[nl][nl]Let's move the rubble and[nl]search for it."
+   "en": "Maybe the entrance is buried[nl]under the rubble...[nl][nl]I'll clear the rubble and[nl]look for it."
   },
   {
    "id": "D5460",
@@ -8744,7 +8744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]ははははは！[fx8][nl][wait:20]これでお前も終わりだ！！",
-   "en": "[fx8]Hahahaha![fx8][nl][wait:20]Now you're finished too!!"
+   "en": "[fx8]Hahahaha![fx8][nl][wait:20]Now it's all over for you!!"
   },
   {
    "id": "D5493",

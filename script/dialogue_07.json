@@ -24,7 +24,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おぉ[nl][wait:20]なんと勝ってしまったわい",
-   "en": "Oh![nl][wait:20]To think I actually won."
+   "en": "Ho![nl][wait:20]To think I actually won, eh!"
   },
   {
    "id": "D6603",
@@ -40,7 +40,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いや、わしの方こそ楽しかったぞ",
-   "en": "No, the pleasure was mine."
+   "en": "Nay, I'm the one who had[nl]a grand time of it!"
   },
   {
    "id": "D6605",
@@ -64,7 +64,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうか、残念じゃの[nl][wait:20]また次の機会に頼むことにしよう",
-   "en": "I see, what a shame.[nl][wait:20]Let's do it next time, then."
+   "en": "I see, what a pity...[nl][wait:20]Well, next time then, eh."
   },
   {
    "id": "D6608",
@@ -80,7 +80,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ではのぅ",
-   "en": "Well then."
+   "en": "Farewell, then."
   },
   {
    "id": "D6610",
@@ -672,7 +672,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふ[nl][wait:20]ありがとうございます[nl][nl]またお願いしますね",
-   "en": "Heh.[nl][wait:20]Thank you.[nl][nl]Please play me again, okay?"
+   "en": "Hehe.[nl][wait:20]Thank you.[nl][nl]Please play me again, okay?"
   },
   {
    "id": "D6684",
@@ -1536,7 +1536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]心配されるの、[wait:10]いや？",
-   "en": "[speed:05]You hate[wait:10] being worried about?"
+   "en": "[speed:05]Don't you like[wait:10] people worrying?"
   },
   {
    "id": "D6792",
@@ -1984,7 +1984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]市役所[color:0]の子が[nl]偽名でもいいって言うからさー[nl][nl]でも、[wait:10]この国の字わかんないからー[nl][wait:10]だからコレ描いて",
-   "en": "[speed:04]The [color:6]City Hall[color:0] kid said[nl]a fake name was fine, so~[nl][nl]But,[wait:10] I can't read this country's[nl]writing,[wait:10] so I drew this~"
+   "en": "[speed:04]The [color:6]City Hall[color:0] kid said[nl]a fake name was fine, so~[nl][nl]But,[wait:10] I can't write this country's[nl]letters,[wait:10] so I drew this~"
   },
   {
    "id": "D6848",
@@ -2104,7 +2104,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]きゃ〜！[fx8]",
-   "en": "[fx8]Kyaa~![fx8]"
+   "en": "[fx8]Eek~![fx8]"
   },
   {
    "id": "D6863",
@@ -2128,7 +2128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]サクラ姫[color:0]……",
-   "en": "[color:3]Sakura-hime[color:0]..."
+   "en": "[color:3]Princess Sakura[color:0]..."
   },
   {
    "id": "D6866",
@@ -2264,7 +2264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]本当は…",
-   "en": "[speed:04]Actually..."
+   "en": "[speed:04]You're actually..."
   },
   {
    "id": "D6883",
@@ -2272,7 +2272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "すごく……[nl][wait:30][speed:03]すごく大切なひとなんじゃ…！",
-   "en": "Someone very...[nl][wait:30][speed:03]very precious to me...!?"
+   "en": "someone very...[nl][wait:30][speed:03]very precious to me...!?"
   },
   {
    "id": "D6884",
@@ -2328,7 +2328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そう……[nl][wait:20]ごめんなさいって言いたくて……",
-   "en": "Yes...[nl][wait:20]I wanted to say I'm sorry..."
+   "en": "Oh, right...[nl][wait:20]I wanted to say I'm sorry..."
   },
   {
    "id": "D6891",
@@ -2632,7 +2632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:3]白まんじゅう[color:0]みてぇなこと[nl]言ってねえで、[wait:10]だまって歩け",
-   "en": "[speed:03]Don't talk like that [color:3]white bun[color:0],[nl]just walk[wait:10] quietly!"
+   "en": "[speed:03]Don't talk like that [color:3]White Bun[color:0]--[nl]just shut up[wait:10] and walk!"
   },
   {
    "id": "D6929",
@@ -3384,7 +3384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい？",
-   "en": "Huh?"
+   "en": "Pardon?"
   },
   {
    "id": "D7023",
@@ -3416,7 +3416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]はい、[wait:10]いえ…[nl][wait:20]うん",
-   "en": "[speed:04]Yes,[wait:10] no...[nl][wait:20]Yeah."
+   "en": "[speed:04]Yes,[wait:10] I mean...[nl][wait:20]yeah."
   },
   {
    "id": "D7027",
@@ -3744,7 +3744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]に会ったって人を[nl]教えてくれるかな？",
-   "en": "Could you tell us about the one[nl]who met the [color:1]new type of Oni[color:0]?"
+   "en": "Could you tell us about the one[nl]who met the [color:1]new Oni[color:0]?"
   },
   {
    "id": "D7068",
@@ -3752,7 +3752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ええよ[nl][wait:20]でも、ちょっと待ち[nl][nl]もうすぐステージが始まるから",
-   "en": "Sure.[nl][wait:20]But wait a little[nl][nl]the stage is about to start."
+   "en": "Sure thing.[nl][wait:20]Hold on a sec, though--[nl][nl]the show's about to start."
   },
   {
    "id": "D7069",
@@ -3840,7 +3840,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]終わったぞ[nl][wait:20][color:1]新種の鬼児[color:0]の話を聞かせろ",
-   "en": "[speed:03]It's over.[wait:20] Tell us[nl]about this [color:1]new type of Oni[color:0]."
+   "en": "[speed:03]It's over.[wait:20] Tell us[nl]about this [color:1]new Oni[color:0]."
   },
   {
    "id": "D7080",
@@ -3864,7 +3864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃあ[nl][wait:10][color:1]新種の鬼児[color:0]と会ったってぇのは……",
-   "en": "Then the one who met[nl][wait:10]the [color:1]new type of Oni[color:0] is...?"
+   "en": "Then the one who met[nl][wait:10]the [color:1]new Oni[color:0] is...?"
   },
   {
    "id": "D7083",
@@ -3904,7 +3904,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ええ[nl][wait:10]私の店だから[nl][nl]それで、あなたたちは私が見た[nl][color:1]新種の鬼児[color:0]の話を聞きたいのね",
-   "en": "Yes.[nl][wait:10]This is my shop.[nl][nl]So, you want to hear about the[nl][color:1]new type of Oni[color:0] I saw, hm?"
+   "en": "Yes.[nl][wait:10]This is my shop.[nl][nl]So, you want to hear about the[nl][color:1]new Oni[color:0] I saw, hm?"
   },
   {
    "id": "D7088",
@@ -3952,7 +3952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]それはそれは美しい男の子だったわ…",
-   "en": "[speed:05]He was a truly beautiful boy..."
+   "en": "[speed:05]He was a truly beautiful[nl]young man..."
   },
   {
    "id": "D7094",
@@ -3976,7 +3976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]ってやつは[nl]人の姿をしていたんだろ？",
-   "en": "That [color:1]new type of Oni[color:0] thing[nl]looked human, right?"
+   "en": "That [color:1]new Oni[color:0] thing[nl]looked human, right?"
   },
   {
    "id": "D7097",
@@ -4016,7 +4016,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]は、[wait:10]何か得体の知れない[nl]強い力を持っている……[nl][nl]私はそう考えているわ",
-   "en": "That [color:1]new type of Oni[color:0][wait:10] has some[nl]unknown, powerful force...[nl][nl]That's what I think."
+   "en": "That [color:1]new Oni[color:0][wait:10] has some[nl]unknown, powerful force...[nl][nl]That's what I think."
   },
   {
    "id": "D7102",
@@ -4072,7 +4072,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ぐわあ―――ッ！[fx8]",
-   "en": "[speed:03][fx8]Gwaaah---![fx8]"
+   "en": "[speed:03][fx8]Gaaah---![fx8]"
   },
   {
    "id": "D7109",
@@ -4144,7 +4144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あれが噂の[color:1]新種の鬼児[color:0]だな",
-   "en": "So that's the rumored[nl][color:1]new type of Oni[color:0]."
+   "en": "So that's the rumored[nl][color:1]new Oni[color:0]."
   },
   {
    "id": "D7118",
@@ -4328,7 +4328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よく知ってるね",
-   "en": "You know your stuff."
+   "en": "You know quite a bit."
   },
   {
    "id": "D7141",
@@ -4720,7 +4720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "干渉できる値が限られているのは[nl]あちらも同じ[nl][nl]たとえ予測とちがうことが[nl]起こったとしても[nl][nl]それもまた「道筋」のうちだ",
-   "en": "The amount of interference you[nl]can make is limited for them too.[nl][nl]Even if something unexpected[nl]happens,[nl][nl]that too is part of the 'path'."
+   "en": "They are bound by the same limit[nl]on how much they can interfere.[nl][nl]Even if the unexpected[nl]comes to pass,[nl][nl]that too lies along the \"path.\""
   },
   {
    "id": "D7190",
@@ -4736,7 +4736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]そして……[nl][wait:20]こちらにはアレがある",
-   "en": "[speed:05]And...[nl][wait:20]we have THAT on our side."
+   "en": "[speed:05]And...[nl][wait:20]we still have that on our side."
   },
   {
    "id": "D7192",
@@ -5112,7 +5112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さびしい人はわかるの[nl][nl][color:3]ファイ[color:0]も[wait:10][color:3]黒網[color:0]も[wait:10][color:3]小狼[color:0]も[nl][wait:10]どこかさびしいの",
-   "en": "Mokona can tell who's lonely.[nl][nl][color:3]Fai[color:0],[wait:10] [color:3]Kurogane[color:0],[wait:10] and [color:3]Syaoran[color:0][nl][wait:10]are all lonely somewhere."
+   "en": "Mokona can tell who's lonely.[nl][nl][color:3]Fai[color:0],[wait:10] [color:3]Kurogane[color:0],[wait:10] and [color:3]Syaoran[color:0][nl][wait:10]are all a little lonely inside."
   },
   {
    "id": "D7239",
@@ -5136,7 +5136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふふ",
-   "en": "Fufufu."
+   "en": "Hehehe."
   },
   {
    "id": "D7242",
@@ -5288,7 +5288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さすがですね[nl][nl]これを得るために本物の右目は[nl]対価として魔女にわたしました",
-   "en": "As expected.[nl][nl]To get this, I gave my true right[nl]eye to the Witch as payment."
+   "en": "As expected.[nl][nl]To get this, I gave my true right[nl]eye to the Witch as the price."
   },
   {
    "id": "D7261",
@@ -5480,7 +5480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたにも消えてもらいます",
-   "en": "You'll disappear too."
+   "en": "I'll need you to disappear too."
   },
   {
    "id": "D7285",
@@ -6008,7 +6008,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ここは……！？",
-   "en": "Where are we...!?"
+   "en": "Where is this...!?"
   },
   {
    "id": "D7351",
@@ -6480,7 +6480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx16]わー[fx16][nl][wait:20][color:3]モコナ[color:0]の口から何かでたー",
-   "en": "[fx16]Waaah![fx16][nl][wait:20]Something's out of [color:3]Mokona[color:0]'s mouth!"
+   "en": "[fx16]Waah![fx16][wait:20] Something came[nl]out of [color:3]Mokona[color:0]'s mouth!"
   },
   {
    "id": "D7410",
@@ -6824,7 +6824,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だけどこれは[nl][wait:10][color:3]小狼[color:0]のモノじゃないよね",
-   "en": "But this isn't[nl][wait:10][color:3]Syaoran[color:0]'s, is it?"
+   "en": "But this isn't yours,[nl][wait:10]is it, [color:3]Syaoran[color:0]?"
   },
   {
    "id": "D7453",
@@ -6968,7 +6968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "炎の剣か……[nl][wait:20][color:3]小狼[color:0]にぴったりだね",
-   "en": "A sword of flame, huh...[nl][wait:20]Fits [color:3]Syaoran[color:0] perfectly."
+   "en": "A sword of flame, huh...[nl][wait:20]Fits you perfectly, [color:3]Syaoran[color:0]."
   },
   {
    "id": "D7471",
@@ -7024,7 +7024,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼[color:0]がこれを探しているなら[nl][wait:10]きっと再び出会えるだろう[nl][nl]だから……",
-   "en": "If [color:3]Syaoran[color:0] is looking for this,[nl][wait:10]we'll surely meet again.[nl][nl]So..."
+   "en": "If you're seeking this, [color:3]Syaoran[color:0],[nl][wait:10]we'll surely meet again.[nl][nl]So..."
   },
   {
    "id": "D7478",
@@ -7120,7 +7120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]羽根[color:0]の力が[color:6]桜都国[color:0]に[nl]異変を起こし始めた時[nl][nl]同じ力を発している存在があった…[nl][nl]それが[color:3]サクラさん[color:0][nl][wait:10]あなただったの[nl][nl]だからあの時[nl][wait:10]私はあなたに接触した……",
-   "en": "When the [color:1]feather[color:0]'s power began[nl]causing anomalies in [color:6]Oto Country[color:0],[nl][nl]there was a being giving off the[nl]same power...[nl][nl]That was [color:3]Sakura-san[color:0]...[nl][wait:10]that was you.[nl][nl]That's why I reached out to[nl][wait:10]you back then..."
+   "en": "When the [color:1]feather[color:0]'s power began[nl]causing anomalies in [color:6]Oto Country[color:0],[nl][nl]there was a being giving off the[nl]same power...[nl][nl]And [color:3]Sakura-san[color:0]...[nl][wait:10]that was you.[nl][nl]That's why I reached out to[nl][wait:10]you back then..."
   },
   {
    "id": "D7490",
@@ -7496,7 +7496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ぐわぁ――――！！[fx8]",
-   "en": "[speed:03][fx8]Gwaaaah--!![fx8]"
+   "en": "[speed:03][fx8]Gaaaah--!![fx8]"
   },
   {
    "id": "D7537",
@@ -7736,7 +7736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]きゃあ！？[fx8]",
-   "en": "[fx8]Kyaah!?[fx8]"
+   "en": "[fx8]Eek!?[fx8]"
   },
   {
    "id": "D7567",
@@ -7832,7 +7832,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それより、[wait:20][color:1]巧断[color:0]は宿主の精神体だろ[nl][wait:20]お前らはどうするんだ？",
-   "en": "More importantly,[wait:20] a [color:1]Kudan[color:0][nl]is its host's spirit, right?[nl][nl][wait:20]What will you do?"
+   "en": "More importantly,[wait:20] a [color:1]Kudan[color:0][nl]is its host's spirit, right?[nl][nl][wait:20]What about you guys?"
   },
   {
    "id": "D7579",
@@ -7960,7 +7960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]置いていかれたっす…",
-   "en": "[speed:04]We got left behind..."
+   "en": "[speed:04]He left us behind, man..."
   },
   {
    "id": "D7595",
@@ -7968,7 +7968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]置いていかれたッス！",
-   "en": "[speed:03]We got left behind!"
+   "en": "[speed:03]He left us behind, boss!"
   },
   {
    "id": "D7596",
@@ -8048,7 +8048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]おめでとうッス！",
-   "en": "[speed:03]Congratulations!"
+   "en": "[speed:03]Way to go, man!"
   },
   {
    "id": "D7606",
@@ -8056,7 +8056,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]良かったっすね",
-   "en": "[speed:04]That's great."
+   "en": "[speed:04]Sure worked out, huh."
   },
   {
    "id": "D7607",
@@ -8080,7 +8080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]なんだってんだ！？",
-   "en": "[speed:03]What the heck!?"
+   "en": "[speed:03]What the hell!?"
   },
   {
    "id": "D7610",
@@ -8248,7 +8248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]ぐわ！[fx8]",
-   "en": "[fx8]Gwah![fx8]"
+   "en": "[fx8]Gah![fx8]"
   },
   {
    "id": "D7631",
@@ -8712,7 +8712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼くん[color:0]じゃないですか[nl][wait:20]どうしてまた[color:6]城[color:0]へ？",
-   "en": "[color:3]Syaoran-kun[color:0], isn't it?[nl][wait:20]Why come to the [color:6]castle[color:0] again?"
+   "en": "Why, if it isn't [color:3]Syaoran-kun[color:0].[nl][wait:20]Why come to the [color:6]castle[color:0] again?"
   },
   {
    "id": "D7689",

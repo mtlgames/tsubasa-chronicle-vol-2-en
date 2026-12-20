@@ -288,7 +288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "二階だよー[nl][wait:20][color:3]侑子[color:0]とお話しするのー",
-   "en": "Upstairs~[nl][wait:20]I'm going to talk with [color:3]Yuko[color:0]~"
+   "en": "Upstairs~[nl][wait:20]Mokona's going to talk to [color:3]Yuko[color:0]~"
   },
   {
    "id": "D1136",
@@ -528,7 +528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この道は[color:1]鬼児[color:0]の出現場所じゃないって聞いてたけど……",
-   "en": "I heard this road wasn't an[nl][color:1]Oni[color:0] spawn point, though..."
+   "en": "I heard [color:1]Oni[color:0] don't show up[nl]on this road, though..."
   },
   {
    "id": "D1166",
@@ -696,7 +696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さすが[color:3]黒様ー[color:0]♪",
-   "en": "As expected of [color:3]Kuro-sama~[color:0]!"
+   "en": "Way to go, [color:3]Kuro-sama~[color:0]!"
   },
   {
    "id": "D1187",
@@ -728,7 +728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……死なないんじゃなく[nl][wait:20]死ねないんだろう[nl][nl]お前は",
-   "en": "...It's not that you won't die.[nl][wait:20]You can't die...[nl][nl]Can you."
+   "en": "...It's not that you won't die.[nl][wait:20]You can't die...[nl][nl]can you?"
   },
   {
    "id": "D1191",
@@ -992,7 +992,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あ、[wait:10]そういえば…[nl][wait:10][color:3]ファイさんたち[color:0]遅いね……",
-   "en": "Ah, [wait:10]now that you mention it...[nl][wait:10][color:3]Fai-san[color:0] and them are late..."
+   "en": "Ah, [wait:10]now that you mention it...[nl][nl][wait:10][color:3]Fai-san and Kurogane-san[color:0][nl]are late..."
   },
   {
    "id": "D1224",
@@ -1000,7 +1000,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい",
-   "en": "Yeah."
+   "en": "Yes."
   },
   {
    "id": "D1225",
@@ -1368,7 +1368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい",
-   "en": "Yes."
+   "en": "Yes, sir."
   },
   {
    "id": "D1271",
@@ -1384,7 +1384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい？",
-   "en": "Huh?"
+   "en": "Pardon?"
   },
   {
    "id": "D1273",
@@ -1416,7 +1416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]はい、[wait:10]いえ…[nl][wait:20]うん",
-   "en": "[speed:04]Yes, [wait:10]no...[nl][wait:20]Yeah."
+   "en": "[speed:04]Yes, sir--[wait:10]no...[nl][wait:20]Yeah."
   },
   {
    "id": "D1277",
@@ -1576,7 +1576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だめ？",
-   "en": "Is that no good?"
+   "en": "Can we?"
   },
   {
    "id": "D1297",
@@ -1776,7 +1776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "みんな、[wait:10]手を出すなよ！",
-   "en": "Everyone, [wait:10]stay back!"
+   "en": "Everyone, [wait:10]stay out of this!"
   },
   {
    "id": "D1322",
@@ -1928,7 +1928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]近寄っちゃダメ！！[fx8][nl][wait:20][fx8]危ないわ！！[fx8]",
-   "en": "[fx8]Don't come closer!![fx8][nl][wait:20][fx8]It's dangerous![fx8]"
+   "en": "[fx8]Don't go near it!![fx8][nl][wait:20][fx8]It's dangerous![fx8]"
   },
   {
    "id": "D1341",
@@ -1968,7 +1968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お前、[wait:10]武器は！？",
-   "en": "You, [wait:10]where's your weapon?!"
+   "en": "Hey, [wait:10]where's your weapon?!"
   },
   {
    "id": "D1346",
@@ -2176,7 +2176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……右からの攻撃にまだ弱いんだな[nl][wait:30][color:3]小狼[color:0]…",
-   "en": "...He's still weak against attacks[nl]from the right,[wait:30] [color:3]Syaoran[color:0]..."
+   "en": "...You're still weak against[nl]attacks from the right,[wait:30] [color:3]Syaoran[color:0]..."
   },
   {
    "id": "D1372",
@@ -2440,7 +2440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "これからも会うかもしれないねぇ[nl][wait:30]前いた世界で会った人と…",
-   "en": "We may meet them again[nl]someday,[wait:30][nl][nl]people we met in worlds[nl]we've been to before..."
+   "en": "We might run into more of them,[nl][wait:30]people from worlds we visited..."
   },
   {
    "id": "D1405",
@@ -2648,7 +2648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]黒ぽんたち[color:0]、[wait:10]どこに行ったの？",
-   "en": "[speed:04][color:3]Kuro-pon[color:0] and the others...[nl][wait:10]where did they go?"
+   "en": "[speed:04][color:3]Kuro-pon and Syaoran[color:0]...[nl][wait:10]where did they go?"
   },
   {
    "id": "D1431",
@@ -2704,7 +2704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わたすの忘れちゃったの？",
-   "en": "Did you forget to deliver it?"
+   "en": "Did you forget to give it to them?"
   },
   {
    "id": "D1438",
@@ -2920,7 +2920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やるべきことって……",
-   "en": "What you have to do...?"
+   "en": "What you must do...?"
   },
   {
    "id": "D1465",
@@ -3112,7 +3112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……それと、[wait:10]もう一つ[nl][wait:20][color:1]「新種の鬼児」[color:0]が現れたらしいわ",
-   "en": "...Also, [wait:10]one more thing.[nl][nl][wait:20]A [color:1]\"new kind of Oni\"[color:0][nl]seems to have appeared."
+   "en": "...Also, [wait:10]one more thing.[nl][nl][wait:20]A [color:1]\"new Oni\"[color:0][nl]seems to have appeared."
   },
   {
    "id": "D1489",
@@ -3120,7 +3120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]…！？",
-   "en": "[color:1]A new kind of Oni[color:0]...!?"
+   "en": "[color:1]A new Oni[color:0]...!?"
   },
   {
    "id": "D1490",
@@ -3312,7 +3312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx16]ほぅ[fx16][nl][wait:20]おもしれぇ",
-   "en": "[fx16]Hoh~[fx16][nl][wait:20]Interesting."
+   "en": "[fx16]Hoh.[fx16][nl][wait:20]Interesting."
   },
   {
    "id": "D1514",
@@ -3432,7 +3432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]「桜並木の事件」[color:0]と[color:1]「新種の鬼児」[color:0]…",
-   "en": "[color:1]\"The Cherry Blossom Path Incident\"[color:0][nl]and[color:1] \"the new kind of Oni\"[color:0]..."
+   "en": "[color:1]\"The Cherry Blossom Path Incident\"[color:0][nl]and[color:1] \"the new Oni\"[color:0]..."
   },
   {
    "id": "D1529",
@@ -3520,7 +3520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "剣がほしい",
-   "en": "We want swords."
+   "en": "Looking for a sword."
   },
   {
    "id": "D1540",
@@ -4096,7 +4096,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx8]はい！[fx8][nl][wait:20][fx8]お願いします！[fx8]",
-   "en": "[speed:04][fx8]Yes![fx8][nl][wait:20][fx8]Ready when you are![fx8]"
+   "en": "[speed:04][fx8]Yes![fx8][nl][wait:20][fx8]Please begin![fx8]"
   },
   {
    "id": "D1612",
@@ -4144,7 +4144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]お前、[wait:10]左右で[nl]反応の釣り合いがとれてねぇぜ",
-   "en": "[speed:04]You, [wait:10]your left and right[nl]reactions are out of balance."
+   "en": "[speed:04]Hey, [wait:10]your left and right[nl]reactions are out of balance."
   },
   {
    "id": "D1618",
@@ -4448,7 +4448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]サクラ[color:0]、[wait:10]えらい！",
-   "en": "[color:3]Sakura[color:0], [wait:10]good girl!"
+   "en": "[color:3]Sakura[color:0], [wait:10]way to go!"
   },
   {
    "id": "D1656",
@@ -4568,7 +4568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そっか、[wait:10][color:3]サクラちゃん[color:0][nl][wait:10]自分のやるべきコトを始めたんだー",
-   "en": "I see, [wait:10][color:3]Sakura-chan[color:0].[nl][wait:10]She's started doing her part~"
+   "en": "I see, [wait:10][color:3]Sakura-chan[color:0].[nl][wait:10]She's started what she must do~"
   },
   {
    "id": "D1671",
@@ -4600,7 +4600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やるべきことを見つけたから[nl][wait:20]なのかな",
-   "en": "Maybe it's because she found[nl][wait:20]what she should do."
+   "en": "Maybe it's because she found[nl][wait:20]what she must do."
   },
   {
    "id": "D1675",
@@ -4792,7 +4792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなた、[wait:10]名前は？",
-   "en": "You, [wait:10]what's your name?"
+   "en": "Tell me, [wait:10]what is your name?"
   },
   {
    "id": "D1699",
@@ -4976,7 +4976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]識別コードＮＤＣ７２６１９１Ｐ[nl][nl]確認された氏名は[color:3]「サクラ」[color:0][nl][wait:20][color:1]介入者[color:0]との直接の接点は認められず[nl][nl]以後、[wait:10]通常通り継続する……",
-   "en": "[speed:04]ID code NDC726191P[nl][nl]Confirmed name: [color:3]\"Sakura\"[color:0][nl][wait:20]No direct contact with the[nl][nl][color:1]Intervener[color:0] detected.[nl][nl][wait:10]Continuing as normal..."
+   "en": "[speed:04]ID code NDC726191P[nl][nl]Confirmed name: [color:3]\"Sakura\"[color:0][nl][wait:20]No direct contact with the[nl][nl][color:1]Interloper[color:0] detected.[nl][wait:10]Continuing as normal..."
   },
   {
    "id": "D1722",
@@ -5312,7 +5312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それと、もう一つ[nl][nl][color:1]新種の鬼児[color:0]ってのが現れたらしいぜ",
-   "en": "Also, one more thing.[nl][nl]A [color:1]new kind of Oni[color:0][nl]seems to have shown up."
+   "en": "Also, one more thing.[nl][nl]A [color:1]new Oni[color:0][nl]seems to have shown up."
   },
   {
    "id": "D1764",
@@ -5320,7 +5320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]？",
-   "en": "[color:1]A new kind of Oni[color:0]?"
+   "en": "[color:1]A new Oni[color:0]?"
   },
   {
    "id": "D1765",
@@ -6040,7 +6040,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "きっと[color:3]黒りん[color:0][nl]ブツクサ言ってるよ！",
-   "en": "I bet [color:3]Kuro-rin[color:0] is[nl]grumbling right now!"
+   "en": "Mokona bets [color:3]Kuro-rin[color:0] is[nl]grumbling right now!"
   },
   {
    "id": "D1855",
@@ -6248,7 +6248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]ファイたち[color:0]、[wait:10]どこへ行くの？",
-   "en": "[color:3]Fai[color:0] and the others,[wait:10][nl]where are you going?"
+   "en": "[color:3]Fai[color:0], [wait:10]where are you two going?"
   },
   {
    "id": "D1881",
@@ -6256,7 +6256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "事件があったっていう[nl][color:6]桜並木[color:0]を調べてこようと思ってね[nl][nl]あ、それから[color:6]白詰草[color:0]って[nl]お店が開いたら[nl][nl]そこで[color:1]新種の鬼児[color:0]を見た人の話も[nl]聞いてくるよ[nl][nl]それで、[wait:10][color:3]サクラちゃん[color:0]",
-   "en": "I thought we'd check out the[nl][color:6]Cherry Blossom Path[color:0] where[nl][nl]the incident happened.[nl][nl]Ah, and when the shop[nl]called [color:6]Clover[color:0] opens,[nl][nl]we'll also go hear from whoever[nl]saw the [color:1]new kind of Oni[color:0].[nl][nl]So, [wait:10][color:3]Sakura-chan[color:0]..."
+   "en": "I thought we'd check out the[nl][color:6]Cherry Blossom Path[color:0] where[nl][nl]the incident happened.[nl][nl]Ah, and when the shop[nl]called [color:6]Clover[color:0] opens,[nl][nl]we'll also go hear from whoever[nl]saw the [color:1]new Oni[color:0].[nl][nl]So, [wait:10][color:3]Sakura-chan[color:0]..."
   },
   {
    "id": "D1882",
@@ -6272,7 +6272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]モコナ[color:0]とお留守番してもらっても[nl]いいかな？",
-   "en": "Could you stay here and[nl]mind the shop with [color:3]Mokona[color:0]?"
+   "en": "Could you stay here and[nl]watch the place with [color:3]Mokona[color:0]?"
   },
   {
    "id": "D1884",
@@ -6480,7 +6480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…ほんとに一瞬の出来事なんだな[nl][wait:20]俺の時もそうだったのか…[nl][nl]それより[color:1]試練[color:0]は達成したのか？",
-   "en": "...So it's really just an instant.[nl][wait:20]Was mine like that too...[nl][nl]Anyway, did you clear the [color:1]trial[color:0]?"
+   "en": "...So it's really just an instant.[nl][wait:20]Was mine like that too...[nl][nl]Anyway, did you clear the [color:1]Trial[color:0]?"
   },
   {
    "id": "D1910",
@@ -6528,7 +6528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、[color:1]試練[color:0]に[nl][color:1]羽根[color:0]は関係してね−ってことか",
-   "en": "So that means the [color:1]trial[color:0] has[nl]nothing to do with the [color:1]feather[color:0]."
+   "en": "So that means the [color:1]Trial[color:0] has[nl]nothing to do with the [color:1]feather[color:0]."
   },
   {
    "id": "D1916",
@@ -6552,7 +6552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "すべての[color:1]試練[color:0]を達成すると[nl][color:1]鬼児[color:0]の情報を得られるってことは[nl][nl][color:1]試練[color:0]を達成しないと聞けない[nl][color:1]鬼児[color:0]の情報があるってことになるよね",
-   "en": "Clearing every [color:1]trial[color:0] gives you[nl][color:1]Oni[color:0] info, so there must be[nl][nl][color:1]Oni[color:0] info you can't get without[nl]clearing a [color:1]trial[color:0], right?"
+   "en": "Clearing every [color:1]Trial[color:0] gives you[nl][color:1]Oni[color:0] info, so there must be[nl][nl][color:1]Oni[color:0] info you can't get without[nl]clearing the [color:1]Trials[color:0], right?"
   },
   {
    "id": "D1919",
@@ -6576,7 +6576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…なるほどな[nl][nl][color:1]試練[color:0]に[color:1]羽根[color:0]が関係してよーが[nl]していまいが[nl][nl]どっちにしろ[nl][color:1]試練[color:0]をやらなきゃなんねぇわけだ",
-   "en": "...I see.[nl][nl]Whether the [color:1]trial[color:0] is tied to the[nl][color:1]feather[color:0] or not,[nl][nl]either way, we've got to do[nl]the [color:1]trials[color:0]."
+   "en": "...I see.[nl][nl]Whether the [color:1]Trial[color:0] is tied to the[nl][color:1]feather[color:0] or not,[nl][nl]either way, we've got to do[nl]the [color:1]trials[color:0]."
   },
   {
    "id": "D1922",
@@ -6640,7 +6640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "このお店って、すてきな雰囲気ですね[wait:20]バーテンダーさん",
-   "en": "What a lovely atmosphere this shop[nl]has, [wait:20]bartender-san."
+   "en": "This place has such a lovely[nl]atmosphere, [wait:20]Ms. Bartender."
   },
   {
    "id": "D1930",
@@ -6672,7 +6672,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "今後ともごひいきにしてや[nl][nl]それで、何にします？",
-   "en": "Do keep coming back to us.[nl][nl]So, what can I get you?"
+   "en": "Be sure to come back often, yeah?[nl][nl]So, what'll it be?"
   },
   {
    "id": "D1934",
@@ -6720,7 +6720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おるけど[nl]簡単には教えられへんよ[nl][nl]この店で情報を聞くのは難しいんやで",
-   "en": "They're here, but[nl]I can't just tell you that easy.[nl][nl]Getting info here ain't easy."
+   "en": "They're here, alright, but I don't[nl]spill that easy.[nl][nl]Info at this place ain't cheap."
   },
   {
    "id": "D1940",
@@ -6736,7 +6736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そやな[nl][nl]うちに[color:4]カードバトル[color:0]で勝ったら[nl]教えてあげるで",
-   "en": "I'll tell you what.[nl][nl]Beat me in a [color:4]card battle[color:0],[nl]and I'll tell you."
+   "en": "Tell ya what.[nl][nl]Beat me in a [color:4]card battle[color:0],[nl]and I'll let you in on it."
   },
   {
    "id": "D1942",
@@ -6760,7 +6760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ほな、始めよか",
-   "en": "Well then, let's start."
+   "en": "Alright then, let's get started."
   },
   {
    "id": "D1945",
@@ -6808,7 +6808,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ええよ[nl][wait:20]でも、ちょっと待ち[nl][nl]もうすぐステージが始まるから",
-   "en": "Sure.[nl][wait:20]But hold on a moment.[nl][nl]The stage show starts soon."
+   "en": "Sure thing.[nl][wait:20]Hold your horses a sec, though.[nl][nl]The show's about to start."
   },
   {
    "id": "D1951",
@@ -6832,7 +6832,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[wait:28]白い[wait:40]花の[wait:60]夢[wait:75]かなえて",
-   "en": "[wait:28]A white[wait:40] flower's[wait:60] dream[wait:75], come true"
+   "en": "[wait:28]Make a white[wait:40] flower's[nl][wait:60]dream[wait:75] come true"
   },
   {
    "id": "D1954",
@@ -6864,7 +6864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]オレはずっと待ってたからなぁ…[nl][nl]…連れてってくれる[nl][wait:20]誰かを…",
-   "en": "[speed:05]I've been waiting all this time...[nl][nl]...for someone[nl][wait:20]to take me away..."
+   "en": "[speed:05]I was always waiting, you see...[nl][nl]...for someone[nl][wait:20]to take me away..."
   },
   {
    "id": "D1958",
@@ -7416,7 +7416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "もうええの？",
-   "en": "You're leaving already?"
+   "en": "Headin' out already?"
   },
   {
    "id": "D2027",
@@ -7432,7 +7432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ほな、[wait:10]また来てな",
-   "en": "Well, [wait:10]come back again."
+   "en": "Alright, [wait:10]drop by again sometime!"
   },
   {
    "id": "D2029",
@@ -7472,7 +7472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]……前に父さん[color:0]と旅した国で見た[nl]花に似てる……",
-   "en": "[speed:05]...They look like flowers I saw[color:0][nl]in a country I visited with Dad..."
+   "en": "[speed:05]...They remind me of flowers[color:0][nl]I saw traveling with Dad..."
   },
   {
    "id": "D2034",
@@ -7688,7 +7688,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そういえば[nl][wait:10]君も剣なんだな",
-   "en": "Come to think of it,[nl][wait:10]you use a sword as well."
+   "en": "Come to think of it,[nl][wait:10]you use a sword too, sir."
   },
   {
    "id": "D2061",
@@ -7696,7 +7696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]君なんて呼ばれたら[nl]ゾワゾワするっつーの！[nl][nl]名前で呼べよ[nl][wait:20]このあいだ名乗ったろ、[wait:10]ちゃんと！",
-   "en": "[speed:03]Calling me \"you\" like a stranger[nl]gives me the creeps![nl][nl]Use my name![nl][wait:20]I told you it before,[wait:10] remember?!"
+   "en": "[speed:03]Don't call me \"sir\"--[nl]it gives me the creeps![nl][nl]Use my name![nl][wait:20]I told you it before,[wait:10] remember?!"
   },
   {
    "id": "D2062",
@@ -7824,7 +7824,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]お前、[wait:10]ますます気に入った！",
-   "en": "[speed:03]You, [wait:10]I like you more and more!"
+   "en": "[speed:03]Man, [wait:10]I like you more and more!"
   },
   {
    "id": "D2078",
@@ -7992,7 +7992,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あれは…！",
-   "en": "What's that...!"
+   "en": "Wait, is that...!"
   },
   {
    "id": "D2099",
@@ -8216,7 +8216,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ぐわあ―――ッ！[fx8]",
-   "en": "[speed:03][fx8]Gwaaah--![fx8]"
+   "en": "[speed:03][fx8]Gaaah--![fx8]"
   },
   {
    "id": "D2127",
@@ -8496,7 +8496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]モコナ[color:0]ね[nl][nl][wait:10][fx8]めきょ！[fx8][nl][wait:20]ってなる夢見たの！",
-   "en": "[color:3]Mokona[color:0] dreamed it went[nl][nl][wait:10][fx8]Bweep![fx8][nl][wait:20]just like that!"
+   "en": "[color:3]Mokona[color:0] had a dream about[nl][nl][wait:10]going [fx8]Bweep![fx8][nl][wait:20]just like that!"
   },
   {
    "id": "D2162",
@@ -8544,7 +8544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺と[color:3]蘇摩[color:0]は偶然、[wait:10]お嬢ちゃんが[nl]この子を抱えてるのを見つけてな[nl][nl]事情はともかく[nl]早急に連れてきたんだ",
-   "en": "Me and [color:3]Soma[color:0] happened[wait:10] to find[nl]the young lady holding this child.[nl][nl]Regardless, we brought her[nl]here as fast as we could."
+   "en": "Me and [color:3]Soma[color:0] happened[wait:10] to find[nl]missy here carrying this girl.[nl][nl]Anyway, we brought her[nl]here as fast as we could."
   },
   {
    "id": "D2168",

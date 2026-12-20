@@ -248,7 +248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ここにお金をおいていきますので…[nl][wait:20]それでは失礼します",
-   "en": "I'll leave the money here...[nl][wait:20]Now, excuse me."
+   "en": "I'll leave the money here...[nl][wait:20]If you'll excuse me..."
   },
   {
    "id": "D9931",
@@ -608,7 +608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "次は期待しているわよ[nl][nl]代金、ここにおいていくわね…[nl]それじゃ、失礼",
-   "en": "I'll expect better next time.[nl][nl]I'll leave the payment here...[nl]Well then, farewell."
+   "en": "I'll be counting on next time.[nl][nl]I'll leave the payment here...[nl]Well then, I'll be off."
   },
   {
    "id": "D9976",

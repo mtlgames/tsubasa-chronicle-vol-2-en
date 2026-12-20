@@ -144,7 +144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "どうしちゃったのかしら？[nl][wait:20][color:3]ちっこいわんこさん[color:0]",
-   "en": "What's wrong with him, I wonder?[nl][wait:20][color:3]Little Puppy-san[color:0]."
+   "en": "What's wrong with[nl][wait:20][color:3]Little Puppy-san[color:0], I wonder?"
   },
   {
    "id": "D2218",
@@ -224,7 +224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…どうして[color:6]クロウ国[color:0]で出会った[nl][color:3]星史郎さん[color:0]が異世界にいるんだ…[nl][nl]似てる人じゃない…[nl][nl]あの時…[nl][wait:30]たしかにおれの名前を呼んだ",
-   "en": "...In [color:6]Clow Country[color:0], I met him.[nl]Why is [color:3]Seishiro-san[color:0] in another[nl][nl]world...?[nl][nl]It can't be someone who just[nl]looks like him...[nl][nl]That time...[nl][wait:30]he definitely called my name."
+   "en": "...I met [color:3]Seishiro-san[color:0] in[nl][color:6]Clow Country[color:0]... Why is he[nl][nl]in another world...?[nl][nl]It can't be someone who just[nl]looks like him...[nl][nl]That time...[nl][wait:30]he definitely called my name."
   },
   {
    "id": "D2228",
@@ -584,7 +584,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さっき探していると言った[nl]二人の吸血鬼も狩るんですか？",
-   "en": "Do you also hunt the two[nl]vampires you said you're seeking?"
+   "en": "Are you going to hunt the two[nl]vampires you're looking for, too?"
   },
   {
    "id": "D2273",
@@ -1128,7 +1128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]それじゃ、[wait:10][color:3]ファイさん[color:0]も[nl]前に行った事のある国へ？",
-   "en": "[speed:03]So [wait:10]you also went to a country[nl]you'd been to before, [color:3]Fai-san[color:0]?"
+   "en": "[speed:03]So [wait:10]you went to a country[nl]we've visited before, [color:3]Fai-san[color:0]?"
   },
   {
    "id": "D2341",
@@ -1656,7 +1656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それでは、お願いします",
-   "en": "Very well, please."
+   "en": "All right, let's play."
   },
   {
    "id": "D2407",
@@ -1752,7 +1752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい、こちらこそお願いします",
-   "en": "Yes, please. Likewise."
+   "en": "Yes, we'll be back."
   },
   {
    "id": "D2419",
@@ -1968,7 +1968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]ジェイド国[color:0]か…[nl][nl]事件みてぇに消えてねぇってことは[nl]達成してきたんだな",
-   "en": "[color:6]Jade Country[color:0], huh...[nl][nl]If you didn't vanish like those[nl]victims, you cleared them all."
+   "en": "[color:6]Jade Country[color:0], huh...[nl][nl]If you didn't vanish like those[nl]victims, you cleared it."
   },
   {
    "id": "D2446",
@@ -2128,7 +2128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]またそれかよ！[fx8][nl][wait:20][fx8]お前、ぜってぇー知ってんだろ！[fx8]",
-   "en": "[speed:03][fx8]Not that again![fx8][nl][wait:20][fx8]You know, don't you!?[fx8]"
+   "en": "[speed:03][fx8]Not that again![fx8][nl][wait:20][fx8]You know damn well, don't you!?[fx8]"
   },
   {
    "id": "D2466",
@@ -2136,7 +2136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]…[color:1]新種の鬼児[color:0]のことを[nl]教えてほしいんです",
-   "en": "[speed:04]...We'd like you to tell us[nl]about the [color:1]new-type Oni[color:0]."
+   "en": "[speed:04]...We'd like you to tell us[nl]about the [color:1]new Oni[color:0]."
   },
   {
    "id": "D2467",
@@ -2144,7 +2144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]、[wait:10]ですか？",
-   "en": "[color:1]A new-type Oni[color:0],[wait:10] you say?"
+   "en": "[color:1]A new Oni[color:0],[wait:10] you say?"
   },
   {
    "id": "D2468",
@@ -2376,7 +2376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ひょっとして……[nl][color:1]新種の鬼児[color:0]と言われているモノと[nl][nl][color:1]鬼児を従えるモノ[color:0]とは[nl]別なのかもしれません",
-   "en": "Maybe...[nl]what is called a [color:1]new-type Oni[color:0][nl][nl]and [color:1]the one who commands Oni[color:0][nl]are different things."
+   "en": "Maybe...[nl]what is called a [color:1]new Oni[color:0][nl][nl]and [color:1]the one who commands Oni[color:0][nl]are different things."
   },
   {
    "id": "D2497",
@@ -2496,7 +2496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]はい…！！",
-   "en": "[speed:03]Yes...!!"
+   "en": "[speed:03]I won't...!!"
   },
   {
    "id": "D2512",
@@ -2560,7 +2560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "目隠しして歩いた時のように[nl]気配を感じるんだ……",
-   "en": "Like when I walked blindfolded,[nl]I have to sense their presence..."
+   "en": "Like when I walked blindfolded,[nl]I have to sense my surroundings..."
   },
   {
    "id": "D2520",
@@ -2600,7 +2600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（ちょっと離れると見失う[nl][wait:20][fx4]　[color:3]黒[fx4]網さん[color:0]とはぐれないように…）[nl][nl]（目隠しして歩いたときのように[nl][fx4]　気[fx4]配を感じるんだ…）[nl][nl]（見えなくても反応できるように）",
-   "en": "(If I stray, I'll lose him.[nl][wait:20][fx4] [color:3]Kurogane-san[fx4][color:0]--can't lose him!)[nl][nl](Like when I walked blindfolded,[nl][fx4] s[fx4]ense their presence...)[nl][nl](So I can react even if I can't[nl]see...)"
+   "en": "(If I fall behind, I'll lose him.[nl][wait:20][fx4] D[fx4]on't lose [color:3]Kurogane-san[color:0]...)[nl][nl](Like when I walked blindfolded,[nl][fx4] s[fx4]ense everything around me...)[nl][nl](So I can react even if I can't[nl]see...)"
   },
   {
    "id": "D2525",
@@ -3008,7 +3008,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あ、[wait:10]ごあいさつが遅れたです！[nl][wait:20][color:3]すもも[color:0]です！",
-   "en": "Ah,[wait:10] sorry my greeting was late![nl][wait:20]It's [color:3]Sumomo[color:0]!"
+   "en": "Ah,[wait:10] Sumomo forgot to say hi![nl][wait:20]This is [color:3]Sumomo[color:0]!"
   },
   {
    "id": "D2576",
@@ -3032,7 +3032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]その前に、[wait:10]どいて差し上げないと[nl][wait:10]来訪者は瀕死ですわ",
-   "en": "[speed:04]Before that,[wait:10] we should step aside[nl]first.[wait:10] Our guests are near death."
+   "en": "[speed:04]First,[wait:10] you should get off them.[nl][wait:10]Our guests are near death."
   },
   {
    "id": "D2579",
@@ -3040,7 +3040,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]あい！[fx8][nl][wait:20][color:3]すもも[color:0]どくです！",
-   "en": "[speed:03][fx8]Yep![fx8][nl][wait:20][color:3]Sumomo[color:0] moves!"
+   "en": "[speed:03][fx8]Aye![fx8][nl][wait:20][color:3]Sumomo[color:0] will get off!"
   },
   {
    "id": "D2580",
@@ -3272,7 +3272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの二人の言ってることが[nl]正しいのなら[nl][nl][color:1]イの一の鬼児[color:0]と[color:1]新種の鬼児[color:0]は[nl]完全に別モンってことになる",
-   "en": "If what those two said is right,[nl][nl]then the [color:1]I-1 Oni[color:0] and the[nl][color:1]new-type Oni[color:0] aren't the same."
+   "en": "If what those two said is right,[nl][nl]then the [color:1]I-1 Oni[color:0] and the[nl][color:1]new Oni[color:0] aren't the same."
   },
   {
    "id": "D2609",
@@ -3280,7 +3280,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "しかも[color:1]新種の鬼児[color:0]は[color:1]干渉する者[color:0]……[nl][wait:20]つまり、[wait:10]よそから来た存在です",
-   "en": "Moreover, the [color:1]new-type Oni[color:0] is[nl][color:1]an Interloper[color:0]...[nl][nl][wait:20]In other words,[wait:10] an outsider."
+   "en": "Moreover, the [color:1]new Oni[color:0] is[nl][color:1]an Interloper[color:0]...[nl][nl][wait:20]In other words,[wait:10] an outsider."
   },
   {
    "id": "D2610",
@@ -3296,7 +3296,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]緊急事態です！[nl][nl][color:6]喫茶店「猫の目」[color:0]に[nl][color:1]新種の鬼児[color:0]が現れました",
-   "en": "[speed:03]An emergency![nl][nl]At [color:6]the Cat's Eye cafe[color:0],[nl]a [color:1]new-type Oni[color:0] has appeared!"
+   "en": "[speed:03]An emergency![nl][nl]At [color:6]the Cat's Eye cafe[color:0],[nl]a [color:1]new Oni[color:0] has appeared!"
   },
   {
    "id": "D2612",
@@ -3320,7 +3320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:1]新種の鬼児[color:0]は[color:1]干渉者[color:0]であるがゆえに[nl][wait:10]その行動を予測するのは不可能ですわ",
-   "en": "[speed:04]Since the [color:1]new-type Oni[color:0] is[nl][color:1]an Interloper[color:0],[wait:10] its actions cannot[nl][nl]be predicted, I assure you."
+   "en": "[speed:04]Since the [color:1]new Oni[color:0] is an[nl][color:1]Interloper[color:0],[wait:10] there is no way[nl][nl]to predict its actions."
   },
   {
    "id": "D2615",
@@ -3464,7 +3464,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふふ",
-   "en": "Heh heh heh."
+   "en": "Hee hee hee."
   },
   {
    "id": "D2633",
@@ -3488,7 +3488,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx8]いらっしゃいまほー[fx8]",
-   "en": "[speed:04][fx8]Welcome-magic~![fx8]"
+   "en": "[speed:04][fx8]Welcome, ta-da~![fx8]"
   },
   {
    "id": "D2636",
@@ -3592,7 +3592,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたもね",
-   "en": "You too, then?"
+   "en": "Just like you."
   },
   {
    "id": "D2649",
@@ -3976,7 +3976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05][color:3]ファイ[color:0]は……[nl][wait:20][color:1]鬼児[color:0]にやられちゃったの……",
-   "en": "[speed:05][color:3]Fai[color:0] was...[nl][wait:20]killed by an [color:1]Oni[color:0]..."
+   "en": "[speed:05][color:3]Fai[color:0]...[nl][wait:20]an [color:1]Oni[color:0] got him..."
   },
   {
    "id": "D2697",
@@ -4056,7 +4056,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いえ、[wait:10]おれでは[nl][color:3]星史郎さん[color:0]に勝てないでしょう",
-   "en": "No.[wait:10] I doubt I can beat[nl][color:3]Seishiro-san[color:0]."
+   "en": "No.[wait:10] As I am, I can't beat[nl][color:3]Seishiro-san[color:0]."
   },
   {
    "id": "D2707",
@@ -4192,7 +4192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……おれは旅をしています[nl][wait:30]探してるものがあって……[nl][nl][color:3]ファイさん[color:0]もいっしょに[nl]旅をしてきました…",
-   "en": "...I am on a journey.[nl][wait:30]There is something I'm seeking...[nl][nl][color:3]Fai-san[color:0] also came along[nl]on the journey with me..."
+   "en": "...I'm on a journey.[nl][wait:30]There's something I'm seeking...[nl][nl]And [color:3]Fai-san[color:0] has been traveling[nl]by my side..."
   },
   {
    "id": "D2724",
@@ -5048,7 +5048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]きゃっ！[fx8]",
-   "en": "[fx8]Kya![fx8]"
+   "en": "[fx8]Eek![fx8]"
   },
   {
    "id": "D2831",
@@ -5056,7 +5056,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:02]まともに吐き出せねえのか！[nl][wait:20][fx8]この[color:3]白まんじゅう[color:0]は！[fx8]",
-   "en": "[speed:02]Can't you spit us out properly!?[nl][wait:20][fx8]You [color:3]white bun[color:0]![fx8]"
+   "en": "[speed:02]Can't you spit us out properly!?[nl][wait:20][fx8]You [color:3]White Bun[color:0]![fx8]"
   },
   {
    "id": "D2832",
@@ -5064,7 +5064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うふふふ",
-   "en": "[speed:04]Heh heh heh."
+   "en": "[speed:04]Hee hee hee~"
   },
   {
    "id": "D2833",
@@ -5368,7 +5368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]なんですって…！[fx8]",
-   "en": "[speed:03][fx8]What did you say...![fx8]"
+   "en": "[speed:03][fx8]How can that be...!?[fx8]"
   },
   {
    "id": "D2871",
@@ -5464,7 +5464,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]なるほど……[nl][wait:20]ありゃ殺す者の目だ",
-   "en": "[speed:04]I see...[nl][wait:20]That's the look of a killer."
+   "en": "[speed:04]I see...[nl][wait:20]Those are the eyes of a killer."
   },
   {
    "id": "D2883",
@@ -6088,7 +6088,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]ニホン国[color:0]にゃ[nl]骨のあるやつはもういなかった",
-   "en": "[speed:04]Back in [color:6]Nihon Country[color:0],[nl]there weren't any gutsy guys left."
+   "en": "[speed:04]Back in [color:6]Nihon Country[color:0],[nl]no one worth fighting was left."
   },
   {
    "id": "D2961",
@@ -6400,7 +6400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふっ、[wait:10]見つかっちゃった…",
-   "en": "Heh heh,[wait:10] so you found me..."
+   "en": "Hehe,[wait:10] so you found me..."
   },
   {
    "id": "D3000",
@@ -6520,7 +6520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]彼女、[wait:10]店に来たっていうのー？",
-   "en": "[speed:04]She came to our shop,[wait:10] right~?"
+   "en": "[speed:04]Wait,[wait:10] she came to our shop~?"
   },
   {
    "id": "D3015",
@@ -6536,7 +6536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]そんなことより、[wait:10]俺たちも[nl][color:3]わんこたち[color:0]のところに行こうぜ！",
-   "en": "[speed:03]Anyway,[wait:10] let's go to where[nl][color:3]the doggies[color:0] are!"
+   "en": "[speed:03]Anyway,[wait:10] let's go join[nl][color:3]Doggy and the others[color:0]!"
   },
   {
    "id": "D3017",
@@ -7256,7 +7256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:068][speed:04]……じゃあまた、[wait:10][color:3]小狼[color:0]",
-   "en": "[close:068][speed:04]...Well then, see you,[wait:10] [color:3]Syaoran[color:0]."
+   "en": "[close:068][speed:04]...Well then, see you[nl]again,[wait:10] [color:3]Syaoran[color:0]."
   },
   {
    "id": "D3107",
@@ -7520,7 +7520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]俺たちは、[wait:10]戦いに命を賄けてた[nl][wait:20]今さら逃げられるか",
-   "en": "[speed:04]We've staked our lives on[nl]battle.[wait:10] No way we're running[nl][nl][wait:20]away now!"
+   "en": "[speed:04]We staked our lives[wait:10] on battle.[nl][nl][wait:20]No way we're running away now!"
   },
   {
    "id": "D3140",
@@ -7544,7 +7544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "てめえに、[wait:10]その覚悟はあんのか？",
-   "en": "Do you,[wait:10] have that resolve?"
+   "en": "Do you[wait:10] have that resolve?"
   },
   {
    "id": "D3143",
@@ -7808,7 +7808,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ひゅ〜[nl][wait:20]さすが[color:3]小狼くん[color:0]",
-   "en": "Whoo~[nl][wait:20]As expected of [color:3]Syaoran-kun[color:0]."
+   "en": "Whoo~[nl][wait:20]Way to go, [color:3]Syaoran-kun[color:0]!"
   },
   {
    "id": "D3176",
@@ -7904,7 +7904,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたの歌を聞くことで[nl][nl]私はあなたが[nl]過ごしてきた時を知ったわ[nl][nl]その記憶の中であの子の存在は[nl]大きくたしかなモノだった",
-   "en": "By listening to your song,[nl][nl]I learned the time you had[nl]spent before.[nl][nl]In those memories, that boy was[nl]a large, certain presence."
+   "en": "By listening to your song,[nl][nl]I felt all the time[nl]you've lived through.[nl][nl]In those memories, that boy's[nl]presence was huge and clear."
   },
   {
    "id": "D3188",
@@ -7960,7 +7960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]星史郎さん[color:0]って人は[wait:10][color:1]羽根[color:0]の力で[nl]仮想現実を実体化させたけど[nl][nl]たとえ実体がなくたって[nl][wait:10]現実に存在するものは沢山あるわ",
-   "en": "[color:3]Seishiro-san[color:0],[wait:10] using the [color:1]feather[color:0]'s[nl]power, made virtual reality real,[nl][nl]but even without a physical body,[nl][wait:10]many things exist in reality."
+   "en": "[color:3]Seishiro-san[color:0],[wait:10] using the [color:1]feather[color:0]'s[nl]power, made virtual reality real,[nl][nl]but even without physical form,[nl][wait:10]many things exist in reality."
   },
   {
    "id": "D3195",
@@ -8688,7 +8688,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]モコナ[color:0]、[fx8]ドキドキ！[fx8]",
-   "en": "[color:3]Mokona[color:0],[fx8] thump-thump![fx8]"
+   "en": "[color:3]Mokona[color:0]'s heart is going[nl][fx8]thump-thump![fx8]"
   },
   {
    "id": "D3286",
@@ -8760,7 +8760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]にゃんこたち[color:0]、がんばってるかなー",
-   "en": "I wonder if [color:3]the kitties[color:0] are[nl]doing okay~"
+   "en": "I wonder if [color:3]Kitty and the others[color:0][nl]are doing okay~"
   },
   {
    "id": "D3295",
@@ -8776,7 +8776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋さん[color:0]に行かなくていいの？",
-   "en": "[speed:04]Don't we need to visit the[nl][color:6]info broker-san[color:0]?"
+   "en": "[speed:04]Don't we need to visit the[nl][color:6]info broker[color:0]?"
   },
   {
    "id": "D3297",

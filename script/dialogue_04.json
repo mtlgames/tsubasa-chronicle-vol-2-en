@@ -456,7 +456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ここのやつになんか聞くと[nl]金取られるんだよな",
-   "en": "[speed:04]Asking those guys anything[nl]costs money, doesn't it."
+   "en": "[speed:04]Asking the guy here anything[nl]costs money, doesn't it?"
   },
   {
    "id": "D3357",
@@ -928,7 +928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わかりました[nl][wait:20][color:6]武器屋[color:0]のある[color:6]西地区[color:0]に行きましょう",
-   "en": "Got it. [wait:20]To the [color:6]West District[color:0] for[nl]the [color:6]weapon shop[color:0]."
+   "en": "Understood.[nl][wait:20]Let's go to the [color:6]weapon shop[color:0][nl][nl]in the [color:6]West District[color:0]."
   },
   {
    "id": "D3416",
@@ -1080,7 +1080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx8][color:3]わんこさんたちー[color:0]！[fx8]",
-   "en": "[speed:04][fx8][color:3]Doggy-san and co.[color:0]![fx8]"
+   "en": "[speed:04][fx8][color:3]Doggy-sans[color:0]![fx8]"
   },
   {
    "id": "D3435",
@@ -1264,7 +1264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]わんこさんたち[color:0]、おはようございます",
-   "en": "[speed:04][color:3]Doggy-san and co.[color:0],[nl]good morning."
+   "en": "[speed:04][color:3]Doggy-sans[color:0],[nl]good morning."
   },
   {
    "id": "D3458",
@@ -1520,7 +1520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]にゃんこさんたち[color:0]、お買い物ですか？",
-   "en": "[speed:04][color:3]Kitty-san and co.[color:0], out shopping?"
+   "en": "[speed:04][color:3]Kitty-sans[color:0], out shopping?"
   },
   {
    "id": "D3490",
@@ -2648,7 +2648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]ここに来たってしかたねぇ！",
-   "en": "[speed:03]No point in staying here."
+   "en": "[speed:03]No point coming here!"
   },
   {
    "id": "D3631",
@@ -2776,7 +2776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]の情報が[nl]聞けるかもしれないんです",
-   "en": "We might be able to hear[nl]about a new kind of [color:1]Oni[color:0]."
+   "en": "We might hear something about[nl]the [color:1]new Oni[color:0]."
   },
   {
    "id": "D3647",
@@ -3912,7 +3912,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]食わねぇよ！",
-   "en": "[speed:03]Not eating it!"
+   "en": "[speed:03]I'm not eating them!"
   },
   {
    "id": "D3789",
@@ -3920,7 +3920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]この前は食べたくせに〜",
-   "en": "[speed:04]You ate it last time~"
+   "en": "[speed:04]You ate them last time~"
   },
   {
    "id": "D3790",
@@ -3928,7 +3928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]お前が食わせたんだろうが！",
-   "en": "[speed:03]You forced it on me!"
+   "en": "[speed:03]You forced them on me!"
   },
   {
    "id": "D3791",
@@ -6656,7 +6656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おい、[wait:10][color:3]知…[color:0][auto:30]",
-   "en": "Hey,[wait:10] [color:3]Tomo-[color:0]...[auto:30]"
+   "en": "Hey,[wait:10] [color:3]Princess--[color:0][auto:30]"
   },
   {
    "id": "D4132",
@@ -6704,7 +6704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]お！[fx8][nl][wait:20][fx8]お前は！[fx8]",
-   "en": "[fx8]Whoa![fx8][nl][wait:20][fx8]You're...![fx8]"
+   "en": "[fx8]Hey![fx8][nl][wait:20][fx8]You're...![fx8]"
   },
   {
    "id": "D4138",
@@ -7080,7 +7080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ここ、[wait:10]ここ♪[nl][wait:20][fx16]ん―――[fx16]",
-   "en": "[speed:04]Here,[wait:10] here~[nl][wait:20][fx16]Mwah---[fx16]"
+   "en": "[speed:04]Here,[wait:10] here~[nl][wait:20][fx16]Mmmm---[fx16]"
   },
   {
    "id": "D4185",
@@ -7368,7 +7368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（俺の知っていることを[nl]　そのまましゃべりやがる）",
-   "en": "(He says exactly what I know,[nl]word for word.)"
+   "en": "(He's saying the exact same[nl]things I remember...)"
   },
   {
    "id": "D4221",
@@ -7376,7 +7376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（だが、俺の知っている[nl]　世界とはちがうってことか）",
-   "en": "(So it's still not the[nl]world I knew, huh...)"
+   "en": "(Yet this still isn't the[nl]world I know, huh...)"
   },
   {
    "id": "D4222",
@@ -7416,7 +7416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いってらっしゃい",
-   "en": "Off you go."
+   "en": "Take care."
   },
   {
    "id": "D4227",
@@ -7616,7 +7616,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そんな[color:1]巧断[color:0]、[wait:10]見たことないよね",
-   "en": "A [color:1]Kudan[color:0] like that?[nl][wait:10]Never seen one."
+   "en": "We've never seen a [color:1]Kudan[color:0][nl][wait:10]like that, have we?"
   },
   {
    "id": "D4252",
@@ -7624,7 +7624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あぁ",
-   "en": "Yeah."
+   "en": "No, never."
   },
   {
    "id": "D4253",
@@ -7656,7 +7656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "夜に歩いてたら怪しい影を見たって[nl][wait:10]お客さんが話をしてたような…",
-   "en": "I think a customer saw[nl][wait:10]a strange shadow at night..."
+   "en": "A customer was saying they saw[nl][wait:10]a strange shadow at night..."
   },
   {
    "id": "D4257",
@@ -7872,7 +7872,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]な、[wait:10]なんだと！[fx8][nl][wait:20]変な言いがかりつけんじゃねー！",
-   "en": "[speed:03][fx8]W-[wait:10]what did you say![fx8][nl][wait:20]Don't make weird accusations!"
+   "en": "[speed:03][fx8]W-[wait:10]what did you say![fx8][nl][wait:20]Quit the bogus accusations!"
   },
   {
    "id": "D4284",
@@ -7888,7 +7888,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]て、[wait:20]て、[wait:20]てめぇー！[fx8][nl][wait:20]いい加減にしやがれっ！！",
-   "en": "[speed:03][fx8]Y-[wait:20]you...[wait:20]you jerk![fx8][nl][wait:20]Cut it out, already!!"
+   "en": "[speed:03][fx8]Y-[wait:20]y-[wait:20]you bastard![fx8][nl][wait:20]You've pushed me too far!!"
   },
   {
    "id": "D4286",
@@ -7968,7 +7968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ま、[wait:10]まだまだ俺の力は[nl]こんなものじゃないぞ！",
-   "en": "Hmph,[wait:10] my power's nowhere[nl]near its limit yet!"
+   "en": "N-[wait:10]not yet! My power's nowhere[nl]near its limit!"
   },
   {
    "id": "D4296",
@@ -8352,7 +8352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "客が見かけたって話を聞いただけだ",
-   "en": "Only heard a customer say[nl]they saw it."
+   "en": "Just heard that a customer[nl]saw it."
   },
   {
    "id": "D4344",
@@ -8472,7 +8472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "これからもどるとこだ[nl][wait:20]俺についてきな[nl][nl][color:3]蟹夫たち[color:0]も影には気をつけろよ",
-   "en": "The place we're going back to.[nl][wait:20]Just follow me.[nl][nl][color:3]Kanio and the rest[color:0], be careful[nl]of that shadow."
+   "en": "I'm heading right back there.[nl][wait:20]Just follow me.[nl][nl][color:3]Kanio and the rest[color:0], be careful[nl]of that shadow."
   },
   {
    "id": "D4359",
@@ -8656,7 +8656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なーんか怪しい",
-   "en": "He looks kinda suspicious..."
+   "en": "That sounds kinda suspicious..."
   },
   {
    "id": "D4382",
@@ -8696,7 +8696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……はぁ[nl][wait:20]わかったわかった[nl][nl]俺たちは今、人捜しをしてるんだよ",
-   "en": "...Geez.[nl][wait:20]Fine, fine.[nl][nl]We're looking for someone[nl]right now."
+   "en": "...Haaah.[nl][wait:20]Fine, fine.[nl][nl]We're looking for someone[nl]right now."
   },
   {
    "id": "D4387",
@@ -8792,7 +8792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:005][speed:04][fx16]はぁ……[fx16]",
-   "en": "[close:005][speed:04][fx16]Geez...[fx16]"
+   "en": "[close:005][speed:04][fx16]Haaah...[fx16]"
   },
   {
    "id": "D4399",

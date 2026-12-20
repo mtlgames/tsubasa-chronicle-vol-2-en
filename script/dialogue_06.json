@@ -1888,7 +1888,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "で、その[color:1]最強の鬼児[color:0]を倒したら[nl]良いことがあるっつーのは何だ？",
-   "en": "So what's the good thing[nl]about beating the [color:1]strongest Oni[color:0]?"
+   "en": "So what's this \"something good\"[nl]for beating the [color:1]strongest Oni[color:0]?"
   },
   {
    "id": "D5736",
@@ -1936,7 +1936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]織葉さん[color:0]とも[nl]いつでも戦えるんですかー？",
-   "en": "We can battle [color:3]Oriha-san[color:0][nl]anytime too?"
+   "en": "Can we battle you anytime too,[nl][color:3]Oriha-san[color:0]~?"
   },
   {
    "id": "D5742",
@@ -3400,7 +3400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい、またお願いします",
-   "en": "Yes, please, again."
+   "en": "Yes, let's battle again sometime."
   },
   {
    "id": "D5925",
@@ -3696,7 +3696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][wait:20]お願いします",
-   "en": "Yes.[nl][wait:20]Please, again."
+   "en": "Yes.[nl][wait:20]Let's battle again."
   },
   {
    "id": "D5962",
@@ -5312,7 +5312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "またお願いします",
-   "en": "Please, again sometime."
+   "en": "Let's battle again sometime."
   },
   {
    "id": "D6164",
@@ -5448,7 +5448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ありがとうございました[nl][wait:20]またよろしくお願いします",
-   "en": "Thank you very much.[nl][wait:20]Please, again sometime."
+   "en": "Thank you very much.[nl][wait:20]Let's battle again sometime."
   },
   {
    "id": "D6181",
@@ -5936,7 +5936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]そして、[wait:10]その記憶の中の世界で[nl][color:1]試練[color:0]を与えます",
-   "en": "[speed:04]Then,[wait:10] in the world inside that[nl]memory, I grant you a [color:1]trial[color:0]."
+   "en": "[speed:04]Then,[wait:10] in the world inside that[nl]memory, I grant you a [color:1]Trial[color:0]."
   },
   {
    "id": "D6242",
@@ -5960,7 +5960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よって、[color:1]試練[color:0]達成となります",
-   "en": "Thus, the [color:1]trial[color:0] is complete."
+   "en": "Thus, the [color:1]Trial[color:0] is complete."
   },
   {
    "id": "D6245",
@@ -7920,7 +7920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうね[nl][wait:20]本当に強いですから…",
-   "en": "Yes.[nl][wait:20]He really is strong..."
+   "en": "Yes.[nl][wait:20]You really are strong..."
   },
   {
    "id": "D6490",
@@ -8240,7 +8240,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いや、良いぞ[nl][wait:20]私も退屈していたところだ",
-   "en": "No, it's fine.[nl][wait:20]I was getting bored anyway."
+   "en": "Nay, very well.[nl][wait:20]I was growing bored myself."
   },
   {
    "id": "D6530",
@@ -8312,7 +8312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ああ、良いぞ[nl][nl]では、またな",
-   "en": "Yes, gladly.[nl][nl]Until next time."
+   "en": "Ah, very well.[nl][nl]Until we meet again, then."
   },
   {
    "id": "D6539",
@@ -8344,7 +8344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]キィシムさん[color:0]、強いですからねー",
-   "en": "[color:3]Kiishimu-san[color:0] is just that strong~"
+   "en": "Well, you're just that strong,[nl][color:3]Kiishimu-san[color:0]~"
   },
   {
    "id": "D6543",
@@ -8752,7 +8752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][wait:20]いいですよ",
-   "en": "Yes.[nl][wait:20]Certainly."
+   "en": "Yes.[nl][wait:20]Sure, I'd be glad to."
   },
   {
    "id": "D6594",
@@ -8768,7 +8768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "では、始めましょう",
-   "en": "Then let us begin."
+   "en": "Then let's begin."
   },
   {
    "id": "D6596",

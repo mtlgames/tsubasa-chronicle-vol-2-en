@@ -9367,7 +9367,7 @@
    "box": "ui",
    "max": 38,
    "jp": "通信相手の操作を待ってるの。",
-   "en": "Waiting for the other player..."
+   "en": "Mokona's waiting on the other player."
   },
   {
    "id": "U3AC4",
@@ -10599,7 +10599,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは、[u2][u1][u2]『注意力』[u1][u5]なの[u2][u2]いろいろなものに気をつけて[u2]行動してみてね！[u2]",
-   "en": "Today's keyword is:[u2][u1][u2]'Awareness'[u1][u5]![u2][u2]Pay attention to everything[u2]around you and act!"
+   "en": "Today's keyword is:[u2][u1][u2]'Paying attention'[u1][u5]![u2][u2]Keep your eyes open and be careful[u2]with everything you do![u2]"
   },
   {
    "id": "U6320",
@@ -11448,7 +11448,7 @@
    "box": "ui",
    "max": 38,
    "jp": "注目を浴びそうな気配がするの[u2]積極的に動いてみるといいかも[u2][u2]でも、それが実力以上の評価なら[u2]気をつけて[u2]背伸びせずバランスを心がけてね[u2]",
-   "en": "You seem likely to get[u2]attention![u2]Try taking the initiative![u2][u2]But if that praise goes beyond[u2]your real ability, be careful![u2]Don't overreach--keep balance!"
+   "en": "Mokona senses you'll get noticed![u2]Try jumping right in![u2][u2]Just be careful if the praise is[u2]more than you've earned![u2]Don't show off--stay balanced![u2]"
   },
   {
    "id": "U9B64",
@@ -11680,7 +11680,7 @@
    "box": "ui",
    "max": 38,
    "jp": "まわりの状況が変化しそうなの！[u2][u2]がんばっていれば、[u2]それなりの立場につけるけど[u2][u2]ダラダラしていると、[u2]がっかりする事がおきるかも[u2]しれないよ！",
-   "en": "Things around you may soon change![u2][u2]If you keep working hard,[u2]you can earn a decent position,[u2][u2]but if you slack off,[u2]something disappointing might[u2]happen!"
+   "en": "Things around you might change![u2][u2]If you keep doing your best,[u2]you'll end up in a good spot,[u2][u2]but if you slack off,[u2]something disappointing might[u2]happen!"
   },
   {
    "id": "UAD40",

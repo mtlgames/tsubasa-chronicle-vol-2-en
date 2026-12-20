@@ -328,7 +328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "どれもおいしそうですわね[nl][wait:20]えーと…[nl][nl]それでは[color:1]バターを使ったお菓子[color:0]を[nl]お願いしますわ",
-   "en": "Everything looks delicious.[nl][wait:20]Um...[nl][nl]Well then, I'll have the[nl][color:1]sweets made with butter[color:0], please."
+   "en": "My, everything looks delicious.[nl][wait:20]Let me see...[nl][nl]Then I'll have some [color:1]sweets made[nl]with butter[color:0], please."
   },
   {
    "id": "D7741",
@@ -440,7 +440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]また食べに来ますわね[nl][wait:20]おいしいお菓子をどうもありがとう",
-   "en": "[speed:04]I'll come back to eat again.[nl][wait:20]Thanks for the delicious sweets."
+   "en": "[speed:04]I'll be sure to visit again.[nl][wait:20]Thank you for the lovely sweets."
   },
   {
    "id": "D7755",
@@ -488,7 +488,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おいしそうですわ[nl][wait:20]では、いただきます",
-   "en": "Looks delicious.[nl][wait:20]Well then, let me try it."
+   "en": "My, it looks delicious.[nl][wait:20]Well then, I shall have a taste."
   },
   {
    "id": "D7761",
@@ -512,7 +512,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]おいしいですわ[nl][nl]ごちそうさまでした。次は[nl][color:1]バターケーキ[color:0]も食べてみたいですわ[nl][nl]こんど来る時も期待していますわね[nl][wait:20]それでは、ありがとうございました",
-   "en": "[speed:04]It's delicious.[nl][nl]Thanks for the meal. Next I'd[nl]like to try the [color:1]butter cake[color:0] too.[nl][nl]I look forward to next time too.[nl][wait:20]Well then, thank you very much."
+   "en": "[speed:04]How delicious.[nl][nl]Thank you for the treat. Next I'd[nl]love to try the [color:1]butter cake[color:0] too.[nl][nl]I'll look forward to next time.[nl][wait:20]Now then, thank you very much."
   },
   {
    "id": "D7764",
@@ -576,7 +576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おいしそうですわ[nl][wait:20]では、いただきます",
-   "en": "Looks delicious.[nl][wait:20]Well then, let me try it."
+   "en": "My, it looks delicious.[nl][wait:20]Well then, I shall have a taste."
   },
   {
    "id": "D7772",
@@ -2424,7 +2424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こんにちは[nl][wait:20][color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Hello![nl][wait:20][color:3]Little Kitty[color:0]!"
+   "en": "Hello![nl][wait:20][color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8003",
@@ -2536,7 +2536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ん〜〜おいし〜い！[fx8][nl][nl]すごくていねいに作ってあって[nl][nl][color:3]ちっこいにゃんこさん[color:0]の愛情が[nl]た〜っぷり伝わってくるね[nl][nl]やっぱりここのお菓子は最高！[nl][nl]すっごく[nl]おいしかった！",
-   "en": "[speed:03][fx8]Mmm~ so tasty![fx8][nl][nl]Made with so much care![nl][nl]I can really feel the love[nl]from [color:3]Little Kitty[color:0]![nl][nl]The sweets here are the best![nl][nl]It was super[nl]delicious!"
+   "en": "[speed:03][fx8]Mmm~ so tasty![fx8][nl][nl]Made with so much care![nl][nl]I can really feel the love[nl]from [color:3]Little Kitty-san[color:0]![nl][nl]The sweets here are the best![nl][nl]It was super[nl]delicious!"
   },
   {
    "id": "D8017",
@@ -2560,7 +2560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]また食べに来るね！[nl][wait:20]今日もおいしいお菓子、ありがとう！[nl]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]I'll come again![nl][wait:20]Thanks for the tasty treat today![nl][nl]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]I'll come again![nl][wait:20]Thanks for the tasty treat today![nl][nl]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8020",
@@ -2656,7 +2656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8032",
@@ -2768,7 +2768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8046",
@@ -2856,7 +2856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8057",
@@ -3640,7 +3640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]うまい！[fx8][nl][nl]しっかり調理されてて[nl]心のこもった優しい味だ[nl][nl]いやー、ここのお菓子は絶品だな[nl][wait:20]本当にうまい！",
-   "en": "[speed:03][fx8]Delicious![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste.[nl][nl]Man, the sweets here are superb![nl][wait:20]Really delicious!"
+   "en": "[speed:03][fx8]So good![fx8][nl][nl]You can tell it was made with[nl]real care--such a gentle taste.[nl][nl]Man, the sweets here are unreal![nl][wait:20]Seriously good!"
   },
   {
    "id": "D8155",
@@ -4112,7 +4112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こんにちは[nl][wait:20][color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Hello![nl][wait:20][color:3]Little Kitty[color:0]!"
+   "en": "Hello![nl][wait:20][color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8214",
@@ -4224,7 +4224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ん〜〜おいし〜い！[fx8][nl][nl]すごくていねいに作ってあって[nl][nl][color:3]ちっこいにゃんこさん[color:0]の愛情が[nl]た〜っぷり伝わってくるね[nl][nl]やっぱりここのお菓子は最高！[nl][nl]すっごく[nl]おいしかった！",
-   "en": "[speed:03][fx8]Mmm~ so tasty![fx8][nl][nl]Made with so much care![nl][nl]I can really feel the love[nl]from [color:3]Little Kitty[color:0]![nl][nl]The sweets here are the best![nl][nl]It was super[nl]delicious!"
+   "en": "[speed:03][fx8]Mmm~ so tasty![fx8][nl][nl]Made with so much care![nl][nl]I can really feel the love[nl]from [color:3]Little Kitty-san[color:0]![nl][nl]The sweets here are the best![nl][nl]It was super[nl]delicious!"
   },
   {
    "id": "D8228",
@@ -4248,7 +4248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]また食べに来るね！[nl][wait:20]今日もおいしいお菓子、ありがとう！[nl]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]I'll come again![nl][wait:20]Thanks for the tasty treat today![nl][nl]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]I'll come again![nl][wait:20]Thanks for the tasty treat today![nl][nl]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8231",
@@ -4344,7 +4344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8243",
@@ -4456,7 +4456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8257",
@@ -4544,7 +4544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8268",
@@ -6424,7 +6424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こんにちは[nl][wait:20][color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Hello![nl][wait:20][color:3]Little Kitty[color:0]!"
+   "en": "Hello![nl][wait:20][color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8503",
@@ -6448,7 +6448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "えっと…[nl]今日は[nl][nl][color:1]チョコレートを使ったショートケーキ[color:0]をお願いね！",
-   "en": "Um...[nl]Today I'd like...[nl][nl]the [color:1]chocolate shortcake[color:0],[nl]please!"
+   "en": "Um...[nl]Today I'd like...[nl][nl]a [color:1]shortcake made with[nl]chocolate[color:0], please!"
   },
   {
    "id": "D8506",
@@ -6456,7 +6456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]チョコレートを使ったショートケーキ[color:0]ですね",
-   "en": "[color:1]Chocolate shortcake[color:0], right?"
+   "en": "A [color:1]shortcake made with[nl]chocolate[color:0], right?"
   },
   {
    "id": "D8507",
@@ -6536,7 +6536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ん〜〜おいし〜い！[fx8][nl][nl]すごくていねいに作ってあって[nl][nl][color:3]ちっこいにゃんこさん[color:0]の愛情が[nl]た〜っぷり伝わってくるね[nl][nl]やっぱりここのお菓子は最高！[nl][nl]すっごく[nl]おいしかった！",
-   "en": "[speed:03][fx8]Mmm~ so tasty![fx8][nl][nl]Made with so much care![nl][nl]I can really feel the love[nl]from [color:3]Little Kitty[color:0]![nl][nl]The sweets here are the best![nl][nl]It was super[nl]delicious!"
+   "en": "[speed:03][fx8]Mmm~ so tasty![fx8][nl][nl]Made with so much care![nl][nl]I can really feel the love[nl]from [color:3]Little Kitty-san[color:0]![nl][nl]The sweets here are the best![nl][nl]It was super[nl]delicious!"
   },
   {
    "id": "D8517",
@@ -6560,7 +6560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]また食べに来るね！[nl][wait:20]今日もおいしいお菓子、ありがとう！[nl]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]I'll come again![nl][wait:20]Thanks for the tasty treat today![nl][nl]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]I'll come again![nl][wait:20]Thanks for the tasty treat today![nl][nl]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8520",
@@ -6656,7 +6656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8532",
@@ -6768,7 +6768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8546",
@@ -6856,7 +6856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8557",
