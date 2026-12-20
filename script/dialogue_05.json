@@ -144,7 +144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そ、[wait:10]そ、[wait:10]それは大変です！[nl][wait:10]早く捜し出さないと！",
-   "en": "Th-[wait:10]th-[wait:10]that's terrible![nl][wait:10]We have to find her fast!"
+   "en": "Th-[wait:10]th-[wait:10]that's terrible![nl][wait:10]We have to find them fast!"
   },
   {
    "id": "D4418",
@@ -336,7 +336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ちらほら影の話は聞くんやけど[nl][nl]誰もそれがなんなのか[nl]わかるやつはおらんのや[nl][nl][color:1]巧断[color:0]かどうかも[nl]はっきりせぇへんしな…",
-   "en": "We hear bits and pieces about[nl]the shadow,[nl][nl]but nobody knows what it[nl]actually is.[nl][nl]We can't even tell if it's a[nl][color:1]kudan[color:0]..."
+   "en": "We hear bits and pieces about[nl]the shadow,[nl][nl]but nobody knows what it[nl]actually is.[nl][nl]We can't even tell if it's a[nl][color:1]Kudan[color:0]..."
   },
   {
    "id": "D4442",
@@ -344,7 +344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あ？[nl][wait:10]そいつ、[color:1]巧断[color:0]じゃねーのか？",
-   "en": "Huh?[nl][wait:10]That thing isn't a [color:1]kudan[color:0]?"
+   "en": "Huh?[nl][wait:10]That thing isn't a [color:1]Kudan[color:0]?"
   },
   {
    "id": "D4443",
@@ -352,7 +352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わからん…[nl][wait:20]せやけど、これだけ聞きまわって[nl][nl]黒い影の[color:1]巧断[color:0]が[nl]誰の[color:1]巧断[color:0]かわからんのはおかしい[nl][nl]たまに外国から来るやつもおるけど[nl]最近来たのは[color:3]黒網[color:0]ぐらいやしな",
-   "en": "I don't know...[nl][wait:20]But we've asked around this much.[nl][nl]The black shadow [color:1]kudan[color:0]... odd that[nl]nobody knows whose [color:1]kudan[color:0] it is.[nl][nl]Some folks do come from abroad,[nl]but lately only [color:3]Kurogane[color:0] has."
+   "en": "I don't know...[nl][wait:20]Still, we asked all over town.[nl][nl]A black shadow [color:1]Kudan[color:0], and nobody[nl]knows whose [color:1]Kudan[color:0] it is? Odd.[nl][nl]Folks do come from abroad, sure,[nl]but lately, just you, [color:3]Kurogane[color:0]."
   },
   {
    "id": "D4444",
@@ -384,7 +384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "人でも[color:1]巧断[color:0]でもないもの…[nl][wait:20]かもしれませんね",
-   "en": "Something that's neither human[nl][wait:20]nor [color:1]kudan[color:0], perhaps?"
+   "en": "Something that's neither human[nl][wait:20]nor [color:1]Kudan[color:0], perhaps?"
   },
   {
    "id": "D4448",
@@ -416,7 +416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "人でも[color:1]巧断[color:0]でもないなら[nl]まったく別の何か…",
-   "en": "If it's neither human nor [color:1]kudan[color:0],[nl]then something else entirely..."
+   "en": "If it's neither human nor [color:1]Kudan[color:0],[nl]then something else entirely..."
   },
   {
    "id": "D4452",
@@ -432,7 +432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それが何なのかはわかりませんが[nl][nl][color:1]巧断[color:0]も人もいない場所を[nl]探してみてはどうですか？",
-   "en": "I don't know what it might[nl]be,[nl][nl]but why not search a place[nl]with no people or [color:1]kudan[color:0]?"
+   "en": "I don't know what it might[nl]be,[nl][nl]but why not search a place[nl]with no people or [color:1]Kudan[color:0]?"
   },
   {
    "id": "D4454",
@@ -456,7 +456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]どうや、このハニーとわいとの[nl]ナイスなアイディアは！",
-   "en": "[speed:03]So, what do you think of[nl]Honey's and my nice idea!?"
+   "en": "[speed:03]Pretty slick idea from[nl]me and Honey, huh!?"
   },
   {
    "id": "D4457",
@@ -544,7 +544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]巧断[color:0]だったら[nl]人といっしょにいるんじゃないの？",
-   "en": "If it's a [color:1]kudan[color:0], wouldn't it be[nl]with its host?"
+   "en": "If it's a [color:1]Kudan[color:0], wouldn't it be[nl]with its host?"
   },
   {
    "id": "D4468",
@@ -552,7 +552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺らは[color:1]巧断[color:0]とも人とも[nl]つかねぇやつを探してる[nl][nl]だから逆に[nl][color:1]巧断[color:0]も人もいねぇ所を探す",
-   "en": "We're looking for something[nl]that's neither [color:1]kudan[color:0] nor human.[nl][nl]So we search places with[nl]neither [color:1]kudan[color:0] nor people."
+   "en": "We're looking for something[nl]that's neither [color:1]Kudan[color:0] nor human.[nl][nl]So we search places with[nl]neither [color:1]Kudan[color:0] nor people."
   },
   {
    "id": "D4469",
@@ -568,7 +568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "これだけ探して[nl]誰の[color:1]巧断[color:0]かわからないのはおかしい[nl][nl]影を見たやつも[nl]人の形には見えなかったと言っていた",
-   "en": "It's odd we still can't tell[nl]whose [color:1]kudan[color:0] it is after all this.[nl][nl]Even the people who saw it[nl]said it wasn't human-shaped."
+   "en": "It's odd we still can't tell[nl]whose [color:1]Kudan[color:0] it is after all this.[nl][nl]Even the people who saw it[nl]said it wasn't human-shaped."
   },
   {
    "id": "D4471",
@@ -576,7 +576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "僕たちが探している影は[nl]人でも[color:1]巧断[color:0]でもないってことですか？",
-   "en": "You mean the shadow we're[nl]after is neither human nor [color:1]kudan[color:0]?"
+   "en": "You mean the shadow we're[nl]after is neither human nor [color:1]Kudan[color:0]?"
   },
   {
    "id": "D4472",
@@ -584,7 +584,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "人でもなくて[nl][wait:10][color:1]巧断[color:0]でもないものって…なんなの？",
-   "en": "Neither human nor a [color:1]kudan[color:0]...[nl][wait:10]What is it, then?"
+   "en": "Neither human nor a [color:1]Kudan[color:0]...[nl][wait:10]What is it, then?"
   },
   {
    "id": "D4473",
@@ -656,7 +656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いい気になられてもこまるんっす！",
-   "en": "We can't have you getting[nl]full of yourself, sir!"
+   "en": "Can't have you getting[nl]full of yourself, pal!"
   },
   {
    "id": "D4482",
@@ -664,7 +664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうッス",
-   "en": "That's right, sir."
+   "en": "Yeah, that's right!"
   },
   {
    "id": "D4483",
@@ -696,7 +696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "むぅ…",
-   "en": "Muu..."
+   "en": "Hmph..."
   },
   {
    "id": "D4487",
@@ -976,7 +976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "どこにいるのよ〜…",
-   "en": "Where are you~...?"
+   "en": "Where the heck is it~...?"
   },
   {
    "id": "D4522",
@@ -1016,7 +1016,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]大変なんッス〜〜〜〜〜！！[fx8]",
-   "en": "[fx8]It's terrible, sir~~~~!![fx8]"
+   "en": "[fx8]It's a disaster~~~~!![fx8]"
   },
   {
    "id": "D4527",
@@ -1088,7 +1088,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]倉庫[color:0]っす！[nl][speed:04][wait:20]そこでボスが…！",
-   "en": "The [color:6]warehouse[color:0], sir![nl][speed:04][wait:20]The boss is there...!"
+   "en": "The [color:6]warehouse[color:0]![nl][speed:04][wait:20]The boss is there...!"
   },
   {
    "id": "D4536",
@@ -1200,7 +1200,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]ま、[wait:10]待ってくれっす〜〜〜！[fx8]",
-   "en": "[fx8]W-[wait:10]wait for me, sir~~~![fx8]"
+   "en": "[fx8]W-[wait:10]wait up for me~~~![fx8]"
   },
   {
    "id": "D4550",
@@ -1408,7 +1408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:1]巧断ちゃ〜ん[color:0]！[auto:15]",
-   "en": "[speed:03][color:1]kudan-chaaan[color:0]![auto:15]"
+   "en": "[speed:03][color:1]Kudan-chaaan[color:0]![auto:15]"
   },
   {
    "id": "D4576",
@@ -1472,7 +1472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わ、[wait:10]わかりません…[nl][nl]僕たちの[color:1]巧断[color:0]が[nl]僕たちに攻撃してきたんです…",
-   "en": "I-[wait:10]I don't know...[nl][nl]Our own [color:1]kudan[color:0] attacked us..."
+   "en": "I-[wait:10]I don't know...[nl][nl]Our own [color:1]Kudan[color:0] attacked us..."
   },
   {
    "id": "D4584",
@@ -1480,7 +1480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わ、[wait:10]私の[color:1]巧断ちゃん[color:0]が〜！",
-   "en": "M-[wait:10]my [color:1]kudan-chan[color:0]~!"
+   "en": "M-[wait:10]my [color:1]Kudan-chan[color:0]~!"
   },
   {
    "id": "D4585",
@@ -1488,7 +1488,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:1]巧断[color:0]が宿主の意思に反した[nl]行動をすることはない…[nl][nl]けど、[wait:20]俺たちを攻撃したってことは[nl][wait:10]あの黒いやつが影響してるのかもな",
-   "en": "[speed:04]A [color:1]kudan[color:0] never acts against[nl]its host's will...[nl][nl]But since it attacked us,[wait:20] maybe[nl][wait:10]that black thing's behind it."
+   "en": "[speed:04]A [color:1]Kudan[color:0] never acts against[nl]its host's will...[nl][nl]But since it attacked us,[wait:20] maybe[nl][wait:10]that black thing's behind it."
   },
   {
    "id": "D4586",
@@ -1496,7 +1496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]それって、私たちの[color:1]巧断[color:0]を[nl]操ってるってことぉ〜！？",
-   "en": "[speed:03]You mean it's controlling[nl]our [color:1]kudan[color:0]~!?"
+   "en": "[speed:03]You mean it's controlling[nl]our [color:1]Kudan[color:0]~!?"
   },
   {
    "id": "D4587",
@@ -1520,7 +1520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺の[color:1]巧断[color:0]しかいねーってことか",
-   "en": "So mine's the only [color:1]kudan[color:0] we[nl]can use."
+   "en": "So mine's the only [color:1]Kudan[color:0] we[nl]can use."
   },
   {
    "id": "D4590",
@@ -1528,7 +1528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なんでお前の[color:1]巧断[color:0]は[nl]操られてないんだ？",
-   "en": "Why isn't your [color:1]kudan[color:0] being[nl]controlled?"
+   "en": "Why isn't your [color:1]Kudan[color:0] being[nl]controlled?"
   },
   {
    "id": "D4591",
@@ -1552,7 +1552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それより、[wait:20][color:1]巧断[color:0]は宿主の精神体だろ[nl][wait:20]お前らはどうするんだ？",
-   "en": "More importantly,[wait:20] a [color:1]kudan[color:0] is its[nl]host's spirit.[wait:20] What will you do?"
+   "en": "Wait,[wait:20] a [color:1]Kudan[color:0] is its host's[nl]spirit.[wait:20] What about you lot?"
   },
   {
    "id": "D4594",
@@ -1616,7 +1616,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]た、[wait:20]倒した……",
-   "en": "[speed:04]W-[wait:20]we did it..."
+   "en": "[speed:04]H-[wait:20]he beat it..."
   },
   {
    "id": "D4602",
@@ -1640,7 +1640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]やったっすね！",
-   "en": "[speed:03]We did it, sir!"
+   "en": "[speed:03]You did it!"
   },
   {
    "id": "D4605",
@@ -1648,7 +1648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "すごいッス",
-   "en": "Amazing, sir!"
+   "en": "That's amazing!"
   },
   {
    "id": "D4606",
@@ -1880,7 +1880,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]おめでとうッス！",
-   "en": "[speed:03]Congratulations, sir!"
+   "en": "[speed:03]Congrats!"
   },
   {
    "id": "D4635",
@@ -1888,7 +1888,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]良かったっすね",
-   "en": "[speed:04]That's great, sir."
+   "en": "[speed:04]Good for you."
   },
   {
    "id": "D4636",
@@ -2168,7 +2168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]ま、[wait:20]またお前っすか！",
-   "en": "[speed:03]Oh,[wait:20] you again, sir!"
+   "en": "[speed:03]Wh-[wait:20]what, you again!"
   },
   {
    "id": "D4671",
@@ -2184,7 +2184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "な、[wait:20]何もないっす！",
-   "en": "N-[wait:20]nothing, sir!"
+   "en": "N-[wait:20]nothing!"
   },
   {
    "id": "D4673",
@@ -2496,7 +2496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]まちがえたっす！[fx8]",
-   "en": "[speed:03][fx8]Wrong way, sir![fx8]"
+   "en": "[speed:03][fx8]Wrong way![fx8]"
   },
   {
    "id": "D4712",
@@ -2504,7 +2504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "引き返すッス！",
-   "en": "Turning back, sir!"
+   "en": "Turn back!"
   },
   {
    "id": "D4713",
@@ -2760,7 +2760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:02]っと、[wait:10][speed:04]いきなりだねぇ[nl][wait:20]さて、[wait:10]どうしようかー",
-   "en": "[speed:02]Whoa,[wait:10][speed:04] that was sudden~[nl][wait:20]Now then,[wait:10] what should we do~?"
+   "en": "[speed:02]Whoa,[wait:10][speed:04] that was sudden~[nl][wait:20]Now then,[wait:10] what should I do~?"
   },
   {
    "id": "D4745",
@@ -3176,7 +3176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]やめろ、[wait:20]バカ息子！[fx8]",
-   "en": "[fx8]Stop it,[wait:20] you stupid son![fx8]"
+   "en": "[fx8]Stop it,[wait:20] you spoiled brat![fx8]"
   },
   {
    "id": "D4797",
@@ -3184,7 +3184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]なにぃ？[fx8]",
-   "en": "[fx8]What~?[fx8]"
+   "en": "[fx8]Whaaat?![fx8]"
   },
   {
    "id": "D4798",
@@ -3192,7 +3192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]誰がバカ息子だ！[fx8][nl][wait:20]口のきき方に気をつけろ！",
-   "en": "[fx8]Who's a stupid son![fx8][nl][wait:20]Watch your tongue!"
+   "en": "[fx8]Who's a spoiled brat?![fx8][nl][wait:20]Watch your tongue!"
   },
   {
    "id": "D4799",
@@ -3264,7 +3264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ついてきちゃった、[wait:30][speed:03][fx8]じゃない！[fx8][nl][wait:20]ここは危ないから家にもどれ！",
-   "en": "You followed me![wait:30][speed:03][fx8] Not the point![fx8][nl][wait:20]It's dangerous here, go home!"
+   "en": "Don't \"I followed you\"[wait:30][speed:03][fx8] me![fx8][nl][wait:20]It's dangerous here, go home!"
   },
   {
    "id": "D4808",
@@ -3368,7 +3368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]こうなったら、あやつを使うか…[nl][wait:20]それと、少し仕掛けもしておこう…[nl][nl]くくくくく…",
-   "en": "[speed:04]Then I'll use that one...[nl][wait:20]And set a little trap as well...[nl][nl]Kukukukuku..."
+   "en": "[speed:04]Then I'll use that one...[nl][wait:20]And set a little trap as well...[nl][nl]Heh heh heh..."
   },
   {
    "id": "D4821",
@@ -3600,7 +3600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]チュニャンちゃん[color:0]に[nl]案内してもらってくれって",
-   "en": "With [color:3]Chunyan-chan[color:0] as your[nl]guide."
+   "en": "They asked you to show me[nl]the way, [color:3]Chunyan-chan[color:0]."
   },
   {
    "id": "D4850",
@@ -5168,7 +5168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]（まだ[color:1]鬼児[color:0]が現れていない…[nl][wait:20][fx4]　そ[fx4]れにアレを操る力って…？）",
-   "en": "([speed:04]No [color:1]Oni[color:0] yet... and what's[nl][wait:20][fx4] that[fx4] power to control it...?)"
+   "en": "[speed:04](No [color:1]Oni[color:0] yet... And what's[nl][wait:20][fx4] the[fx4] power to control \"that\"...?)"
   },
   {
    "id": "D5046",
@@ -5256,7 +5256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]よし、[wait:20]奥の部屋へ行こう！",
-   "en": "[speed:03]All right,[wait:20] let's go back there!"
+   "en": "[speed:03]All right,[wait:20] to the back room!"
   },
   {
    "id": "D5057",
@@ -5560,7 +5560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "領主が怪物を操ってたんじゃなく[nl][wait:20]怪物が領主を操ってたのかもねー",
-   "en": "Maybe the monster was[nl][wait:20]controlling the lord all along~"
+   "en": "The lord wasn't controlling it--[nl][wait:20]maybe the monster controlled him~"
   },
   {
    "id": "D5095",
@@ -5752,7 +5752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…[color:1]鬼児[color:0]の情報までもう少しです",
-   "en": "...[color:1]Oni[color:0] intel is almost ready."
+   "en": "...You are close to the[nl]information on the [color:1]Oni[color:0]."
   },
   {
    "id": "D5119",
@@ -8408,7 +8408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この記憶の世界の[color:1]歴史書[color:0]は[nl][nl]城にあったと[nl][color:3]エメロード姫[color:0]は言っていた…[nl][nl]それじゃ、[color:3]エメロード姫[color:0]の言った通り[color:3]カイル先生[color:0]が魔物を…！？",
-   "en": "The [color:1]history book[color:0] of this[nl]memory world...[nl][nl][color:3]Princess Emeraude[color:0] said it[nl]was in the castle...[nl][nl]So [color:3]Princess Emeraude[color:0] was right...[nl][color:3]Kyle-sensei[color:0]... the monsters...!?"
+   "en": "The [color:1]history book[color:0] of this[nl]memory world...[nl][nl][color:3]Princess Emeraude[color:0] said it[nl]was in the castle...[nl][nl]Then, as [color:3]Princess Emeraude[color:0] said...[nl][color:3]Kyle-sensei[color:0] freed the monsters!?"
   },
   {
    "id": "D5451",

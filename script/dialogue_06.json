@@ -600,7 +600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]いや、ここには来ておらんよ[nl][wait:20]どうしたんじゃ？",
-   "en": "[speed:04]No, he hasn't come by[nl]here.[wait:20] What's wrong?"
+   "en": "[speed:04]Nay, he's not been by here.[nl][wait:20]What's the matter, lad?"
   },
   {
    "id": "D5575",
@@ -616,7 +616,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だったら、[color:6]カイル先生の家[color:0]に[nl]行ってみるといいじゃろ",
-   "en": "Then you should try going[nl]to [color:6]Kyle-sensei's house[color:0]."
+   "en": "Then you'd best try[nl][color:6]Kyle-sensei's house[color:0], I reckon."
   },
   {
    "id": "D5577",
@@ -768,7 +768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]宴はもう少し後じゃ[nl][wait:20]それまで、ゆっくりしていて下され",
-   "en": "[speed:04]The feast is a little later.[nl][wait:20]Relax until then, please."
+   "en": "[speed:04]The feast is a while off yet.[nl][wait:20]Rest easy till then, won't you?"
   },
   {
    "id": "D5596",
@@ -1352,7 +1352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "悪いけど、まだ準備中や…[wait:20]って[nl][wait:20]なんや、あんたらかいな",
-   "en": "Sorry, we're still setting up...[wait:20][nl][wait:20]Oh, it's you guys."
+   "en": "Sorry, still settin' up...[wait:20][nl][wait:20]Oh, it's just you lot."
   },
   {
    "id": "D5669",
@@ -1376,7 +1376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]おっきいワンコ[color:0]と[nl][color:1]鬼児狩り[color:0]のペアを組んでる[nl][nl][color:3]ちっこいわんこ[color:0]だよー",
-   "en": "[color:3]The big doggy[color:0]'s partner in[nl]the [color:1]Oni Hunter[color:0] pair...[nl][nl][color:3]the little puppy[color:0]~"
+   "en": "[color:3]Big Puppy[color:0]'s partner in[nl]the [color:1]Oni Hunter[color:0] pair...[nl][nl][color:3]Little Puppy[color:0]~"
   },
   {
    "id": "D5672",
@@ -1408,7 +1408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "で、[wait:20]今日は営業時間前に[nl]どないしたんや？[nl][nl]何か急用なんか？",
-   "en": "So,[wait:20] what brings you here[nl]before opening time?[nl][nl]Is it something urgent?"
+   "en": "So,[wait:20] what brings ya here[nl]before openin' time?[nl][nl]Somethin' urgent?"
   },
   {
    "id": "D5676",
@@ -2440,7 +2440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ほんま、せっかちやなぁ[nl][wait:20]ほな、いくで",
-   "en": "Really, you're so impatient.[nl][wait:20]Well then, here I go."
+   "en": "Man, you sure are impatient.[nl][wait:20]All right then, here I come."
   },
   {
    "id": "D5805",
@@ -2528,7 +2528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ええよ[nl][wait:20]また挑戦しにきぃや[nl][nl]いつでも待ってるで",
-   "en": "Sure.[nl][wait:20]Come challenge me again.[nl][nl]I'll be waiting anytime."
+   "en": "Sure thing.[nl][wait:20]Come on back for a rematch.[nl][nl]I'll be waitin', anytime."
   },
   {
    "id": "D5816",
@@ -2608,7 +2608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]てめぇ！[nl][wait:20]人の顔に張り付くな！[fx8]",
-   "en": "[fx8]Why you![nl][wait:20]Don't stick to my face![fx8]"
+   "en": "[fx8]Damn you![nl][wait:20]Get off my face![fx8]"
   },
   {
    "id": "D5826",
@@ -4008,7 +4008,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ひゅ〜ひゅ〜",
-   "en": "Whee~ whee~"
+   "en": "Whoo-hoo~ whoo-hoo~"
   },
   {
    "id": "D6001",
@@ -4224,7 +4224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ほんま、せっかちやなぁ[nl][wait:20]ほな、いくで",
-   "en": "Really, you're so impatient.[nl][wait:20]Well then, here I go."
+   "en": "Man, you sure are impatient.[nl][wait:20]All right then, here I come."
   },
   {
    "id": "D6028",
@@ -4312,7 +4312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ええよ[nl][wait:20]また挑戦しにきぃや[nl][nl]いつでも待ってるで",
-   "en": "Sure.[nl][wait:20]Come challenge me again.[nl][nl]I'll be waiting anytime."
+   "en": "Sure thing.[nl][wait:20]Come on back for a rematch.[nl][nl]I'll be waitin', anytime."
   },
   {
    "id": "D6039",
@@ -4480,7 +4480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あははー[nl][wait:20]素直じゃないなー",
-   "en": "[speed:04]Ahaha~[nl][wait:20]He's not very honest~"
+   "en": "[speed:04]Ahaha~[nl][wait:20]He just won't admit it~"
   },
   {
    "id": "D6060",
@@ -5600,7 +5600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]うれしいですー！[nl][nl][color:3]すもも[color:0]、この間[nl][color:6]猫の目[color:0]に行ったですー！",
-   "en": "[speed:03]I'm so happy~![nl][nl][color:3]Sumomo[color:0] went to [color:6]Cat's Eye[color:0][nl]the other day~!"
+   "en": "[speed:03]So happy~![nl][nl][color:3]Sumomo[color:0] went to [color:6]Cat's Eye[color:0][nl]the other day~!"
   },
   {
    "id": "D6200",
@@ -5712,7 +5712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]負けちゃったですー！[nl][wait:20]お客様、すごいですー",
-   "en": "[speed:03]I lost~![nl][wait:20]You customers are amazing~!"
+   "en": "[speed:03]Sumomo lost~![nl][wait:20]Customers, you're amazing~!"
   },
   {
    "id": "D6214",
@@ -5760,7 +5760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8][color:3]すもも[color:0]が勝ったですー！[nl][wait:20]うれしいですー！[fx8]",
-   "en": "[speed:03][fx8][color:3]Sumomo[color:0] won~![nl][wait:20]I'm so happy~![fx8]"
+   "en": "[speed:03][fx8][color:3]Sumomo[color:0] won~![nl][wait:20]So happy~![fx8]"
   },
   {
    "id": "D6220",
@@ -5776,7 +5776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]ほめられちゃったですー",
-   "en": "[speed:03]I got praised~"
+   "en": "[speed:03]Sumomo got praised~"
   },
   {
    "id": "D6222",
@@ -5912,7 +5912,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]またですー！",
-   "en": "[speed:03]See ya!"
+   "en": "[speed:03]See you again~!"
   },
   {
    "id": "D6239",
@@ -5984,7 +5984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]こんにちは",
-   "en": "[speed:04]Hello there!"
+   "en": "[speed:04]Hello."
   },
   {
    "id": "D6248",
@@ -8720,7 +8720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]おぉ、おぬしは！[nl][wait:20]よく来たな",
-   "en": "[speed:04]Oh, it's you![nl][wait:20]Good, you came."
+   "en": "[speed:04]Oho, it's you, lad![nl][wait:20]Good of you to come."
   },
   {
    "id": "D6590",
@@ -8736,7 +8736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうじゃ[nl][wait:20]今は手が空いておるかの？[nl][nl]わしと[color:4]カードバトル[color:0]でも[nl]してみないか？",
-   "en": "Oh, that's right![nl][wait:20]Are you free right now?[nl][nl]Would you like to have a[nl][color:4]card battle[color:0] with me?"
+   "en": "Ah, yes...[nl][wait:20]Got a moment to spare, lad?[nl][nl]Care to have a [color:4]card battle[color:0][nl]with an old man?"
   },
   {
    "id": "D6592",
@@ -8800,7 +8800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "またいつでも来なさい[nl][wait:20]歓迎するぞ",
-   "en": "Come back anytime.[nl][wait:20]You're always welcome."
+   "en": "Drop by anytime, lad.[nl][wait:20]You'll always be welcome."
   }
  ]
 }

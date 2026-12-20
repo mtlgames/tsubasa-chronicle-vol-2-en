@@ -744,7 +744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]水門[color:0]はもう開いているな",
-   "en": "The [color:6]floodgate[color:0] is already open."
+   "en": "The [color:6]sluice gate[color:0] is already open."
   },
   {
    "id": "D6693",
@@ -880,7 +880,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "姫、[wait:10]大丈夫ですか？",
-   "en": "Sakura-hime,[wait:10] are you all right?"
+   "en": "Princess,[wait:10] are you all right?"
   },
   {
    "id": "D6710",
@@ -1528,7 +1528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "姫が心配そうな顔になってるから",
-   "en": "Because you look worried,[nl]Sakura-hime."
+   "en": "Because you look worried,[nl]Princess."
   },
   {
    "id": "D6791",
@@ -2168,7 +2168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……姫？",
-   "en": "...Sakura-hime?"
+   "en": "...Princess?"
   },
   {
    "id": "D6871",
@@ -2272,7 +2272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "すごく……[nl][wait:30][speed:03]すごく大切なひとなんじゃ…！",
-   "en": "A very...[nl][wait:30][speed:03]a very precious person...?!"
+   "en": "Someone very...[nl][wait:30][speed:03]very precious to me...!?"
   },
   {
    "id": "D6884",
@@ -2304,7 +2304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]姫！！[fx8]",
-   "en": "[speed:03][fx8]Sakura-hime!![fx8]"
+   "en": "[speed:03][fx8]Princess!![fx8]"
   },
   {
    "id": "D6888",
@@ -2352,7 +2352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "対価っていうのは[nl][wait:10]そんなに甘くないってことだよ",
-   "en": "It means the price[nl][wait:10]isn't that sweet a deal."
+   "en": "It means a price[nl][wait:10]is never that forgiving."
   },
   {
    "id": "D6894",
@@ -2432,7 +2432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:06]……いつか…[nl][wait:10]…[color:1]羽根[color:0]が全部もどったら……[nl][nl][color:3]小狼くん[color:0]のことも…[nl]…思い出せるよね……[nl][nl]きっと………",
-   "en": "[speed:06]...Someday...[nl][wait:10]...when the [color:1]feathers[color:0] return...[nl][nl][color:3]Syaoran-kun[color:0] and everything...[nl]...I'll remember, won't I...?[nl][nl]I'm sure..."
+   "en": "[speed:06]...Someday...[nl][wait:10]...when all my [color:1]feathers[color:0] return...[nl][nl]I'll remember you too,[nl][color:3]Syaoran-kun[color:0]... won't I...?[nl][nl]I'm sure of it..."
   },
   {
    "id": "D6904",
@@ -2440,7 +2440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]その思い出におれがいなくても……[nl][wait:20]必ず[color:1]羽根[color:0]は取りもどします",
-   "en": "[speed:05]Even if those memories lack me,[nl][wait:20]I'll still recover the [color:1]feathers[color:0]."
+   "en": "[speed:05]Even if I'm not in those[nl]memories...[nl][nl][wait:20]I'll get the [color:1]feathers[color:0] back[nl]no matter what."
   },
   {
    "id": "D6905",
@@ -2632,7 +2632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:3]白まんじゅう[color:0]みてぇなこと[nl]言ってねえで、[wait:10]だまって歩け",
-   "en": "[speed:03]Don't talk like a [color:3]white bun[color:0],[nl]just walk[wait:10] quietly!"
+   "en": "[speed:03]Don't talk like that [color:3]white bun[color:0],[nl]just walk[wait:10] quietly!"
   },
   {
    "id": "D6929",
@@ -2968,7 +2968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]……じゃあオレ[nl][wait:30]君の一番嫌いなタイプだね",
-   "en": "[speed:04]...Then I guess I'm[nl][wait:30]your least favorite type."
+   "en": "[speed:04]...Then I guess I'm[nl][wait:30]the type you hate most."
   },
   {
    "id": "D6971",
@@ -3824,7 +3824,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なんてこと言ったら[nl][wait:10]このあいだみたいに[nl][nl]また嫌われちゃうねぇ",
-   "en": "If I said that,[nl][wait:10]like last time,[nl][nl]I'd be hated again~"
+   "en": "If I said that,[nl][wait:10]like last time,[nl][nl]you'd hate me again~"
   },
   {
    "id": "D7078",
@@ -4848,7 +4848,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……姫",
-   "en": "...Sakura-hime."
+   "en": "...Princess."
   },
   {
    "id": "D7206",
@@ -4960,7 +4960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]包帯見たら、[wait:10]姫が心配するから……",
-   "en": "[speed:05]Because if you saw it,[wait:10][nl]you'd worry, Sakura-hime..."
+   "en": "[speed:05]Because if you saw it,[wait:10][nl]you'd worry, Princess..."
   },
   {
    "id": "D7220",
@@ -5120,7 +5120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でもね……[nl][nl]いっしょに旅してる間に[nl][wait:10]そのさびしいがちょっとでも減って[nl][nl][color:3]サクラ[color:0]みたいなあったかーい感じが[nl][wait:20]ちょっとでも増えたらいいなって[nl][nl][color:3]モコナ[color:0]思うの",
-   "en": "But you know...[nl][nl]While we travel together,[nl][wait:10]if that loneliness shrinks a bit,[nl][nl]and a warm feeling like [color:3]Sakura[color:0]'s[nl][wait:20]grows a little too,[nl][nl][color:3]Mokona[color:0] hopes so."
+   "en": "But you know...[nl][nl]While we travel together,[nl][wait:10]if that loneliness shrinks a bit,[nl][nl]and a warm feeling like [color:3]Sakura[color:0]'s[nl][wait:20]grows a little too...[nl][nl]that's what [color:3]Mokona[color:0] hopes."
   },
   {
    "id": "D7240",
@@ -6168,7 +6168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ここの説明するから[nl]外に出よっかー",
-   "en": "Let me explain this place,[nl]so let's go outside--"
+   "en": "Let me explain this place,[nl]so let's go outside~"
   },
   {
    "id": "D7371",
@@ -7360,7 +7360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "もう、この国とお別れかもー",
-   "en": "We might already be saying[nl]goodbye to this country--"
+   "en": "We might already be saying[nl]goodbye to this country~"
   },
   {
    "id": "D7520",
@@ -7392,7 +7392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:080][speed:03][color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[close:080][speed:03][color:3]Tiny Kitty-san[color:0]!"
+   "en": "[close:080][speed:03][color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D7524",
@@ -8448,7 +8448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "捜す時間は与えてくれなさそうだね",
-   "en": "It doesn't look like they'll give[nl]us time to search."
+   "en": "It doesn't look like it'll give[nl]us time to search."
   },
   {
    "id": "D7656",
@@ -8456,7 +8456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]空汰さん[color:0]は[color:3]嵐さん[color:0]を捜しに行ってー",
-   "en": "[color:3]Sorata-san[color:0], go look for[nl][color:3]Arashi-san[color:0]--"
+   "en": "[color:3]Sorata-san[color:0], go look for[nl][color:3]Arashi-san[color:0]~"
   },
   {
    "id": "D7657",
@@ -8496,7 +8496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さあ、[wait:10]力を合わせて[nl]あの怪物をやっつけよー！",
-   "en": "Come on,[wait:10] let's join forces[nl]and beat that monster--!"
+   "en": "Come on,[wait:10] let's join forces[nl]and beat that monster~!"
   },
   {
    "id": "D7662",
