@@ -1944,7 +1944,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よくおぼえてたね、[color:3]黒わんわん[color:0]",
-   "en": "You remembered that well,[nl][color:3]Kuro-wan[color:0]."
+   "en": "You remembered that well,[nl][color:3]Kuro-wan-wan[color:0]."
   },
   {
    "id": "D3543",
@@ -5144,7 +5144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx16]くぅ〜[fx16]",
-   "en": "[speed:04][fx16]Oooh~[fx16]"
+   "en": "[speed:04][fx16]Argh~[fx16]"
   },
   {
    "id": "D3943",
@@ -6192,7 +6192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ま、[wait:20]負けたっす…",
-   "en": "D-[wait:20]I lost..."
+   "en": "I-[wait:20]I lost..."
   },
   {
    "id": "D4074",
@@ -6400,7 +6400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]城[color:0]へ行く前に[nl]俺と手合わせしてくれないか？",
-   "en": "[speed:04]Before you go to the [color:6]castle[color:0],[nl]would you spar with me?"
+   "en": "[speed:04]Before we go to the [color:6]castle[color:0],[nl]would you spar with me?"
   },
   {
    "id": "D4100",
@@ -6664,7 +6664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]きゃ――――！！[fx8]",
-   "en": "[speed:03][fx8]Kyaaaaa!![fx8]"
+   "en": "[speed:03][fx8]Aaaaaah!![fx8]"
   },
   {
    "id": "D4133",
@@ -6776,7 +6776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "今から行く記憶の中の世界は[nl][nl]あなたの記憶を元に[nl]作り出されたものです",
-   "en": "From now on, the world of[nl]memories you enter[nl][nl]is one created from[nl]your own memories."
+   "en": "The world of memories you are[nl]about to enter[nl][nl]is one created from[nl]your own memories."
   },
   {
    "id": "D4147",
@@ -6872,7 +6872,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "せ、[wait:10]せいふく？[nl][wait:20]ちゅうがくせい？",
-   "en": "Sch-[wait:10]school uniform?[nl][wait:20]Middle schooler?"
+   "en": "U-[wait:10]uniform?[nl][wait:20]Middle schooler?"
   },
   {
    "id": "D4159",
@@ -7736,7 +7736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…じゃましたな",
-   "en": "...Pardon me for intruding."
+   "en": "...Sorry for the trouble."
   },
   {
    "id": "D4267",
@@ -8136,7 +8136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ま、[wait:10]そーは言っても[nl][wait:10]信じろって方が難しいかもな[nl][nl]パンク集団だし",
-   "en": "[speed:04]Well,[wait:10] even so,[nl][wait:10]it might be hard to believe him.[nl][nl]He's a punk gang, after all."
+   "en": "[speed:04]Well,[wait:10] even so,[nl][wait:10]it might be hard to believe him.[nl][nl]They're a punk gang, after all."
   },
   {
    "id": "D4317",
@@ -8264,7 +8264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]一般ピープルの…[nl]お、[wait:10]女の子を連れさるなんて…[nl][nl]しかも…[wait:10]ちゅ、[wait:10]中学生を…",
-   "en": "[speed:05]A regular person's...[nl]k-[wait:10]kidnapping a girl...[nl][nl]And...[wait:10] a mid-[wait:10]middle schooler..."
+   "en": "[speed:05]Kidnapping a civilian...[nl]a g-[wait:10]girl...[nl][nl]And...[wait:10] a mid-[wait:10]middle schooler..."
   },
   {
    "id": "D4333",
@@ -8800,7 +8800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]ただいまもどりました！",
-   "en": "[speed:03]We're back!"
+   "en": "[speed:03]I'm back!"
   }
  ]
 }

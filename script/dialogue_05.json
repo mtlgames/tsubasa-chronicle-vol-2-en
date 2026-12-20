@@ -248,7 +248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]じゃまするぜ",
-   "en": "[speed:04]Coming through."
+   "en": "[speed:04]Coming in."
   },
   {
    "id": "D4431",
@@ -480,7 +480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]ハンシン城[color:0]の近くなら[nl]あいつらが何か知ってるかもな",
-   "en": "If we go near [color:6]Hanshin Castle[color:0],[nl]those guys might know something."
+   "en": "As for the [color:6]Hanshin Castle[color:0] area,[nl]those guys might know something."
   },
   {
    "id": "D4460",
@@ -1240,7 +1240,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]お、[wait:10]お前ら！[fx8]",
-   "en": "[fx8]O-[wait:10]you guys![fx8]"
+   "en": "[fx8]Y-[wait:10]you guys![fx8]"
   },
   {
    "id": "D4555",
@@ -1328,7 +1328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（[color:1]鬼児[color:0]は月の満ち欠けで[nl][fx4]　強[fx4]さが変わる…）",
-   "en": "([color:1]Oni[color:0]' strength changes with[nl][fx4]the [fx4]moon's phases...)"
+   "en": "(An [color:1]Oni[color:0]'s strength changes with[nl][fx4]the [fx4]moon's phases...)"
   },
   {
    "id": "D4566",
@@ -1584,7 +1584,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]そういうことだ[nl][wait:20]俺たちにかまわず攻撃しろ",
-   "en": "[speed:04]You heard her.[wait:20] Attack[nl]and don't worry about us."
+   "en": "[speed:04]You heard them.[wait:20] Attack[nl]and don't worry about us."
   },
   {
    "id": "D4598",
@@ -1688,7 +1688,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]だから、[wait:10]お前…",
-   "en": "[speed:04]So,[wait:10] that's why..."
+   "en": "[speed:04]I told you,[wait:10] man..."
   },
   {
    "id": "D4611",
@@ -1768,7 +1768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "無事で良かったです",
-   "en": "I'm glad you're safe."
+   "en": "I'm glad she's safe."
   },
   {
    "id": "D4621",
@@ -2736,7 +2736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[wait:20]偽りを暴く力を示す[color:1]試練[color:0]かぁ…[nl][wait:20]いったいどんな[color:1]試練[color:0]なんだろうねぇ",
-   "en": "But,[wait:20] a [color:1]Trial[color:0] to show power over[nl]lies...[wait:20] What kind of [color:1]Trial[color:0] is it?"
+   "en": "But,[wait:20] a [color:1]Trial[color:0] to expose[nl]lies...[wait:20] What kind of [color:1]Trial[color:0] is it?"
   },
   {
    "id": "D4742",
@@ -2840,7 +2840,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "また出たー",
-   "en": "There it goes again~"
+   "en": "Here comes another one~"
   },
   {
    "id": "D4755",
@@ -3392,7 +3392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]み[color:0]、[color:3]密偵衆[color:0]なのか？",
-   "en": "[color:3]Se[color:0]c-[color:3]ret Scouts[color:0]?"
+   "en": "A [color:3]S[color:0]-[color:3]Secret Agent[color:0]?"
   },
   {
    "id": "D4824",
@@ -3720,7 +3720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[wait:20]あの力の前では[nl]私たちでは手も足も出ません[nl][nl]だから、[wait:20][color:3]密偵衆[color:0]が来てくれるのを[nl]ずっと待っていました[nl][nl]ですが、[wait:20]いつ来るとも知れない[nl][color:3]密偵衆[color:0]を待つのは[nl][nl]みんな、[wait:10]もう限界にきています",
-   "en": "But,[wait:20] before that power,[nl]we can't do a thing.[nl][nl]So,[wait:20] we've waited and waited[nl]for the [color:3]Secret Agents[color:0] to come.[nl][nl]But,[wait:20] waiting for [color:3]Secret Agents[color:0][nl]who may never come...[nl][nl]Everyone,[wait:10] we're at our limit."
+   "en": "But,[wait:20] before that power,[nl]we can't do a thing.[nl][nl]So,[wait:20] we've waited and waited[nl]for the [color:3]Secret Agents[color:0] to come.[nl][nl]But,[wait:20] waiting for [color:3]Secret Agents[color:0][nl]who may never come...[nl][nl]Everyone...[wait:10] is at their limit."
   },
   {
    "id": "D4865",
@@ -3744,7 +3744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8][color:3]あ[color:0]、[wait:10][color:3]嵐[color:0]！[fx8]",
-   "en": "[speed:03][fx8][color:3]A[color:0]h,[wait:10] [color:3]Arashi[color:0]![fx8]"
+   "en": "[speed:03][fx8][color:3]A[color:0]-[wait:10][color:3]Arashi[color:0]![fx8]"
   },
   {
    "id": "D4868",
@@ -3984,7 +3984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この先へは、[wait:10]この[color:3]キィシム[color:0]を[nl]倒さなければ進めぬからな",
-   "en": "To go past here,[wait:10] you must[nl]defeat this [color:3]Kiishimu[color:0]."
+   "en": "To go past here,[wait:10] you must[nl]defeat me, the great [color:3]Kiishimu[color:0]."
   },
   {
    "id": "D4898",
@@ -4072,7 +4072,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ここの水に当たると[nl]溶けちゃうんですよねー",
-   "en": "If it touches the water here,[nl]it just dissolves, you know~"
+   "en": "If the water here hits you,[nl]you'll dissolve, you know~"
   },
   {
    "id": "D4909",
@@ -4288,7 +4288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふ[nl][wait:20]たしかにわらしだが…[nl][nl]さすがは[color:3]密偵衆[color:0]と[nl]名乗るだけのことはある[nl][nl]…なかなかおもしろい[nl][wait:20]久しぶりに楽しめそうだ[nl][nl]次は、どんな秘術を見せてやろうか…",
-   "en": "Fufu.[nl][wait:20]You are indeed children...[nl][nl]As expected of those who[nl]call themselves [color:3]Secret Agents[color:0].[nl][nl]...Quite interesting.[nl][wait:20]That was a rare treat for me.[nl][nl]Now, what secret art shall[nl]I show you next...?"
+   "en": "Heh.[nl][wait:20]You are indeed children...[nl][nl]As expected of those who[nl]call themselves [color:3]Secret Agents[color:0].[nl][nl]...Quite interesting.[nl][wait:20]Looks like I'm in for a treat.[nl][nl]Now, what secret art shall[nl]I show you next...?"
   },
   {
    "id": "D4936",
@@ -4304,7 +4304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "秘術を使わせるな！",
-   "en": "Don't let him use secret art!"
+   "en": "Don't let her use a secret art!"
   },
   {
    "id": "D4938",
@@ -4384,7 +4384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃあ[nl]早く倒さなきゃいけないよねー",
-   "en": "Then we'd better[nl]beat him quickly, huh~"
+   "en": "Then we'd better[nl]beat her quickly, huh~"
   },
   {
    "id": "D4948",
@@ -4480,7 +4480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "力が抑えられてて助かったよー[nl][wait:20]ありがとねー",
-   "en": "Glad his power was held back~[nl][wait:20]Thanks~"
+   "en": "Glad her power was held back~[nl][wait:20]Thanks~"
   },
   {
    "id": "D4960",
@@ -4960,7 +4960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]貴様らを始末したら[nl]怪物のエサにでもしてやるわ[nl][nl][fx8]ワハハハハハハ！[fx8]",
-   "en": "[speed:04]Once I'm rid of you,[nl]I'll feed you to the monster![nl][nl][fx8]Wahahahahaha![fx8]"
+   "en": "[speed:04]Once I finish you off,[nl]I'll feed her to the monster![nl][nl][fx8]Wahahahahaha![fx8]"
   },
   {
    "id": "D5020",
@@ -4976,7 +4976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]しかし、よくここまでたどり着いたな[nl]あの[color:3]キィシム[color:0]の術を解くとは驚いたぞ[wait:20]だが、わしは簡単にはいかんぞ[nl][nl][speed:03]アレを操る力を[nl]手に入れたわしは無敵じゃ！",
-   "en": "[speed:04]Still, you made it far. Undoing[nl][color:3]Kiishimu[color:0]'s art was a shock![wait:20][nl][nl][speed:03]But I won't fall easily![nl]I can control it! I'm invincible!"
+   "en": "[speed:04]Still, you made it far. Undoing[nl][color:3]Kiishimu[color:0]'s art was a shock![wait:20][nl][nl][speed:03]But I won't fall easily![nl]Now I have the power to control[nl][nl]that thing--I am invincible!"
   },
   {
    "id": "D5022",
@@ -5040,7 +5040,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]頼んだぞ",
-   "en": "[speed:03]Count on you guys."
+   "en": "[speed:03]We're counting on you!"
   },
   {
    "id": "D5030",
@@ -5048,7 +5048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]まかせといてー",
-   "en": "[speed:04]Leave it to us~"
+   "en": "[speed:04]Leave it to me~"
   },
   {
    "id": "D5031",
@@ -5176,7 +5176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]どこだ！[fx8]",
-   "en": "[speed:03][fx8]Where is he?![fx8]"
+   "en": "[speed:03][fx8]Where is she?![fx8]"
   },
   {
    "id": "D5047",
@@ -5184,7 +5184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "どこにもいないぞ！",
-   "en": "He's nowhere to be found!"
+   "en": "She's nowhere to be found!"
   },
   {
    "id": "D5048",
@@ -6624,7 +6624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]…ふむ[nl][nl]どうやら、勘ちがいして[nl]連れてきたようじゃな",
-   "en": "[speed:04]...Hmm.[nl][nl]It seems I brought you here[nl]by mistake."
+   "en": "[speed:04]...Hmm.[nl][nl]It seems he brought you here[nl]by mistake."
   },
   {
    "id": "D5228",
@@ -6792,7 +6792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（…[color:6]北の城[color:0]の[color:1]鬼児[color:0]を倒すことが[nl][fx4]　試[fx4]練の目的なのかもしれない）",
-   "en": "([color:6]North Castle[color:0]'s [color:1]Oni[color:0]...[nl][fx4] maybe[fx4] that's the trial's purpose)"
+   "en": "(...Beating [color:6]North Castle[color:0]'s [color:1]Oni[color:0][nl][fx4] might[fx4] be the trial's purpose.)"
   },
   {
    "id": "D5249",
@@ -7448,7 +7448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "調べた書物には、あちらに[nl]部屋があると書かれていました",
-   "en": "The books we checked said[nl]there is a room over there."
+   "en": "The books I studied said[nl]there is a room over there."
   },
   {
    "id": "D5331",
@@ -7616,7 +7616,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（これで[color:6]桜都国[color:0]へもどれる…）",
-   "en": "(Now we can return to[nl][color:6]Oto Country[color:0]...)"
+   "en": "(Now I can return to[nl][color:6]Oto Country[color:0]...)"
   },
   {
    "id": "D5352",
@@ -7800,7 +7800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（おかしい…）[nl][nl]（[color:1]鬼児[color:0]は倒したはずなのに[nl][fx4]　[color:6]桜[fx4]都国[color:0]へもどれないなんて…）[nl][nl]（すべてに挑む力を示せというのは[nl][fx4]　[color:6]城[color:0][fx4]の[color:1]鬼児[color:0]をすべて倒すことじゃ…）",
-   "en": "(Something is wrong...)[nl][nl](We beat the [color:1]Oni[color:0], yet we can't[nl][fx4]return to[fx4] [color:6]Oto Country[color:0]...)[nl][nl](To show your power to face all,[nl][fx4]you must beat all [color:6]castle[color:0][fx4] [color:1]Oni[color:0]...)"
+   "en": "(Something is wrong...)[nl][nl](I beat the [color:1]Oni[color:0], yet I can't[nl][fx4]return to[fx4] [color:6]Oto Country[color:0]...)[nl][nl](Didn't \"power to face all\" mean[nl][fx4]beating all [color:6]castle[color:0][fx4] [color:1]Oni[color:0]...?)"
   },
   {
    "id": "D5375",
@@ -8152,7 +8152,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "どこに行ったのー？",
-   "en": "Where did she go?"
+   "en": "Where did you gooo?"
   },
   {
    "id": "D5419",
@@ -8248,7 +8248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あのね、[wait:20]お姫様がおにいちゃんと[nl]お話ししたいって言っててね",
-   "en": "Um, [wait:20]the princess said she[nl]wants to talk to you, big brother."
+   "en": "Um,[wait:20] the princess said she[nl]wanted to talk to him."
   },
   {
    "id": "D5431",
@@ -8312,7 +8312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（まだ終わっていないから[nl][fx4]　[color:6]桜[fx4]都国[color:0]へもどれなかったのか）[nl][nl]（…でも、いったい誰が[nl][fx4]　封[fx4]印を解いたんだ…）",
-   "en": "(So that's why we couldn't[nl][fx4]return to[fx4] [color:6]Oto Country[color:0]...)[nl][nl](...But who on earth[nl][fx4]broke [fx4]the seal...?)"
+   "en": "(It's not over yet--that's why I[nl][fx4]couldn't return to[fx4] [color:6]Oto Country[color:0]...)[nl][nl](...But who on earth[nl][fx4]broke [fx4]the seal...?)"
   },
   {
    "id": "D5439",
@@ -8320,7 +8320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "魔物の封印された場所を[nl]探さないといけないけど[nl][nl][color:6]城[color:0]は崩れていて[nl][color:6]倉庫[color:0]しか入れなかった…[nl][nl][color:3]カイル先生[color:0]が[color:6]城[color:0]や伝説のことを[nl]調べたと言っていたから[nl][nl]何かわかるかもしれない",
-   "en": "We need to find where the[nl]monsters are sealed, but...[nl][nl]the [color:6]castle[color:0] has collapsed,[nl]only its [color:6]warehouse[color:0] was open...[nl][nl][color:3]Kyle-sensei[color:0] said he looked[nl]into the [color:6]castle[color:0] and the legend,[nl][nl]so he may know something."
+   "en": "I need to find where the[nl]monsters are sealed, but...[nl][nl]the [color:6]castle[color:0] has collapsed,[nl]only its [color:6]warehouse[color:0] was open...[nl][nl][color:3]Kyle-sensei[color:0] said he looked[nl]into the [color:6]castle[color:0] and the legend,[nl][nl]so he may know something."
   },
   {
    "id": "D5440",
@@ -8384,7 +8384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの本棚に入っている本…[nl][wait:10]どこかで見たことが…",
-   "en": "Those books on the shelf...[nl][wait:10]I've seen them somewhere..."
+   "en": "That book on the shelf...[nl][wait:10]I've seen it somewhere..."
   },
   {
    "id": "D5448",
@@ -8504,7 +8504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ここから地下へ行けそうだ…",
-   "en": "[speed:04]We can go underground from here..."
+   "en": "[speed:04]I can go underground from here..."
   },
   {
    "id": "D5463",

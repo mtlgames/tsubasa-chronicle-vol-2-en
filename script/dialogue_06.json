@@ -80,7 +80,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "三百年前には魔物を倒すには至らず[nl]封印することしかできませんでした",
-   "en": "Three hundred years ago I could[nl]not defeat it, only seal it."
+   "en": "Three hundred years ago, it could[nl]not be defeated, only sealed."
   },
   {
    "id": "D5510",
@@ -112,7 +112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、その前に…[nl]あなたにお伝えします[nl][nl][color:1]鬼児狩り[color:0]しか入れない塔に…[nl]すべての情報が…",
-   "en": "But before that...[nl]I will tell you this.[nl][nl]The tower that only [color:1]Oni Hunters[color:0][nl]can enter... all the information."
+   "en": "But before that...[nl]I will tell you this.[nl][nl]In a tower only [color:1]Oni Hunters[color:0][nl]can enter...[nl][nl]lies all the information..."
   },
   {
    "id": "D5514",
@@ -288,7 +288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "魔物が現れてから、[color:3]金の髪の姫[color:0]の話をよくするようになったんだ[nl][nl]きっと、悲劇の姫を[nl]かわいそうだと思ってるんだよ",
-   "en": "Since the monsters came,[nl]she often tells the tale of[nl][nl]the [color:3]golden-haired princess[color:0].[nl][nl]I'm sure she thinks the[nl]tragic princess is pitiful."
+   "en": "Since the monsters came,[nl]she often tells the tale of[nl][nl]the [color:3]golden-haired princess[color:0].[nl][nl]I'm sure she feels sorry for[nl]the tragic princess."
   },
   {
    "id": "D5536",
@@ -640,7 +640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]すいません[nl][wait:20][color:3]カイル先生[color:0]を知りませんか？",
-   "en": "[speed:03]Excuse me.[nl][wait:20]Do you know [color:3]Kyle-sensei[color:0]?"
+   "en": "[speed:03]Excuse me.[nl][wait:20]Have you seen [color:3]Kyle-sensei[color:0]?"
   },
   {
    "id": "D5580",
@@ -800,7 +800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]早く[color:6]城[color:0]へ行かないと！",
-   "en": "[speed:03]We must hurry to the[nl][color:6]castle[color:0]!"
+   "en": "[speed:03]I have to hurry to the[nl][color:6]castle[color:0]!"
   },
   {
    "id": "D5600",
@@ -816,7 +816,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:6]城[color:0]へ行って真実をたしかめないと！",
-   "en": "[speed:03]We must go to the [color:6]castle[color:0][nl]and find out the truth!"
+   "en": "[speed:03]I have to go to the [color:6]castle[color:0][nl]and find out the truth!"
   },
   {
    "id": "D5602",
@@ -864,7 +864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]ここからは[color:6]地下礼拝堂[color:0]に行けないな…",
-   "en": "[speed:03]We can't reach the[nl][color:6]Underground Chapel[color:0] from here..."
+   "en": "[speed:03]I can't reach the[nl][color:6]Underground Chapel[color:0] from here..."
   },
   {
    "id": "D5608",
@@ -920,7 +920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そいつはいいな[nl][wait:20]おもしれぇ",
-   "en": "That sounds good.[nl][wait:20]Interesting."
+   "en": "Now that's more like it.[nl][wait:20]Sounds fun."
   },
   {
    "id": "D5615",
@@ -936,7 +936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]イの一の鬼児[color:0]を倒すと何かあるのー？",
-   "en": "If we beat the [color:1]I-1 Oni[color:0],[nl]something good happens?"
+   "en": "Is there anything in it if we[nl]beat the [color:1]I-1 Oni[color:0]~?"
   },
   {
    "id": "D5617",
@@ -984,7 +984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]だから、そんなんで納得すんな！[fx8]",
-   "en": "[speed:03][fx8]Don't be satisfied with that![fx8]"
+   "en": "[speed:03][fx8]Hey, don't just buy that![fx8]"
   },
   {
    "id": "D5623",
@@ -1296,7 +1296,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ばいば〜い",
-   "en": "Bye-beee~"
+   "en": "Bye-byeee~"
   },
   {
    "id": "D5662",
@@ -1608,7 +1608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx16]フッ[fx16]、[wait:20]そいつはおもしれぇ…[nl][nl]だったら、めんどくせぇが[nl][color:4]カード[color:0]を全部集めてきてやる",
-   "en": "[fx16]Hmph.[fx16][wait:20] That sounds fun...[nl][nl]Then, though it's a pain,[nl]I'll collect every [color:4]card[color:0]."
+   "en": "[fx16]Hmph.[fx16][wait:20] Sounds fun...[nl][nl]Fine. It's a pain, but I'll[nl]collect every [color:4]card[color:0] for you."
   },
   {
    "id": "D5701",
@@ -1712,7 +1712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]すぐやる課のおねえさん[color:0]が[nl]言ってたように[nl][nl]それぞれ記憶の世界に[nl]飛ばされた場所から行けると思うから",
-   "en": "As the lady at the [color:3]Do-It-Now[nl]Section[color:0] said...[nl][nl]I think we can go from[nl]the spot where each of us[nl][nl]was sent in each memory world."
+   "en": "As the lady at the [color:3]Do-It-Now[nl]Section[color:0] said...[nl][nl]I think we can go from the[nl]spot where each of us was[nl][nl]sent to our memory world."
   },
   {
    "id": "D5714",
@@ -2056,7 +2056,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "もう一度、[color:4]バトル[color:0]を申し込むぜ",
-   "en": "I'll ask for a [color:4]battle[color:0] again."
+   "en": "I'm challenging you to[nl]another [color:4]battle[color:0]!"
   },
   {
    "id": "D5757",
@@ -2400,7 +2400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]テメーら！！[fx8]",
-   "en": "[fx8]You guys!![fx8]"
+   "en": "[fx8]Why, you two!![fx8]"
   },
   {
    "id": "D5800",
@@ -2616,7 +2616,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:020][fx8]きゃ〜[fx8]",
-   "en": "[close:020][fx8]Kyaaa~[fx8]"
+   "en": "[close:020][fx8]Eeeek~[fx8]"
   },
   {
    "id": "D5827",
@@ -2728,7 +2728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、[color:3]小狼くんたち[color:0]は[nl]また[color:4]バトル[color:0]しに行くの？",
-   "en": "Then, are [color:3]Syaoran-kun[color:0] and[nl]the others off to [color:4]battle[color:0] again?"
+   "en": "Then are you all off to[nl][color:4]battle[color:0] again, [color:3]Syaoran-kun[color:0]?"
   },
   {
    "id": "D5841",
@@ -3264,7 +3264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "楽しんでるよねー[nl][wait:20][color:3]黒わんわん[color:0]",
-   "en": "We're enjoying it, right,[nl][wait:20][color:3]Kuro-wan-pup[color:0]?"
+   "en": "You're enjoying it too,[nl][wait:20]right, [color:3]Kuro-wan-wan[color:0]?"
   },
   {
    "id": "D5908",
@@ -3280,7 +3280,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あら？[nl][nl][color:3]黒わんわんさん[color:0]は[nl]楽しんでいないのですか？",
-   "en": "Oh?[nl][nl][color:3]Kuro-wan-pup-san[color:0], are[nl]you not enjoying yourself?"
+   "en": "Oh?[nl][nl][color:3]Kuro-wan-wan-san[color:0], are[nl]you not enjoying yourself?"
   },
   {
    "id": "D5910",
@@ -3416,7 +3416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ふふ[nl][wait:20]今回は私の勝ちですわね",
-   "en": "[speed:04]Fufu.[nl][wait:20]This time I win."
+   "en": "[speed:04]Hehe.[nl][wait:20]This time I win."
   },
   {
    "id": "D5927",
@@ -3496,7 +3496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]おいしいお店探しです！[nl][nl][speed:04]今日は、[color:3]ちっこいにゃんこさん[color:0][nl]いっしょじゃないんですね",
-   "en": "[speed:03]Looking for tasty shops![nl][nl][speed:04][color:3]Little Kitty[color:0] isn't with[nl]you today, is she?"
+   "en": "[speed:03]Hunting for good food![nl][nl][speed:04][color:3]Little Kitty-san[color:0] isn't with[nl]you today, is she?"
   },
   {
    "id": "D5937",
@@ -3560,7 +3560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]ちっこいにゃんこさん[color:0]が[nl]一生懸命作ったって！",
-   "en": "You can tell [color:3]Little Kitty[color:0][nl]made them with all her heart!"
+   "en": "That [color:3]Little Kitty-san[color:0] made[nl]them with all her heart!"
   },
   {
    "id": "D5945",
@@ -3568,7 +3568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わかってくれてうれしいよー[nl][wait:20]またいつでもきてねー",
-   "en": "Glad you understand~[nl][wait:20]Come again anytime~"
+   "en": "I'm glad you can tell~[nl][wait:20]Come again anytime~"
   },
   {
    "id": "D5946",
@@ -4184,7 +4184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]テメーら！！[fx8]",
-   "en": "[speed:03][fx8]You guys!![fx8]"
+   "en": "[speed:03][fx8]Why, you two!![fx8]"
   },
   {
    "id": "D6023",
@@ -4384,7 +4384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児狩り[color:0]の間だけじゃなくて[nl]町でも評判だぜ",
-   "en": "Not just during the [color:1]Oni Hunt[color:0],[nl]it's the talk of the town too."
+   "en": "Not just among [color:1]Oni Hunters[color:0],[nl]it's the talk of the town too."
   },
   {
    "id": "D6048",
@@ -4728,7 +4728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]テメーが食わせてんだろ！！[fx8]",
-   "en": "[speed:03][fx8]You're the one feeding me!![fx8]"
+   "en": "[speed:03][fx8]You're making me eat 'em!![fx8]"
   },
   {
    "id": "D6091",
@@ -4952,7 +4952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "フォッフォッフォ[nl][nl]それぞれ鍛錬を積んで[nl]がんばるのじゃな",
-   "en": "Hohohoho.[nl][nl]Each of you is training[nl]hard, I see."
+   "en": "Hohohoho.[nl][nl]Keep up your training and[nl]work hard, both of you."
   },
   {
    "id": "D6119",
@@ -5232,7 +5232,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お前ら、物好きだな…",
-   "en": "You guys sure are curious..."
+   "en": "You've got strange tastes..."
   },
   {
    "id": "D6154",
@@ -5256,7 +5256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[flag6]絵里衣[state:03][nl][flag7]アシスタント[state:04]",
-   "en": "[flag6]Erii[state:03][nl][flag7]Assistant[state:04]"
+   "en": "[flag6]Erii[state:03][nl][flag7]Assistants[state:04]"
   },
   {
    "id": "D6157",
@@ -5272,7 +5272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふ、いいわよ",
-   "en": "Fufu, all right."
+   "en": "Hehe, all right."
   },
   {
    "id": "D6159",
@@ -5368,7 +5368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふ、いつでも受けて立つから[nl]またいらっしゃい",
-   "en": "Fufu, I'll take you on[nl]anytime, so come again."
+   "en": "Hehe, I'll take you on[nl]anytime, so come again."
   },
   {
    "id": "D6171",
@@ -5432,7 +5432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05][fx16]はぁ[fx16]、[wait:30]負けたかー[nl][wait:20][speed:04]やっぱ強いぜ",
-   "en": "[speed:05][fx16]Hah[fx16], [wait:30]I lost~[nl][wait:20][speed:04]You really are strong."
+   "en": "[speed:05][fx16]Hah[fx16], [wait:30]we lost~[nl][wait:20][speed:04]You really are strong."
   },
   {
    "id": "D6179",
@@ -5680,7 +5680,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]よろしく",
-   "en": "[speed:04]Very well."
+   "en": "[speed:04]Let's have a good match."
   },
   {
    "id": "D6210",
@@ -5696,7 +5696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]あい！[fx8][nl][wait:20][color:3]すもも[color:0]、いくですー！",
-   "en": "[speed:03][fx8]Aye![fx8][nl][wait:20][color:3]Sumomo[color:0] is going~!"
+   "en": "[speed:03][fx8]Yep![fx8][nl][wait:20]Here [color:3]Sumomo[color:0] comes~!"
   },
   {
    "id": "D6212",
@@ -6120,7 +6120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ま、[wait:20]負けてしもうた！[fx8][nl][nl][speed:05]すまん…[wait:20]ハニー…[nl][wait:20]わいは、負けてしもうた…",
-   "en": "[speed:03][fx8]Darn,[wait:20] I lost![fx8][nl][nl][speed:05]Sorry...[wait:20]Honey...[nl][wait:20]I... I lost..."
+   "en": "[speed:03][fx8]I-[wait:20]I lost![fx8][nl][nl][speed:05]Sorry...[wait:20]Honey...[nl][wait:20]I... I lost..."
   },
   {
    "id": "D6265",
@@ -6848,7 +6848,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ま、[wait:20]負けたッス…",
-   "en": "Darn,[wait:20] I lost..."
+   "en": "I-[wait:20]I lost..."
   },
   {
    "id": "D6356",
@@ -6936,7 +6936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]あ、[wait:20]はい！[nl][wait:20]お願いします！",
-   "en": "[speed:03]Ah,[wait:20] yes![nl][wait:20]Please go ahead!"
+   "en": "[speed:03]Ah,[wait:20] yes![nl][wait:20]Let's have a good match!"
   },
   {
    "id": "D6367",
@@ -7216,7 +7216,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "出直せ",
-   "en": "Come back later."
+   "en": "Come back when you're stronger."
   },
   {
    "id": "D6402",
@@ -7368,7 +7368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうか！[nl][wait:20]なら、私と[color:4]カードバトル[color:0]をしないか？",
-   "en": "I see![nl][wait:20]Then have a [color:4]card battle[color:0] with me?"
+   "en": "I see![nl][wait:20]Then how about a [color:4]card battle[color:0]?"
   },
   {
    "id": "D6421",
@@ -7408,7 +7408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ああ！[nl][wait:20]よろしく頼む！",
-   "en": "Yeah![nl][wait:20]I'm counting on you!"
+   "en": "Yeah![nl][wait:20]Give it your best!"
   },
   {
    "id": "D6426",
@@ -7448,7 +7448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]やっぱり、[color:3]ファイ[color:0]は強いな！",
-   "en": "[speed:04]As I thought, [color:3]Fai[color:0] is strong!"
+   "en": "[speed:04]You really are strong, [color:3]Fai[color:0]!"
   },
   {
    "id": "D6431",
@@ -7576,7 +7576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ぐはっ！[fx8][nl][nl][speed:05]な、な[wait:20]んてことだ…[nl][wait:20]強い…",
-   "en": "[speed:03][fx8]Guh![fx8][nl][nl][speed:05]W-what[wait:20] a monster...[nl][wait:20]So strong..."
+   "en": "[speed:03][fx8]Guh![fx8][nl][nl][speed:05]N-[wait:20]no way...[nl][wait:20]So strong..."
   },
   {
    "id": "D6447",
@@ -8264,7 +8264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お願いしまーす",
-   "en": "Please go ahead~"
+   "en": "Let's have a good match~"
   },
   {
    "id": "D6533",
@@ -8296,7 +8296,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふ、楽しませてもらったぞ",
-   "en": "Fufu, that was entertaining."
+   "en": "Heh, that was entertaining."
   },
   {
    "id": "D6537",
@@ -8304,7 +8304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "またお願いします",
-   "en": "Please do again sometime."
+   "en": "Please play me again sometime."
   },
   {
    "id": "D6538",
@@ -8336,7 +8336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふ[nl][wait:20]まだまだ私には勝てぬか",
-   "en": "Fufu.[nl][wait:20]You still can't defeat me, hm?"
+   "en": "Heh.[nl][wait:20]You still can't defeat me, hm?"
   },
   {
    "id": "D6542",
@@ -8352,7 +8352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だが、楽しませてもらったぞ[nl][wait:20]ではな、わらしよ",
-   "en": "Still, you were fun.[nl][wait:20]See you around, little one."
+   "en": "Still, you entertained me well.[nl][wait:20]Farewell, little one."
   },
   {
    "id": "D6544",
@@ -8416,7 +8416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ふふ、来たな",
-   "en": "[speed:04]Fufu, you came."
+   "en": "[speed:04]Heh, so you came."
   },
   {
    "id": "D6552",
@@ -8424,7 +8424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あれ？[nl][wait:20]待ち伏せされちゃったー",
-   "en": "Huh?[nl][wait:20]Am I ambushed~?"
+   "en": "Huh?[nl][wait:20]Looks like I got ambushed~"
   },
   {
    "id": "D6553",
@@ -8592,7 +8592,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][wait:20]お願いします",
-   "en": "Yes.[nl][wait:20]Please."
+   "en": "Yes.[nl][wait:20]I'm ready."
   },
   {
    "id": "D6574",
@@ -8624,7 +8624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "また頼むぞ",
-   "en": "I'll count on you again."
+   "en": "Let's battle again sometime."
   },
   {
    "id": "D6578",
@@ -8632,7 +8632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][wait:20]こちらこそ、お願いします",
-   "en": "Yes.[nl][wait:20]Likewise, please."
+   "en": "Yes.[nl][wait:20]I look forward to it."
   },
   {
    "id": "D6579",
@@ -8672,7 +8672,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よろしくお願いします",
-   "en": "Thank you, please."
+   "en": "I will, thank you."
   },
   {
    "id": "D6584",
@@ -8736,7 +8736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうじゃ[nl][wait:20]今は手が空いておるかの？[nl][nl]わしと[color:4]カードバトル[color:0]でも[nl]してみないか？",
-   "en": "Indeed.[nl][wait:20]Are you free right now?[nl][nl]Would you like to have a[nl][color:4]card battle[color:0] with me?"
+   "en": "Oh, that's right![nl][wait:20]Are you free right now?[nl][nl]Would you like to have a[nl][color:4]card battle[color:0] with me?"
   },
   {
    "id": "D6592",

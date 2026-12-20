@@ -37,7 +37,8 @@ RULES = [
     ("鬼児", r"\b[Dd]emons? [Hh]unt(ers?|ing|)\b", r"Oni Hunt\1"),
     ("鬼児", r"\b[Dd]emons?\b", "Oni"),
     ("魔女", r"\bWitch of Dimensions\b|\bDimensional Witch\b", "Dimension Witch"),
-    ("黒網", r"\bKuroami\b", "Kurogane"),  # 黒網 is the game's own typo for 黒鋼
+    ("黒わんわん", r"\bKuro-wan(?:-pup)?\b(?!-wan)", "Kuro-wan-wan"),
+    ("黒網",r"\bKuroami\b", "Kurogane"),  # 黒網 is the game's own typo for 黒鋼
     ("イの一", r"\bforemost Oni-child\b", "I-1 Oni"),
     ("イの一", r"\b(?:Rank I-1|I-no-Ichi|Rank One|I stage one)\b", "I-1"),
 ]

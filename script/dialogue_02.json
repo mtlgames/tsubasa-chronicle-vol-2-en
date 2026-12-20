@@ -424,7 +424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]きっと誰かが噂してるんだー[nl][wait:10]ひゅ〜ひゅ〜",
-   "en": "[speed:04]Someone must be talking[nl]about you~[wait:10] Whew, whew~"
+   "en": "[speed:04]Someone must be talking[nl]about you~[wait:10] Whoo-hoo~"
   },
   {
    "id": "D1153",
@@ -1224,7 +1224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]蘇摩[color:0]を責めないでやってくれ[nl][nl]いい店を見つけたって教えた時に[nl][wait:10]強いやつらに会ったって[nl][nl]口をすべらせたのは俺だからな",
-   "en": "Don't blame [color:3]Soma[color:0].[nl][nl]When I told them I'd found a[nl]good shop,[wait:10] I was the one who[nl][nl]let slip that there were strong[nl]folks here."
+   "en": "Don't blame [color:3]Soma[color:0].[nl][nl]When I told them I'd found a[nl]good shop,[wait:10] I was the one who[nl][nl]let slip I'd met some strong[nl]guys there."
   },
   {
    "id": "D1253",
@@ -8640,7 +8640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "今回もそうだったのかなぁー[nl][wait:20]どう思う、[wait:10][color:3]黒わんわん[color:0]？",
-   "en": "Maybe it was the same this time~[nl][wait:20]What do you think, [wait:10][color:3]Kuro-wan[color:0]?"
+   "en": "Maybe it was the same this time~[nl][wait:20]What do you think, [wait:10][color:3]Kuro-wan-wan[color:0]?"
   },
   {
    "id": "D2180",

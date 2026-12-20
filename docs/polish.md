@@ -182,3 +182,121 @@ Minor review findings, deferred to one polish pass (translation.md). Tick each [
 - [ ] D3542 - Flattens `黒わんわん` to `Kuro-wan`, losing Fai's extra playful doubling that sets up D3543 Suggest: `You remembered that well,[nl][color:3]Kuro-wan-wan[color:0].`
 - [ ] D3630 - Translates `来たって` as `staying here` and drops the `!` on a `[speed:03]` line Suggest: `[speed:03]No point in coming here!`
 - [ ] D3662 - Stiff `So here Fai-san went to` Suggest: `[speed:04]So this is where [color:3]Fai-san[color:0] went[nl]to a country of the past...`
+- [ ] D3940 - `Come on, it's fine, right?` is a slight calque. Suggest: `Come on, why not?[nl][wait:20]Hey, let's go already!`
+- [ ] D3972 - `as expected` is a stiff calque. Suggest: `[speed:04]Impressive as ever.`
+- [ ] D4014 - `We got praised` reads stiffly in English. Suggest: `[fx16]Ooh~[fx16][nl][wait:20]She complimented us, [color:3]Kuro-wan[color:0].`
+- [ ] D4112 - `are gone` drops `気配` (presence), softening the setup for D4192/D4197; `What the heck` is mild next to `What the hell` in D4129. Suggest: `The kid and [color:3]white bun[color:0]'s presence[nl]is gone...[nl][nl][wait:20]...And my sword's gone too!?[nl]What the hell is going on?`
+- [ ] D4131 - Cutting off at `Tom...` reads like a male name. Suggest: `Hey,[wait:10] [color:3]Tomo...[color:0][auto:30]`
+- [ ] D4163 - Missing period after `Princess Tomoyo's` before `[wait:20]`. Suggest: `A uniform, long black hair...[nl][wait:20]And that voice.[nl][nl]That scream was [color:3]Princess Tomoyo[color:0]'s.[nl][wait:20]...No doubt about it.`
+- [ ] D4197 - `Nor ... nor ...` is archaic/ungrammatical for Kurogane. Suggest: `(Not the shadow's presence,[nl][wait:10]not [color:3]Princess Tomoyo[color:0]'s...)`
+- [ ] D4200 - `Anyway, Princess Tomoyo!` sounds overly casual for Kurogane's urgency. Suggest: `(No use brooding over this.[nl][wait:20][fx4] Focus[fx4]--[color:3]Princess Tomoyo[color:0]!)`
+- [ ] D4205 - `a Honey like this` is a literal calque. Suggest: `[speed:04]Being married to you, Honey,[nl]I'm the happiest man alive~`
+- [ ] D4209 - `the pretty, great cook who runs...` is syntactically awkward. Suggest: `And the gorgeous landlady and cook[nl]of this [color:6]boarding house[color:0] is~`
+- [ ] D4220 - `says exactly what I know` reads ambiguously like mind-reading. Suggest: `(He's spouting the exact same[nl]lines I already remember.)`
+- [ ] D4224 - `...Yeah, right.` reads as sarcastic in English. Suggest: `...Yeah, you're right.`
+- [ ] D4226 - `Off you go.` feels brisk for gentle, formal Arashi. Suggest: `Take care.`
+- [ ] D4283 - `weird accusations` is a literal calque (cf. `bogus accusation` in D4302). Suggest: `[speed:03][fx8]W-[wait:10]what did you say![fx8][nl][wait:20]Don't throw bogus accusations!`
+- [ ] D4289 - `Interesting.` feels slightly detached for Kurogane. Suggest: `Before I get hurt?[nl][wait:30]Sounds fun.[wait:10] Bring it on!`
+- [ ] D4295 - `Hmph,` replaces his defensive stutter (`ま、まだまだ`). Suggest: `W-[wait:10]wait, my power's nowhere[nl]near its limit yet!`
+- [ ] D4343 - `Only heard a customer say they saw it.` implies Kurogane heard the customer directly rather than through Yukito. Suggest: `Only heard that a customer[nl]had seen it.`
+- [ ] D4386 - Missing punctuation after `...Sigh`. Suggest: `...*sigh*[nl][wait:20]Fine, fine.[nl][nl]We're looking for someone[nl]right now.`
+- [ ] D4407 - `I'm fine!` sounds like a reply to "Are you okay?" rather than thanks for his effort. Suggest: `Ah...[wait:10] N-[wait:10]no![nl][wait:20]It was nothing!`
+- [ ] D4417 - Unmotivated gender leak: Shogo only said `a friend of his` (`知り合い`) in D4415, so Masayoshi saying `find her` comes out of nowhere. Suggest: `Th-[wait:10]th-[wait:10]that's terrible![nl][wait:10]We have to find them fast!`
+- [ ] D4443 - Stiff third-person phrasing (`only Kurogane has.`) while talking directly to Kurogane. Suggest: `Some folks do come from abroad,[nl]but lately it's only you, [color:3]Kurogane[color:0].`
+- [ ] D4449 - `Honey, what's...` trails off awkwardly after Arashi's remark. Suggest: `Honey, you mean...`
+- [ ] D4456 - Calque (`nice idea`) softens Sorata's playful brag. Suggest: `[speed:03]How's that for a bright idea[nl]from Honey and me!?`
+- [ ] D4476 - Extraneous `The` before `Hanshin Castle` (bare `Hanshin Castle` everywhere else). Suggest: `[color:6]Hanshin Castle[color:0] and the[nl][color:6]Seaside District[color:0].`
+- [ ] D4480 - `It feels bad owing you one!` is mild for Kanio's gruff pride. Suggest: `[speed:03]We came to settle the score![nl][nl]Leaves a bad taste owing you one!`
+- [ ] D4503 - Extraneous comma after hyphen (`Sho-,`). Suggest: `[speed:03][fx8][color:3]Sho[color:0]-[wait:10] [color:3]Shogo-kun[color:0]![fx8]`
+- [ ] D4537 - Missing ellipsis after `So` with capitalized `The` starting the next box mid-sentence. Suggest: `strong...[wait:20] So...[nl][nl][speed:03]the boss told us to go get[nl]everyone!`
+- [ ] D4541 - `It's bad!` is a flat calque of `やばい`. Suggest: `[speed:03][fx8]It's strong![wait:10] It's bad news![fx8]`
+- [ ] D4560 - Missing space after first ellipsis (`That's...an Oni`). Suggest: `(That's... [color:1]an Oni[color:0]...!)`
+- [ ] D4601 - `W-we did it...` slightly obscures that Kurogane defeated the Oni solo. Suggest: `[speed:04]H-[wait:20]he beat it...`
+- [ ] D4759 - `The Chunyan House` treats Chunyan's given name like a family surname. Suggest: `[fx4]Chunyan's House[fx4][auto:45]`
+- [ ] D4761 - `Sorry for the intrusion~` is slightly stiff for Fai's breezy register. Suggest: `Pardon the intrusion~`
+- [ ] D4776 - Repeats `Sorry` right before D4777 (`Sorry about that~`). Suggest: `[speed:04]Afraid not,[nl][wait:20]I'm not a [color:3]Secret Agent[color:0].`
+- [ ] D4797 - Playful tilde in `What~?` clashes with his aggressive tone. Suggest: `[fx8]Whaaat?[fx8]`
+- [ ] D4814 - `my father's secret arts power!` reads clunkily. Suggest: `[fx8]How's that![fx8][wait:20] This is the power[nl]of my father's secret arts!`
+- [ ] D4894 - Romaji scream `Kyaaa!` against the glossary's natural-English SFX ruling Suggest: `[fx8]Aaaah![fx8]`
+- [ ] D4903 - Redundant `still ... yet` (`still can't use that talent yet`) Suggest: `...You still haven't tapped[nl]into that talent of yours.[nl][nl]At your current strength,[nl]you're no match for me yet.`
+- [ ] D4906 - Missing article before countable `secret art` Suggest: `[speed:03]Th-[wait:20]this is a secret art!?`
+- [ ] D4915 - Romaji grunt `Gu...` Suggest: `[speed:03][fx8]Ngh...[fx8]`
+- [ ] D4936 - Missing article (`Secret art again!`) Suggest: `[speed:03]Another secret art!`
+- [ ] D4944 - Omits `も` ("either") and switches `術` from `arts` to `technique` Suggest: `Then you can't use arts either.[nl][nl]Release your art, and you'll[nl]fall into my secret-art world...`
+- [ ] D4978 - `Understood...` sounds overly formal/military for Chunyan addressing her rival Suggest: `Got it...[nl][wait:20]I'll gain the power to match you!`
+- [ ] D4990 - Missing space after first `!` (`Arashi![wait:20]Arashi!`) Suggest: `[speed:03][fx8][color:3]Arashi[color:0]! [wait:20][color:3]Arashi[color:0]![fx8][nl][wait:20][fx8]Where are you?![fx8]`
+- [ ] D5045 - `[speed:04]` sits inside `(` unlike the batch's other thought lines Suggest: `[speed:04](No [color:1]Oni[color:0] yet... and what's[nl][wait:20][fx4] that[fx4] power to control it...?)`
+- [ ] D5056 - `let's go back there!` reads as "return there" when they have not visited the back room yet Suggest: `[speed:03]All right,[wait:20] to the back room!`
+- [ ] D5071 - Romaji grunt `Gwa!` Suggest: `[fx8]Gah![fx8]`
+- [ ] D5094 - Compresses out the first half of Fai's reversal Suggest: `Maybe the lord wasn't in charge--[nl][wait:20]the monster was controlling him~`
+- [ ] D5118 - `Oni intel is almost ready.` reads like a report being compiled rather than the trial hinting they are almost at the Oni intel Suggest: `...Not much further until[nl]the [color:1]Oni[color:0] intel.`
+- [ ] D5173 - Ends with a comma while D5174 opens with capital `It`, creating a comma splice across text boxes Suggest: `That world is a world[nl]inside your memories...`
+- [ ] D5191 - Redundant `a country called Oto Country` Suggest: `[speed:04]I came from a land[nl]called [color:6]Oto Country[color:0].`
+- [ ] D5293 - Missing mandatory `The` before `Kyle-sensei I knew` Suggest: `(The [color:3]Kyle-sensei[color:0] I knew hid his[nl][fx4] true[fx4] self, after the [color:1]feather[color:0]...)`
+- [ ] D5302 - Missing space after comma (`river,[color:1]Oni[color:0]`) Suggest: `(Across the river, [color:1]Oni[color:0]...)`
+- [ ] D5355 - `eh...` feels too casual for the elderly mayor's dignified speech. Suggest: `[speed:05]Oh, wonderful...[nl][wait:20][speed:04]The town is safe at last...`
+- [ ] D5371 - Awkward hyphen+comma (`Y-,yes.`). Suggest: `Ah...[nl][wait:20]Y-[wait:20]yes.`
+- [ ] D5414 - `A continuation...?` is stiff and misses the echo of D5413 (`has more to it.`). Suggest: `More to it...?`
+- [ ] D5431 - `this child` sounds stiff from a mother, and trailing `I think.` is redundant with `must have`. Suggest: `Sorry about that strange talk.[nl][nl]Lately she won't stop talking[nl]about the princess.[nl][nl]...She must have dreamed[nl]about her.[nl][nl]Please don't mind her.`
+- [ ] D5432 - Bare `No...` replying to an apology reads curtly. Suggest: `No, it's fine...`
+- [ ] D5449 - `knew and truly met` is a clunky calque. Suggest: `[speed:04]The real [color:3]Kyle-sensei[color:0] I met[nl]before had the [color:1]history book[color:0], but...`
+- [ ] D5452 - Missing punctuation at the end of line 2. Suggest: `[speed:04]It does describe the legend...[nl]Where the monsters were sealed...[nl][nl]...[color:6]Underground Chapel[color:0][nl][nl]But the problem is the path[nl]to the [color:6]Underground Chapel[color:0].[nl][nl]The castle seemed to have no[nl]path to the [color:6]Underground Chapel[color:0]...`
+- [ ] D5505 - `for me` makes Emeraude sound slightly self-serving. Suggest: `...But[wait:20] I believed that you[nl]would defeat it.`
+- [ ] D5531 - `safe` slightly misses `安心` (relief/peace of mind for a spirit). Suggest: `Once you beat the monsters,[nl]the princess can rest easy!`
+- [ ] D5540 - `Grosam-san's group` is stiff. Suggest: `[speed:04]Let's go to the [color:6]Riverside[color:0][nl]for [color:3]Grosam-san[color:0] and the rest.`
+- [ ] D5623 - `Now, now. For now,` repeats "now" three times. Suggest: `[speed:04]Easy, easy.[wait:20] For now,[nl][wait:20]let's go find the [color:1]I-1 Oni[color:0]~`
+- [ ] D5674 - Bare `Yes.` is a literal calque. Suggest: `Nice to meet you.`
+- [ ] D5684 - Missing `?` at end, and `To put it bluntly` feels heavy for Fai. Suggest: `Um, well...[nl][nl]To get to the point, [color:3]Oriha-san[color:0],[nl]you're the [color:1]I-1 Oni[color:0], right~?`
+- [ ] D5698 - `Saying that much` is slightly stiff for Kurogane. Suggest: `Talking big like that, you[nl]must be pretty strong, huh?`
+- [ ] D5741 - Third-person `battle Oriha-san` while addressing her directly reads as a calque. Suggest: `Can we battle you anytime[nl]too, [color:3]Oriha-san[color:0]~?`
+- [ ] D5779 - `it was very tasty` refers grammatically to "the shop" in D5777. Suggest: `I stopped by too, and[nl]everything was delicious.`
+- [ ] D5842 - Present tense "are making" reads like right this second rather than while they're away. Suggest: `[color:3]Mokona[color:0] and [color:3]Sakura[color:0] will[nl]be making sweets~!`
+- [ ] D5989 - "See ya, later!" has unnatural comma phrasing. Suggest: `Well, [wait:20]see ya![nl][wait:20][color:3]Little Puppy[color:0]!`
+- [ ] D6000 - "Whee~ whee~" sounds like riding a slide rather than playful cheering/whistling. Suggest: `Whoo-whoo~`
+- [ ] D6001 - "Here I go." sounds solo before Syaoran replies "Yes!" (D6002). Suggest: `Stop fooling around.[nl][wait:20]Let's go.`
+- [ ] D6059 - "He's not very honest~" sounds like calling him deceitful rather than stubborn. Suggest: `[speed:04]Ahaha~[nl][wait:20]So stubborn~`
+- [ ] D6190 - Uses singular "I'll" though he battles as a duo. Suggest: `Let's [color:4]battle[color:0] again![nl][wait:20]We'll take you on anytime!`
+- [ ] D6213 - "You customers are amazing~!" is a stiff calque of `お客様`. Suggest: `[speed:03]I lost~![nl][wait:20]You guys are amazing~!`
+- [ ] D6241 - "grant" suits a favor rather than a trial, and present tense clashes with D6240 ("will read") Suggest: `[speed:04]Then,[wait:10] in that memory's world,[nl]I will set you a [color:1]trial[color:0].`
+- [ ] D6247 - "Hello there!" is slightly too peppy for Arashi Suggest: `[speed:04]Hello.`
+- [ ] D6271 - Question phrasing missing `?` Suggest: `Did you see that, Honey?!`
+- [ ] D6276 - "Do your best!" is a stiff calque for `ファイト` Suggest: `[speed:03][fx8]Honey![nl][wait:20]You've got this![fx8]`
+- [ ] D6304 - "Come again." sounds like a shopkeeper Suggest: `Nah, don't worry about it.[nl][wait:20]Drop by again.`
+- [ ] D6306 - "As I thought," is a stiff calque for casual `やっぱ` Suggest: `Man, you really are strong...[nl][wait:20]I won't lose next time.`
+- [ ] D6336 - Inconsistent capitalization of `boss` vs `Boss` in D6315/D6321/D6335/D6346 (also D6340) Suggest: `...You fought well, Boss.`
+- [ ] D6337 - "B-both of you..." is stiffer than "Y-you guys..." Suggest: `Y-you[wait:20] guys...`
+- [ ] D6369 - "play me again" implies they just played; "another time" fits better Suggest: `Ah, no,[nl][wait:20]it's all right.[nl][nl]Please play me another time.`
+- [ ] D6387 - "Just what I wanted!" is slightly awkward for `ちょうど良かった` ("Perfect timing!") Suggest: `[speed:03]Yeah![nl][wait:20]Perfect timing!`
+- [ ] D6454 - Repeats "like" twice ("If you'd like... would you like") Suggest: `We were just in the middle of[nl]a [color:4]card battle[color:0].[nl][nl]Would you care to join us,[nl][color:3]Fai-san[color:0]?`
+- [ ] D6457 - "Well then, later." is too casual for Arashi (cf. D6476 `Well, until next time.`) Suggest: `Until next time, then.`
+- [ ] D6499 - Using "card battle" as a transitive verb ("card battle me") is clunky (also D6361, D6667) Suggest: `If you're not busy, would you[nl]have a [color:4]card battle[color:0] with me?`
+- [ ] D6505 - "Okay, then~" drops the farewell sense before "Take care." Suggest: `Okay, see you~`
+- [ ] D6509 - "As expected," is a stiff calque for `やはり` (same in D6675 `As expected of you`) Suggest: `You really are strong.`
+- [ ] D6527 - `Hoh.` reads like romaji SFX Suggest: `Oh?`
+- [ ] D6529 - "No, it's fine." is a bit casual for her regal register Suggest: `No, very well.[nl][wait:20]I was growing bored anyway.`
+- [ ] D6542 - Third-person phrasing ("Kiishimu-san is...") is slightly stiffer than addressing her directly Suggest: `You're so strong, [color:3]Kiishimu-san[color:0]~`
+- [ ] D6553 - "face my battle" is unidiomatic Suggest: `You're not leaving until you[nl][color:4]battle[color:0] me!`
+- [ ] D6608 - "Yes. Please." is a bit stiff Suggest: `Yes.[nl][wait:20]I'd like that.`
+- [ ] D6630 - Adds a `~` absent in JP, giving Syaoran Fai's sing-song quirk Suggest: `Too bad, I lost.`
+- [ ] D6675 - Stiff "As expected of you" calque for `さすが` Suggest: `Impressive as ever, [color:3]Syaoran-kun[color:0].`
+- [ ] D6707 - "We've arrived~!" is too stiff for Mokona's childish voice Suggest: `[speed:04][fx8]We're here~![fx8]`
+- [ ] D6713 - Stray comma between "Welcome" and "to" Suggest: `[fx8]Welcome[wait:10] to [color:6]Oto Country[color:0]~![fx8]`
+- [ ] D6719 - Trailing `, sometimes!?` and shifted `[wait:10]` read awkwardly Suggest: `[speed:03]In this country,[wait:10] do people[nl]come from other worlds!?`
+- [ ] D6720 - Repeats "country/countries" and uses awkward "everyone" for `みなさま` Suggest: `[speed:04]Of course![nl][nl]To enjoy this country, guests[wait:10][nl]come from all kinds of lands.`
+- [ ] D6745 - Calque "As I thought". Suggest: `See,[wait:10] a cafe really needs[nl]a waitress~`
+- [ ] D6760 - Stiff calque "Since it's good timing". Suggest: `[fx16]Ooh.[fx16][wait:10] Perfect timing--[nl]let's all have some tea~`
+- [ ] D6773 - Drops quotes on `「ありがとう」`. Suggest: `You know,[wait:10] when you say[nl]"thank you," [color:3]Syaoran-kun[color:0],[nl][nl]it makes me so happy.`
+- [ ] D6821 - Slightly clunky "is basically pairs" and "train you" for `指導` (brief/instruct). Suggest: `[color:1]Oni Hunters[color:0] work in pairs.[nl][wait:20]Didn't [color:6]City Hall[color:0] brief you?`
+- [ ] D6847 - `字わかんない` means he doesn't know the script (not only "can't read", since he was filling out a form). Suggest: `[speed:04]The [color:6]City Hall[color:0] kid said[nl]a fake name was fine, so~[nl][nl]But,[wait:10] I don't know this country's[nl]writing,[wait:10] so I drew this~`
+- [ ] D6862 - Romaji SFX (`Kyaa~!`). Suggest: `[fx8]Eek~![fx8]`
+- [ ] D6875 - Uses `'...'` instead of `"..."` for `「」`. Suggest: `I ended up asking,[nl]"But you're a stranger...?"`
+- [ ] D6883 - Uses `?!` instead of `!?`, and fragmented phrasing softens the emotional beat. Suggest: `You're someone...[nl][wait:30][speed:03]so, so precious to me...!?`
+- [ ] D6917 - Syaoran's polite `はい` to Sakura flattened to casual `Okay.` (compare D6727/D6974 `Yes`). Suggest: `[speed:04]Yes.`
+- [ ] D6961 - Calque "As expected of". Suggest: `That's our [color:3]Kuro-sama[color:0]~`
+- [ ] D7010 - Punctuation typo `Ah...,Big Kitty-san` (stray comma, missing space). Suggest: `[speed:04]No,[wait:10] [color:3]Fai-sa[color:0]...[nl][wait:30]Ah... [color:3]Big Kitty-san[color:0] did...`
+- [ ] D7019 - Uses `'...'` instead of `"..."` for `「」`. Suggest: `There's no "what if"[wait:10] in a fight.[nl][wait:20]A win is a win,[wait:10] a loss is a loss.`
+- [ ] D7028 - `Aww...` sounds affectionate/wistful rather than Syaoran's embarrassed groan at "Little Puppy". Suggest: `[speed:04]Ugh...`
+- [ ] D7068 - Missing punctuation creating a run-on ("wait a little the stage is"), and "the show" is more natural than "the stage". Suggest: `Sure.[nl][wait:20]Hold on a sec, though.[nl][nl]The show's about to start.`
+- [ ] D7079 - `Done.` sounds like Kurogane finished a task rather than the song ending; `Tell us of` is too formal for Kurogane. Suggest: `[speed:03]It's over.[nl][wait:20]Tell us about the [color:1]new type of Oni[color:0].`
+- [ ] D7125 - Awkward JP clause order ("the one I met in Clow Country, Seishiro-san"). Suggest: `...Why is [color:3]Seishiro-san[color:0],[nl]from [color:6]Clow Country[color:0],[nl][nl]here in another world...?[nl][nl]It's not just a lookalike...[nl][nl]Back there...[nl][wait:30]he really called my name.`
+- [ ] D7189 - Awkward "you can make ... for them too" and `'path'` instead of `"path"` for `「道筋」`. Suggest: `Their limit on how much they can[nl]interfere is no different.[nl][nl]Even if something unexpected[nl]happens,[nl][nl]that too is part of the "path."`

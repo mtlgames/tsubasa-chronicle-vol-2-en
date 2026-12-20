@@ -376,7 +376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][wait:20]お願いします",
-   "en": "Yes.[nl][wait:20]Please."
+   "en": "Yes.[nl][wait:20]I'm ready."
   },
   {
    "id": "D6647",
@@ -672,7 +672,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふ[nl][wait:20]ありがとうございます[nl][nl]またお願いしますね",
-   "en": "Fufu.[nl][wait:20]Thank you.[nl][nl]Please play me again, okay?"
+   "en": "Heh.[nl][wait:20]Thank you.[nl][nl]Please play me again, okay?"
   },
   {
    "id": "D6684",
@@ -904,7 +904,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さーて、[wait:10]今度はどんな国かなー",
-   "en": "Now then,[wait:10] what country is next~?"
+   "en": "Now,[wait:10] what's this country like~?"
   },
   {
    "id": "D6713",
@@ -1528,7 +1528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "姫が心配そうな顔になってるから",
-   "en": "Sakura-hime, you look worried."
+   "en": "Because you look worried,[nl]Sakura-hime."
   },
   {
    "id": "D6791",
@@ -1568,7 +1568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あのね、[wait:20]心配されたらあやまるより[nl][wait:20]こう言ったらどうかな……",
-   "en": "[speed:04]Um,[wait:20] instead of saying sorry[nl]when I worry,[wait:20] how about this...?"
+   "en": "[speed:04]Um,[wait:20] when someone worries[nl]about you,[wait:20] instead of saying[nl][nl]sorry, how about this...?"
   },
   {
    "id": "D6796",
@@ -1728,7 +1728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:070][speed:03][color:3]志勇草蕪（しゆうくさなぎ）[color:0]だ",
-   "en": "[close:070][speed:03][color:3]Shiyuu Kusanagi[color:0]."
+   "en": "[close:070][speed:03][color:3]Kusanagi Shiyu[color:0]."
   },
   {
    "id": "D6816",
@@ -1808,7 +1808,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:3]「おっきいワンコ」さん[color:0]と[nl][wait:10][color:3]「ちっこいわんこ」さん[color:0]ですか？",
-   "en": "[speed:03]Are you [color:3]'Big Puppy'[color:0] and[nl][wait:10][color:3]'Little Puppy'[color:0]?"
+   "en": "[speed:03]Are you [color:3]\"Big Puppy\"-san[color:0][nl][wait:10]and [color:3]\"Little Puppy\"-san[color:0]?"
   },
   {
    "id": "D6826",
@@ -2200,7 +2200,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼くん[color:0]が[nl]わたしが失った記憶を集めるために[nl][nl]いっしょに旅してるって[nl]教えてくれた時",
-   "en": "[color:3]Syaoran-kun[color:0] told me that[nl]you were traveling with me[nl][nl]to gather the memories I lost,[nl]when you told me."
+   "en": "When you told me, [color:3]Syaoran-kun[color:0],[nl]that you're traveling with me[nl][nl]to gather my lost memories..."
   },
   {
    "id": "D6875",
@@ -2368,7 +2368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "記憶をなくす以前の過去を[nl][wait:10]たとえ誰かが教えても[nl][nl][color:3]サクラちゃん[color:0]の中で[nl]その情報はすぐに消去される[nl][nl][color:3]サクラちゃん[color:0]が自分で[nl]思い出そうとしても同じなんだね",
-   "en": "Even if someone tells you about[nl][wait:10]the past you've forgotten,[nl][nl][color:3]Sakura-chan[color:0], that info is erased[nl]from inside you right away.[nl][nl]The same goes for [color:3]Sakura-chan[color:0][nl]trying to remember by herself."
+   "en": "Even if someone tells her about[nl][wait:10]the past she's forgotten,[nl][nl]that information is erased from[nl]inside [color:3]Sakura-chan[color:0] right away.[nl][nl]It's the same if [color:3]Sakura-chan[color:0][nl]tries to remember on her own."
   },
   {
    "id": "D6896",
@@ -2400,7 +2400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼くん[color:0]と自分の関係に[nl]疑問を持っても[nl][nl]差し出した対価はもどらない",
-   "en": "and even if she questions[nl]her ties to [color:3]Syaoran-kun[color:0],[nl][nl]the price she paid never returns."
+   "en": "and even if she questions[nl]her ties to [color:3]Syaoran-kun[color:0],[nl][nl]the price paid never comes back."
   },
   {
    "id": "D6900",
@@ -2408,7 +2408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だからガキは姫に言わなかったのか[nl][nl]以前、[wait:10]自分と姫が[nl]どういう関係だったのかを",
-   "en": "So that's why the kid didn't tell[nl]you, Sakura-hime.[nl][nl]About what your[wait:10] relationship[nl]with him used to be."
+   "en": "So that's why the kid never told[nl]the princess...[nl][nl]what he and[wait:10] she used[nl]to be to each other."
   },
   {
    "id": "D6901",
@@ -2592,7 +2592,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも[color:3]黒網[color:0]がね[nl][nl][color:3]侑子[color:0]がただで差し入れするわけ[nl]ないって言って食べなかったの！[nl][nl]でもね、[wait:20][color:3]ファイ[color:0]が「[fx8]えいっ！[fx8]」[wait:10]って[nl]お口に入れちゃった！",
-   "en": "But [color:3]Kurogane[color:0], you know--[nl][nl][color:3]Yuko[color:0] wouldn't send a free[nl]gift, so he wouldn't eat it![nl][nl]But then,[wait:20] [color:3]Fai[color:0] went '[fx8]Take that![fx8]'[wait:10][nl]and popped it right in his mouth!"
+   "en": "But [color:3]Kurogane[color:0], you know--[nl][nl]he said [color:3]Yuko[color:0] wouldn't send a[nl]free gift, so he wouldn't eat it![nl][nl]But then,[wait:20] [color:3]Fai[color:0] went \"[fx8]Take that![fx8]\"[wait:10][nl]and popped it right in his mouth!"
   },
   {
    "id": "D6924",
@@ -2624,7 +2624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]きっと誰かが噂してるんだー[nl][wait:10]ひゅ〜ひゅ〜",
-   "en": "[speed:04]Someone must be talking about me~[nl][wait:10]Fwoo~ fwoo~"
+   "en": "[speed:04]Someone must be talking about you~[nl][wait:10]Whoo-hoo~"
   },
   {
    "id": "D6928",
@@ -2952,7 +2952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だがな……[nl][nl]まだ命数つきてねぇのに[nl][wait:10]自分から生きようとしねぇやつが[nl][nl][speed:03]この世で一番嫌ぇなんだよ",
-   "en": "But you know...[nl][nl]A guy whose time isn't up yet,[nl][wait:10]who refuses to live on his own[nl][nl][speed:03]is what I hate most in the world."
+   "en": "But you know...[nl][nl]someone whose time isn't up[nl]yet, [wait:10]who won't even try to[nl][nl][speed:03]live, is the kind of person I[nl]hate most in this world."
   },
   {
    "id": "D6969",
@@ -3160,7 +3160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ひとの店で何やってんだ",
-   "en": "[speed:04]What're you doing in my shop?"
+   "en": "[speed:04]What're you doing in[nl]someone else's shop?"
   },
   {
    "id": "D6995",
@@ -3224,7 +3224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]蘇摩[color:0]を責めないでやってくれ[nl][nl]いい店を見つけたって教えた時に[nl][wait:10]強いやつらに会ったって[nl][nl]口をすべらせたのは俺だからな",
-   "en": "Don't blame [color:3]Soma[color:0].[nl][nl]When I told him about a nice shop,[nl][wait:10]that he'd meet strong ones there,[nl][nl]I'm the one who let it slip."
+   "en": "Don't blame [color:3]Soma[color:0].[nl][nl]When I told them I'd found a[nl]good shop,[wait:10] I was the one who[nl][nl]let slip I'd met some strong[nl]guys there."
   },
   {
    "id": "D7003",
@@ -3344,7 +3344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それであれだけ素早く動けたのかよ[nl][wait:10]すげえな",
-   "en": "So that's how you moved so fast,[nl][wait:10]huh? Amazing."
+   "en": "And you still moved that fast?![nl][wait:10]That's amazing!"
   },
   {
    "id": "D7018",
@@ -3864,7 +3864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃあ[nl][wait:10][color:1]新種の鬼児[color:0]と会ったってぇのは……",
-   "en": "So then,[nl][wait:10]you met a[color:1] new breed of Oni[color:0]..."
+   "en": "Then the one who met[nl][wait:10]the [color:1]new type of Oni[color:0] is...?"
   },
   {
    "id": "D7083",
@@ -4040,7 +4040,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8][color:1]ハの段階の鬼児[color:0]が[fx8][nl][fx8]なぜこんなに強いんだよ！[fx8]",
-   "en": "[speed:03][fx8][color:1]A rank-Ha Oni[color:0][fx8][nl][fx8]why is it this strong?![fx8]"
+   "en": "[speed:03][fx8]Why is a [color:1]Rank Ha Oni[color:0][fx8][nl][fx8]this strong!?[fx8]"
   },
   {
    "id": "D7105",
@@ -4368,7 +4368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "その探している相手のことが[nl]ここに書かれてるんですか？",
-   "en": "Is the one you're looking for[nl]written about in here?"
+   "en": "Are the ones you're looking for[nl]written about in here?"
   },
   {
    "id": "D7146",
@@ -4392,7 +4392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いいのかな？[nl][nl]読むだけだ[nl][wait:20]というのは嘘で[nl][nl]このまま本を持って[nl]逃げるかもしれない",
-   "en": "Is that okay?[nl][nl]Saying you'll just read it[nl][wait:20]might be a lie,[nl][nl]and you might run off[nl]with this book."
+   "en": "Are you sure?[nl][nl]Saying I'll just read it[nl][wait:20]might be a lie,[nl][nl]and I might just run off[nl]with this book."
   },
   {
    "id": "D7149",
@@ -4960,7 +4960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]包帯見たら、[wait:10]姫が心配するから……",
-   "en": "[speed:05]Because if you saw it,[wait:10][nl]Sakura-hime would worry..."
+   "en": "[speed:05]Because if you saw it,[wait:10][nl]you'd worry, Sakura-hime..."
   },
   {
    "id": "D7220",
@@ -4968,7 +4968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]するよ！[fx8]",
-   "en": "[speed:03][fx8]I'll do it![fx8]"
+   "en": "[speed:03][fx8]Of course I worry![fx8]"
   },
   {
    "id": "D7221",
@@ -5088,7 +5088,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[wait:10]笑っててもちがう事考えてる",
-   "en": "But,[wait:10] even while smiling,[nl]he's thinking of something else."
+   "en": "But,[wait:10] even when you're smiling,[nl]you're thinking of something else."
   },
   {
    "id": "D7236",
