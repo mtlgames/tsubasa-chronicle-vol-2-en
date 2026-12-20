@@ -41,8 +41,8 @@
     {
       "phase": 6,
       "name": "Translate",
-      "check": "python -X utf8 tools/batches.py check",
-      "passes": false
+      "check": "python -X utf8 tools/phase6_check.py",
+      "passes": true
     },
     {
       "phase": 7,

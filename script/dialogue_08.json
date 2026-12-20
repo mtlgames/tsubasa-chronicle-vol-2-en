@@ -72,7 +72,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]くっ……[nl][wait:20]ここまで強いとは…[nl][nl]だが…[nl][speed:03][wait:20]まだ私にはこの力がある！[nl][nl][fx8]さぁ、最強の魔物よ！[nl][wait:20]出てくるのだ！[fx8]",
-   "en": "[speed:04]Kuh...[nl][wait:20]To think you were this strong...[nl][nl]But...[nl][speed:03][wait:20]I still have this power![nl][nl][fx8]Now, strongest monster![nl][wait:20]Come forth![fx8]"
+   "en": "[speed:04]Ngh...[nl][wait:20]To think you were this strong...[nl][nl]But...[nl][speed:03][wait:20]I still have this power![nl][nl][fx8]Now, strongest monster![nl][wait:20]Come forth![fx8]"
   },
   {
    "id": "D7709",
@@ -152,7 +152,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx1:60][fx8]うわぁぁぁぁぁ！！！[fx8][fx1:00]",
-   "en": "[fx1:60][fx8]Uwaaaaaaah!!![fx8][fx1:00]"
+   "en": "[fx1:60][fx8]Aaaaaaaaah!!![fx8][fx1:00]"
   },
   {
    "id": "D7719",
@@ -208,7 +208,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]きっとあなたには[nl]私の姿が見えないでしょう",
-   "en": "[speed:04]You probably can't see me,[nl]can you?"
+   "en": "[speed:04]I imagine you cannot see[nl]my form."
   },
   {
    "id": "D7726",
@@ -672,7 +672,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "オーダーよろしいですか？[nl][nl][wait:20]では[color:1]おいしいアイス[color:0]を[nl]お願いします",
-   "en": "May I order?[nl][nl][wait:20]Then I'd like the [color:1]Yummy Ice Cream[color:0],[nl]please."
+   "en": "May I order?[nl][nl][wait:20]Then I'd like the [color:1]tasty ice cream[color:0],[nl]please."
   },
   {
    "id": "D7784",
@@ -680,7 +680,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]おいしいアイス[color:0]ですね",
-   "en": "[color:1]Yummy Ice Cream[color:0], right?"
+   "en": "[color:1]Tasty ice cream[color:0], right?"
   },
   {
    "id": "D7785",
@@ -736,7 +736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]とてもおいしそうですね！[nl][wait:20]では、さっそくいただきます",
-   "en": "[speed:03]That looks delicious![nl][wait:20]Let me dig in right away."
+   "en": "[speed:03]That looks delicious![nl][wait:20]Well then, I shall begin at once."
   },
   {
    "id": "D7792",
@@ -760,7 +760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]素晴らしいです！[fx8][nl][nl]しっかりていねいに調理された[nl]真心のこもった優しい味…[nl][nl]さすが噂のお店ですね[nl][wait:20]本当においしかったです",
-   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste...[nl][nl]The shop from the rumors![nl][wait:20]It was truly delicious."
+   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Cooked so carefully,[nl]a gentle, heartfelt taste...[nl][nl]Just like the rumors said![nl][wait:20]It was truly delicious."
   },
   {
    "id": "D7795",
@@ -2056,7 +2056,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よぅ！邪魔するぜ",
-   "en": "Yo! I'm comin' in!"
+   "en": "Yo! Mind if I drop in?"
   },
   {
    "id": "D7957",
@@ -2256,7 +2256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]んー…うまい！[nl][nl]次もうまいお菓子、期待してるよ[nl][wait:20]じゃ、またな、ごちそうさん",
-   "en": "[speed:04]Mmm... good![nl][nl]I'll expect more good sweets![nl][wait:20]See you, and thanks for the meal."
+   "en": "[speed:04]Mmm... good![nl][nl]Looking forward to more sweets![nl][wait:20]See you, and thanks for the meal."
   },
   {
    "id": "D7982",
@@ -2648,7 +2648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やったぁ、ありがとう！[nl][wait:20]次もおいしいお菓子、期待してるね！",
-   "en": "Yay, thank you![nl][wait:20]I'll expect more good sweets!"
+   "en": "Yay, thank you![nl][wait:20]Can't wait for more tasty sweets!"
   },
   {
    "id": "D8031",
@@ -2760,7 +2760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やったぁ、ありがとう！[nl][wait:20]次もおいしいお菓子、期待してるね！",
-   "en": "Yay, thank you![nl][wait:20]I'll expect more good sweets!"
+   "en": "Yay, thank you![nl][wait:20]Can't wait for more tasty sweets!"
   },
   {
    "id": "D8045",
@@ -2856,7 +2856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Yes, it's good![nl][nl]I'll expect more good sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8057",
@@ -3536,7 +3536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よぅ！邪魔するぜ",
-   "en": "Yo! I'm comin' in!"
+   "en": "Yo! Mind if I drop in?"
   },
   {
    "id": "D8142",
@@ -3752,7 +3752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "次もうまいお菓子、期待してるよ[nl][wait:20]じゃ、またな、ごちそうさん",
-   "en": "I'll expect more good sweets![nl][wait:20]See you, and thanks for the meal."
+   "en": "Looking forward to more sweets![nl][wait:20]See you, and thanks for the meal."
   },
   {
    "id": "D8169",
@@ -3856,7 +3856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "次もうまいお菓子、期待してるよ[nl][wait:20]じゃ、またな、ごちそうさん",
-   "en": "I'll expect more good sweets![nl][wait:20]See you, and thanks for the meal."
+   "en": "Looking forward to more sweets![nl][wait:20]See you, and thanks for the meal."
   },
   {
    "id": "D8182",
@@ -3944,7 +3944,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]んー…うまい！[nl][nl]次もうまいお菓子、期待してるよ[nl][wait:20]じゃ、またな、ごちそうさん",
-   "en": "[speed:04]Mmm... good![nl][nl]I'll expect more good sweets![nl][wait:20]See you, and thanks for the meal."
+   "en": "[speed:04]Mmm... good![nl][nl]Looking forward to more sweets![nl][wait:20]See you, and thanks for the meal."
   },
   {
    "id": "D8193",
@@ -4336,7 +4336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やったぁ、ありがとう！[nl][wait:20]次もおいしいお菓子、期待してるね！",
-   "en": "Yay, thank you![nl][wait:20]I'll expect more good sweets!"
+   "en": "Yay, thank you![nl][wait:20]Can't wait for more tasty sweets!"
   },
   {
    "id": "D8242",
@@ -4448,7 +4448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やったぁ、ありがとう！[nl][wait:20]次もおいしいお菓子、期待してるね！",
-   "en": "Yay, thank you![nl][wait:20]I'll expect more good sweets!"
+   "en": "Yay, thank you![nl][wait:20]Can't wait for more tasty sweets!"
   },
   {
    "id": "D8256",
@@ -4544,7 +4544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Yes, it's good![nl][nl]I'll expect more good sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8268",
@@ -5456,7 +5456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]とてもおいしそうですね！[nl][wait:20]では、さっそくいただきます",
-   "en": "[speed:03]That looks delicious![nl][wait:20]Let me dig in right away."
+   "en": "[speed:03]That looks delicious![nl][wait:20]Well then, I shall begin at once."
   },
   {
    "id": "D8382",
@@ -6648,7 +6648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やったぁ、ありがとう！[nl][wait:20]次もおいしいお菓子、期待してるね！",
-   "en": "Yay, thank you![nl][wait:20]I'll expect more good sweets!"
+   "en": "Yay, thank you![nl][wait:20]Can't wait for more tasty sweets!"
   },
   {
    "id": "D8531",
@@ -6760,7 +6760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やったぁ、ありがとう！[nl][wait:20]次もおいしいお菓子、期待してるね！",
-   "en": "Yay, thank you![nl][wait:20]I'll expect more good sweets!"
+   "en": "Yay, thank you![nl][wait:20]Can't wait for more tasty sweets!"
   },
   {
    "id": "D8545",
@@ -6856,7 +6856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、おいしい！[nl][nl]次もおいしいお菓子、期待してるね！[nl]それじゃ、ごちそうさま[nl][wait:20]またね、[color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[speed:04]Yes, it's good![nl][nl]I'll expect more good sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty[color:0]!"
+   "en": "[speed:04]Mm, it's tasty![nl][nl]Can't wait for more tasty sweets![nl][nl]Well then, thanks for the treat![nl][wait:20]See you, [color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D8557",
@@ -7536,7 +7536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]また食べに来るぜ！[nl][wait:20]じゃ、うまいお菓子ありがとうな[nl][nl]あ、[color:3]ちっこいわんこ[color:0]にも[nl]よろしく言っといてくれ！",
-   "en": "[speed:04]I'll come eat again![nl][wait:20]Thanks for the great treat![nl][nl]Oh, give my best to the[nl][color:3]Little Doggy[color:0] too!"
+   "en": "[speed:04]I'll come back to eat again![nl][wait:20]Thanks for the tasty sweets![nl][nl]Oh, tell [color:3]Little Puppy[color:0][nl]I said hi, okay!"
   },
   {
    "id": "D8642",
@@ -7608,7 +7608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、うまい！[nl][nl]また来るから次もうまいお菓子[nl]期待してるぜ[nl][nl]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Yeah, tasty![nl][nl]I'll be back, so I expect[nl]more good sweets next time![nl][nl]Well then, see ya, thanks!"
+   "en": "[speed:04]Yeah, tasty![nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Well then, see ya, thanks!"
   },
   {
    "id": "D8651",
@@ -7864,7 +7864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]まぁ、とてもおいしそうですね[nl][wait:20]それでは、さっそくいただきます",
-   "en": "[speed:03]My, that looks so delicious![nl][wait:20]Let me dig in right away."
+   "en": "[speed:03]My, that looks so delicious![nl][wait:20]Well then, let me have a taste."
   },
   {
    "id": "D8683",
@@ -8328,7 +8328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]また食べに来るぜ！[nl][wait:20]じゃ、うまいお菓子ありがとうな[nl][nl]あ、[color:3]ちっこいわんこ[color:0]にも[nl]よろしく言っといてくれ！",
-   "en": "[speed:04]I'll come eat again![nl][wait:20]Thanks for the great treat![nl][nl]Oh, give my best to the[nl][color:3]Little Doggy[color:0] too!"
+   "en": "[speed:04]I'll come back to eat again![nl][wait:20]Thanks for the tasty sweets![nl][nl]Oh, tell [color:3]Little Puppy[color:0][nl]I said hi, okay!"
   },
   {
    "id": "D8741",
@@ -8400,7 +8400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、うまい！[nl][nl]こんど来る時はできたら[color:1]生クリーム[color:0]をいっぱい入れてくれよな[nl][nl]次もうまいお菓子期待してるぜ[nl][wait:20]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Yeah, tasty![nl][nl]Next time, put lots of [color:1]fresh cream[color:0][nl]in it if you can.[nl][nl]I expect more good sweets.[nl][wait:20]Well then, see ya, thanks!"
+   "en": "[speed:04]Yeah, tasty![nl][nl]Next time, put lots of [color:1]fresh cream[color:0][nl]in it if you can.[nl][nl]Keep the good sweets comin'.[nl][wait:20]Well then, see ya, thanks!"
   },
   {
    "id": "D8750",
@@ -8488,7 +8488,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、うまい！[nl][nl]また来るから次もうまいお菓子[nl]期待してるぜ[nl][nl]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Yeah, tasty![nl][nl]I'll be back, so I expect[nl]more good sweets next time![nl][nl]Well then, see ya, thanks!"
+   "en": "[speed:04]Yeah, tasty![nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Well then, see ya, thanks!"
   },
   {
    "id": "D8761",
@@ -8576,7 +8576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]オーダーとは違うけど[nl]うまいなーこれ[nl][nl]また来るから次もうまいお菓子[nl]期待してるぜ[nl][nl]できたら[color:1]チョコレート[color:0]を[nl]減らしてみてくれよな[nl][nl]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Not what I ordered, but[nl]this is tasty.[nl][nl]I'll be back, so I expect[nl]more good sweets next time![nl][nl]Try using less [color:1]chocolate[color:0][nl]if you can.[nl][nl]Well then, see ya, thanks!"
+   "en": "[speed:04]Not what I ordered, but[nl]this is tasty.[nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Try using less [color:1]chocolate[color:0][nl]if you can.[nl][nl]Well then, see ya, thanks!"
   },
   {
    "id": "D8772",
@@ -8664,7 +8664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]オーダーとは違うけど[nl]うまいなーこれ[nl][nl]また来るから次もうまいお菓子[nl]期待してるぜ[nl][nl]できたら[color:1]カスタード[color:0]を[nl]いっぱい入れてくれよな[nl][nl]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Not what I ordered, but[nl]this is tasty.[nl][nl]I'll be back, so I expect[nl]more good sweets next time![nl][nl]Put in lots of [color:1]custard[color:0][nl]if you can.[nl][nl]Well then, see ya, thanks!"
+   "en": "[speed:04]Not what I ordered, but[nl]this is tasty.[nl][nl]I'll be back, so keep the good[nl]sweets comin', okay?[nl][nl]Put in lots of [color:1]custard[color:0][nl]if you can.[nl][nl]Well then, see ya, thanks!"
   },
   {
    "id": "D8783",

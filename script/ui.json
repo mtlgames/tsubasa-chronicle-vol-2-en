@@ -2911,7 +2911,7 @@
    "box": "ui",
    "max": 38,
    "jp": "力の証",
-   "en": "Proof of Strength"
+   "en": "Crest of Strength"
   },
   {
    "id": "U0804",
@@ -3735,7 +3735,7 @@
    "box": "ui",
    "max": 38,
    "jp": "怪力の証",
-   "en": "Proof of Might"
+   "en": "Crest of Might"
   },
   {
    "id": "U0B48",
@@ -4039,7 +4039,7 @@
    "box": "ui",
    "max": 38,
    "jp": "守りの証",
-   "en": "Proof of Protection"
+   "en": "Crest of Protection"
   },
   {
    "id": "U0D10",
@@ -4151,7 +4151,7 @@
    "box": "ui",
    "max": 38,
    "jp": "鉄壁の証",
-   "en": "Proof of Ironwall"
+   "en": "Crest of Ironwall"
   },
   {
    "id": "U0DB8",
@@ -4207,7 +4207,7 @@
    "box": "ui",
    "max": 38,
    "jp": "守護の証",
-   "en": "Proof of Guardianship"
+   "en": "Crest of Guardianship"
   },
   {
    "id": "U0E0C",
@@ -4535,7 +4535,7 @@
    "box": "ui",
    "max": 38,
    "jp": "必殺の証",
-   "en": "Proof of Lethality"
+   "en": "Crest of Lethality"
   },
   {
    "id": "U0FF8",
@@ -6455,7 +6455,7 @@
    "box": "ui",
    "max": 38,
    "jp": "俺は誰よりも",
-   "en": "More than anyone, I..."
+   "en": "More than anyone else..."
   },
   {
    "id": "U1C58",
@@ -7391,7 +7391,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ムース・ショコラ",
-   "en": "Chocolate Mousse"
+   "en": "Mousse au Chocolat"
   },
   {
    "id": "U23F4",
@@ -7463,7 +7463,7 @@
    "box": "ui",
    "max": 38,
    "jp": "フォレ・ノワール",
-   "en": "Black Forest"
+   "en": "Foret Noire"
   },
   {
    "id": "U24A8",
@@ -7599,7 +7599,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ダブルアタック時",
-   "en": "on Double Attack"
+   "en": "On Double Attack"
   },
   {
    "id": "U25FC",
@@ -7847,7 +7847,7 @@
    "box": "ui",
    "max": 38,
    "jp": "■グラフィック制作",
-   "en": "* Graphic Production"
+   "en": "# Graphic Production"
   },
   {
    "id": "U2868",
@@ -8095,7 +8095,7 @@
    "box": "ui",
    "max": 38,
    "jp": "セーブができないよ。",
-   "en": "You can't save."
+   "en": "Oh no, you can't save!"
   },
   {
    "id": "U2ADC",
@@ -8303,7 +8303,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ルームを探してるよ。",
-   "en": "Searching for a room."
+   "en": "Mokona's looking for a room!"
   },
   {
    "id": "U2D4C",
@@ -8327,7 +8327,7 @@
    "box": "ui",
    "max": 38,
    "jp": "参加者を見つけたの。",
-   "en": "Found some players."
+   "en": "Mokona found some players!"
   },
   {
    "id": "U2D94",
@@ -8335,7 +8335,7 @@
    "box": "ui",
    "max": 38,
    "jp": "通信相手を選んでね。",
-   "en": "Choose an opponent."
+   "en": "Pick an opponent, okay?"
   },
   {
    "id": "U2DAC",
@@ -8399,7 +8399,7 @@
    "box": "ui",
    "max": 38,
    "jp": "■パッケージイラスト",
-   "en": "* Package Illustration"
+   "en": "# Package Illustration"
   },
   {
    "id": "U2E6C",
@@ -8407,7 +8407,7 @@
    "box": "ui",
    "max": 38,
    "jp": "タルト・オ・ポワール",
-   "en": "Pear Tart"
+   "en": "Tarte aux Poires"
   },
   {
    "id": "U2E84",
@@ -8527,7 +8527,7 @@
    "box": "ui",
    "max": 38,
    "jp": "■スペシャルサンクス",
-   "en": "* Special Thanks"
+   "en": "# Special Thanks"
   },
   {
    "id": "U2FEC",
@@ -8535,7 +8535,7 @@
    "box": "ui",
    "max": 38,
    "jp": "データをロードしたよ。",
-   "en": "Data loaded."
+   "en": "Mokona loaded the data!"
   },
   {
    "id": "U3004",
@@ -8655,7 +8655,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ムース・フランボワーズ",
-   "en": "Raspberry Mousse"
+   "en": "Mousse Framboise"
   },
   {
    "id": "U316C",
@@ -8759,7 +8759,7 @@
    "box": "ui",
    "max": 38,
    "jp": "参加者を募集してるよ。",
-   "en": "Recruiting players."
+   "en": "Mokona's looking for players!"
   },
   {
    "id": "U32A4",
@@ -8823,7 +8823,7 @@
    "box": "ui",
    "max": 38,
    "jp": "■パッケージマニュアル",
-   "en": "* Package Manual"
+   "en": "# Package Manual"
   },
   {
    "id": "U3364",
@@ -8911,7 +8911,7 @@
    "box": "ui",
    "max": 38,
    "jp": "この生地をどうしよう？",
-   "en": "What shall I do with this dough?"
+   "en": "What should I do with this dough?"
   },
   {
    "id": "U346C",
@@ -8927,7 +8927,7 @@
    "box": "ui",
    "max": 38,
    "jp": "どうやって焼こうかな？",
-   "en": "How shall I bake it?"
+   "en": "How should I bake it?"
   },
   {
    "id": "U349C",
@@ -8935,7 +8935,7 @@
    "box": "ui",
    "max": 38,
    "jp": "データをロードしてるの。",
-   "en": "Loading the data now."
+   "en": "Mokona's loading the data..."
   },
   {
    "id": "U34B8",
@@ -8943,7 +8943,7 @@
    "box": "ui",
    "max": 38,
    "jp": "データが読めなかったの。",
-   "en": "Couldn't read the data."
+   "en": "Mokona couldn't read the data..."
   },
   {
    "id": "U34D4",
@@ -9127,7 +9127,7 @@
    "box": "ui",
    "max": 38,
    "jp": "材料がなくなっちゃった…",
-   "en": "Out of ingredients..."
+   "en": "Oh no, I'm out of ingredients..."
   },
   {
    "id": "U3758",
@@ -9367,7 +9367,7 @@
    "box": "ui",
    "max": 38,
    "jp": "通信相手の操作を待ってるの。",
-   "en": "Waiting for the opponent."
+   "en": "Waiting for the other player..."
   },
   {
    "id": "U3AC4",
@@ -9391,7 +9391,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日はお料理の研究をしよう！",
-   "en": "Today, let's study cooking!"
+   "en": "Let's work on new recipes today!"
   },
   {
    "id": "U3B24",
@@ -9423,7 +9423,7 @@
    "box": "ui",
    "max": 38,
    "jp": "誰からオーダーを取ろうかな？",
-   "en": "Whose order shall I take?"
+   "en": "Whose order should I take?"
   },
   {
    "id": "U3BA4",
@@ -9431,7 +9431,7 @@
    "box": "ui",
    "max": 38,
    "jp": "メモリーカードが見つからないの",
-   "en": "Can't find the memory card."
+   "en": "Mokona can't find the memory card!"
   },
   {
    "id": "U3BC4",
@@ -9479,7 +9479,7 @@
    "box": "ui",
    "max": 38,
    "jp": "セーブデータが破損しているよ。",
-   "en": "Save data is corrupted."
+   "en": "Oh no, the save data is corrupted!"
   },
   {
    "id": "U3C84",
@@ -9535,7 +9535,7 @@
    "box": "ui",
    "max": 38,
    "jp": "■エグゼクティブ　プロデューサー",
-   "en": "* Executive Producer"
+   "en": "# Executive Producer"
   },
   {
    "id": "U3D80",
@@ -9799,7 +9799,7 @@
    "box": "ui",
    "max": 38,
    "jp": "あ、できたみたい[u2][u0]どんなものができたかな？",
-   "en": "Ah, it seems done![u2][u0]I wonder what I made?"
+   "en": "Oh, looks like it's done![u2][u0]I wonder how it turned out?"
   },
   {
    "id": "U42DC",
@@ -10295,7 +10295,7 @@
    "box": "ui",
    "max": 38,
    "jp": "油断するといやな事がおこるかも[u2][u2]時間に余裕を持って、落ち着いて[u2]行動してね[u2]",
-   "en": "Carelessness may bring bad luck.[u2][u2]Give yourself plenty of time[u2]and act with calm.[u2]"
+   "en": "Being careless might bring bad luck![u2][u2]Give yourself plenty of time[u2]and stay calm, okay?[u2]"
   },
   {
    "id": "U5388",
@@ -10311,7 +10311,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お勉強が進まなくなったときは、[u2]軽く身体を動かしてみて！[u2]時には息抜きも大切だよ[u2]",
-   "en": "When studying stalls,[u2]try light exercise![u2]Breaks are important too.[u2]"
+   "en": "When studying gets stuck,[u2]try moving around a little![u2]Taking breaks is important too![u2]"
   },
   {
    "id": "U5440",
@@ -10319,7 +10319,7 @@
    "box": "ui",
    "max": 38,
    "jp": "暗記をするのに、最高の運勢なの[u2][u2]数字を覚える時は、自分で語呂[u2]合わせを考えてみて",
-   "en": "Best luck for memorizing![u2][u2]When learning numbers, try making[u2]your own wordplay mnemonics."
+   "en": "Great luck for memorizing stuff![u2][u2]When learning numbers, try making[u2]up silly rhymes to remember them!"
   },
   {
    "id": "U549C",
@@ -10447,7 +10447,7 @@
    "box": "ui",
    "max": 38,
    "jp": "何をするにも、[u2]ていねいに行動したほうがいいよ[u2]いい結果を生みそうかも[u2][u2]がんばってみて！[u2]",
-   "en": "In all things,[u2]act with care.[u2]That may bring good results.[u2][u2]Give it your best![u2]"
+   "en": "Whatever you do,[u2]take your time and be careful![u2]It might bring good results.[u2][u2]Go for it![u2]"
   },
   {
    "id": "U5AE4",
@@ -10543,7 +10543,7 @@
    "box": "ui",
    "max": 38,
    "jp": "何をやっても、[u2]何とかなっちゃいそうだよ[u2][u2]でも、これが実力だと思いこまない[u2]よう気をつけてね！[u2]",
-   "en": "Whatever you do,[u2]it seems it will work out.[u2][u2]But don't assume that's skill;[u2]be careful![u2]"
+   "en": "Whatever you do,[u2]it looks like it'll work out![u2][u2]But don't go thinking it's all[u2]your skill, okay?[u2]"
   },
   {
    "id": "U5FFC",
@@ -11568,7 +11568,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、バター、小麦粉、カスタード[u0]　[u0]　[u0]ふっくらと焼き上げた生地の中にクリームを詰めたお菓子。シューとはフランス語でキャベツという意味。",
-   "en": "Ingredients:[u0]Eggs, butter, flour,[u0]custard[u0] [u0] [u0]A treat of puffy baked dough[u0]filled with cream. 'Chou' is[u0]French for cabbage."
+   "en": "Ingredients:[u0]Eggs, butter, flour,[u0]custard[u0] [u0] [u0]A treat of puffy choux dough[u0]filled with cream. 'Chou' is[u0]French for cabbage."
   },
   {
    "id": "UA47C",
@@ -11608,7 +11608,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のラッキーアイテムは、[u2][u1][u1]『目覚まし時計』[u1][u5]なの！[u2][u2]いつもより１０分早くセットして[u2]おくと、いいことがあるかもしれ[u2]ないよ！[u2]",
-   "en": "Today's lucky item is,[u2][u1][u1]'Alarm clock'[u1][u5]![u2][u2]Set it 10 minutes earlier than usual[u2]and something good might happen![u2]"
+   "en": "Today's lucky item is:[u2][u1][u1]'Alarm clock'[u1][u5]![u2][u2]Set it 10 minutes earlier than usual[u2]and something good might happen![u2]"
   },
   {
    "id": "UA794",
@@ -11720,7 +11720,7 @@
    "box": "ui",
    "max": 38,
    "jp": "思ったように物事が進まないかも[u2][u2]一生懸命がんばって[u2]ダメだった時は、[u2]またあとでやってみてね[u2][u2]ウソみたいにカンタンに[u2]できちゃうかもしれないよ！",
-   "en": "Things may not go the way you expect.[u2][u2]When you try your hardest[u2]and it still does not work,[u2]try again later.[u2][u2]It might work out surprisingly[u2]easily!"
+   "en": "Things might not go your way.[u2][u2]If you try your hardest[u2]and it still doesn't work,[u2]try again later![u2][u2]It might be so easy you won't[u2]believe it!"
   },
   {
    "id": "UB074",
@@ -11728,7 +11728,7 @@
    "box": "ui",
    "max": 38,
    "jp": "自分を試される時が来るかも！[u2]でも能力や心の訓練だと思って、[u2]がんばって！[u2][u2]しばらくすると自分のチカラが[u2]強くなっていることに驚くかも[u2]しれないよ！",
-   "en": "The time may come when you are tested![u2]But think of it as training for your[u2]skills and heart, and do your best![u2][u2]After a while, you might be surprised[u2]to find your own strength has grown![u2]"
+   "en": "A time to be tested might come![u2]But think of it as training your[u2]skills and heart, and do your best![u2][u2]After a while, you might be amazed[u2]at how much stronger you've gotten![u2]"
   },
   {
    "id": "UB118",
@@ -11760,7 +11760,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のラッキーアイテムは、[u2][u1][u1]『新聞』[u1][u5]なの！[u2][u2]少しムズカシイかもしれないけど[u2]隅々まで読んでみると、ステキな[u2]発見があるかもしれないよ！[u2]",
-   "en": "Today's lucky item is,[u2][u1][u1]'Newspaper'[u1][u5]![u2][u2]It might be a little hard,[u2]but if you read every corner, you[u2]might find something wonderful![u2]"
+   "en": "Today's lucky item is:[u2][u1][u1]'Newspaper'[u1][u5]![u2][u2]It might be a little hard,[u2]but if you read every corner, you[u2]might find something wonderful![u2]"
   },
   {
    "id": "UB3B4",
@@ -11776,7 +11776,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日は、物事が思った通りに[u2]進まない感じがするかも[u2][u2]でも、それに腹を立てていると[u2]孤立しちゃうよ[u2][u2]次のチャンスに期待して、[u2]今はガマンしてみてね[u2]",
-   "en": "Today it may feel like things are not[u2]going the way you hoped.[u2][u2]But if you get angry about it,[u2]you will end up isolated![u2][u2]Look forward to the next chance,[u2]and be patient for now.[u2]"
+   "en": "Today, things might not go[u2]the way you want.[u2][u2]But if you get mad about it,[u2]you'll end up all alone![u2][u2]Hope for the next chance,[u2]and hang in there for now![u2]"
   },
   {
    "id": "UB504",
@@ -11792,7 +11792,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のラッキーカラーは、[u2][u1][u3]『グレー』[u1][u5]なの！[u2][u2][u1][u3]『薄いグレー』[u1][u5]は愛情を強くするし、[u2][u1][u3]『濃いグレー』[u1][u5]は運を強くするよ",
-   "en": "Today's lucky color is,[u2][u1][u3]'Gray'[u1][u5]![u2][u2][u1][u3]'Light gray'[u1][u5] strengthens love,[u2][u1][u3]'Dark gray'[u1][u5] strengthens luck!"
+   "en": "Today's lucky color is:[u2][u1][u3]'Gray'[u1][u5]![u2][u2][u1][u3]'Light gray'[u1][u5] strengthens love,[u2][u1][u3]'Dark gray'[u1][u5] strengthens luck!"
   },
   {
    "id": "UB65C",
@@ -11800,7 +11800,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のラッキーアイテムは、[u2][u1][u1]『お気に入りの靴』[u1][u5]なの！[u2][u2]ひものついている靴なら、[u2]歩いている途中でほどけないよう、[u2]きつめに結んでおいてね[u2]",
-   "en": "Today's lucky item is,[u2][u1][u1]'Your favorite shoes'[u1][u5]![u2][u2]If they have laces, tie them tight[u2]so they do not come undone[u2]while you walk![u2]"
+   "en": "Today's lucky item is:[u2][u1][u1]'Your favorite shoes'[u1][u5]![u2][u2]If they have laces, tie them tight[u2]so they don't come undone[u2]while you walk![u2]"
   },
   {
    "id": "UB708",
@@ -11816,7 +11816,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは、[u2][u1][u2]『落ち着き』[u1][u5]なの！[u2][u2]静かな所にいると[u2]いい考えが浮かぶかも[u2][u2]でも、[u2]キミ自身も静かに落ち着いて[u2]ないと駄目だよ！",
-   "en": "Today's keyword is,[u2][u1][u2]'Calm'[u1][u5]![u2][u2]In a quiet place, good ideas[u2]might come to you.[u2][u2]But you also have to stay[u2]calm and quiet yourself![u2]"
+   "en": "Today's keyword is:[u2][u1][u2]'Calm'[u1][u5]![u2][u2]In a quiet place, good ideas[u2]might come to you.[u2][u2]But you also have to stay[u2]calm and quiet yourself![u2]"
   },
   {
    "id": "UB860",
@@ -11824,7 +11824,7 @@
    "box": "ui",
    "max": 38,
    "jp": "考えても、考えても、[u2]答えが見つからない時があったら[u2][u2]１度そのことを忘れて、[u2]別のことをやってみて！[u2][u2]フッといいアイディアが浮かぶ[u2]かもしれないよ！[u2]",
-   "en": "If you think and think and still[u2]cannot find an answer,[u2][u2]forget about it for a while[u2]and try doing something else![u2][u2]A good idea might suddenly[u2]pop into your head![u2]"
+   "en": "If you think and think and still[u2]can't find an answer,[u2][u2]forget about it for a while[u2]and try something else![u2][u2]A good idea might just[u2]pop into your head![u2]"
   },
   {
    "id": "UB90C",
@@ -11864,7 +11864,7 @@
    "box": "ui",
    "max": 38,
    "jp": "どちらかを決めないといけない[u2]出来事がありそうなの！[u2][u2]正義感を持って向かっていくと、[u2]みんなからの信頼が集まりそう[u2][u2]好きか嫌いかだけで、[u2]判断しちゃダメだよ！",
-   "en": "Something may happen that forces you[u2]to choose between two things![u2][u2]If you face it with a sense of justice[u2]you will gain everyone's trust.[u2][u2]Do not decide just by whether[u2]you like it or not![u2]"
+   "en": "Looks like you'll have to pick[u2]between two things![u2][u2]If you do what's right,[u2]everyone will start trusting you![u2][u2]Don't decide just by whether[u2]you like it or not!"
   },
   {
    "id": "UBC84",
@@ -11880,7 +11880,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のラッキーアイテムは、[u2][u1][u1]『角砂糖』[u1][u5]なの！[u2][u2]もしもおうちになかったら、[u2][u1][u1]『スティックシュガー』[u1][u5]でもいいよ[u2]温かいお飲物に入れてね！",
-   "en": "Today's lucky item is,[u2][u1][u1]'Sugar cubes'[u1][u5]![u2][u2]If you do not have any at home,[u2][u1][u1]'Sugar sticks'[u1][u5] are fine too.[u2]Put one in a warm drink!"
+   "en": "Today's lucky item is:[u2][u1][u1]'Sugar cubes'[u1][u5]![u2][u2]If you don't have any at home,[u2][u1][u1]'Sugar sticks'[u1][u5] are fine too.[u2]Put one in a warm drink!"
   },
   {
    "id": "UBDEC",
@@ -11912,7 +11912,7 @@
    "box": "ui",
    "max": 38,
    "jp": "近いうちにライバルが現れるかも[u2][u2]その人を認めて目標にすることで[u2]チカラがつきそうなの[u2][u2]挑戦的な態度は、[u2]せっかくのチャンスを逃すことに[u2]なるから気をつけて！[u2]",
-   "en": "A rival may appear before long.[u2][u2]If you accept that person as a goal,[u2]it should make you stronger.[u2][u2]A defiant attitude may make you miss[u2]a precious chance, so be careful![u2]"
+   "en": "A rival might show up soon![u2][u2]If you respect them and aim to match[u2]them, you'll get stronger.[u2][u2]Acting all defiant could make you[u2]miss a great chance, so be careful![u2]"
   },
   {
    "id": "UC0BC",
@@ -11968,7 +11968,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、牛乳、バター、[u0]小麦粉、ゼラチン、[u0]チョコレート、[u0]フルーツ[u0]　[u0]熱帯という名の付いたお菓子。へーゼルナッツが入ったチョコレート風味の生地とバナナのムースが特徴。",
-   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]flour, gelatin,[u0]chocolate,[u0]fruit[u0][u0]A dessert named 'Tropical'.[u0]It features a chocolate-flavored[u0]batter with hazelnuts and[u0]banana mousse."
+   "en": "Ingredients:[u0]Eggs, milk, butter,[u0]flour, gelatin,[u0]chocolate,[u0]fruit[u0][u0]A dessert named for the tropics.[u0]It features a chocolate-flavored[u0]batter with hazelnuts and[u0]banana mousse."
   },
   {
    "id": "UC5D4",
@@ -12008,7 +12008,7 @@
    "box": "ui",
    "max": 38,
    "jp": "どちらがいいか迷いそうなの！[u2][u2]迷った時は、怠け心をださないで[u2]「難しそう」と感じる方に歩いて[u2]いくといいかもしれないよ[u2][u2]ラクそうな方に行くと、[u2]あとで後悔することになるかも！",
-   "en": "You may be unsure which is better![u2][u2]When in doubt, do not give in to[u2]laziness; it may be better to walk[u2]toward the one that seems \"hard.\"[u2][u2]If you take the easier-looking path,[u2]you may regret it later!"
+   "en": "You might not know which to pick![u2][u2]When you're not sure, don't[u2]be lazy--try going for the one[u2]that looks \"hard\"![u2][u2]If you take the easy-looking way,[u2]you might regret it later!"
   },
   {
    "id": "UC99C",
@@ -12016,7 +12016,7 @@
    "box": "ui",
    "max": 38,
    "jp": "予定がはずれて[u2]がっかりすることがありそうなの[u2][u2]でもね、泣いたり怒ったりすると[u2]わがままな人だと思われるから、[u2]試練だと思ってガマンしてみて[u2][u2]きっと忘れたころに実現するよ[u2]",
-   "en": "Plans may fall through and leave you[u2]feeling disappointed.[u2][u2]But you know, if you cry or get angry,[u2]people may think you are selfish,[u2]so think of it as a trial and[u2]be patient.[u2][u2]It will surely come true when you[u2]have forgotten all about it."
+   "en": "Plans might fall through and leave[u2]you feeling let down.[u2][u2]But if you cry or get angry,[u2]people might think you're selfish,[u2]so think of it as a trial and[u2]hang in there.[u2][u2]It'll come true for sure once[u2]you've forgotten all about it."
   },
   {
    "id": "UCA60",
@@ -12152,7 +12152,7 @@
    "box": "ui",
    "max": 38,
    "jp": "いいことも、悪いことも、[u2]少しずつ積み重なって[u2]大きくなっていくの[u2][u2]もしも、それが悪いことなら、[u2]今のうちにやめないと、[u2]取り返しがつかなくなるよ[u2][u2]思い当たることがないか、[u2]よく考えてみて！[u2]",
-   "en": "Both good things and bad things[u2]pile up little by little and[u2]grow bigger.[u2][u2]If it is something bad,[u2]you must stop it now, or it will[u2]become impossible to undo.[u2][u2]Think carefully whether anything[u2]comes to mind![u2]"
+   "en": "Good things and bad things[u2]pile up little by little and[u2]get bigger.[u2][u2]If it's something bad, stop now[u2]before it's too late to fix![u2][u2]Think hard about whether[u2]anything comes to mind![u2]"
   },
   {
    "id": "UD834",
