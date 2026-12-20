@@ -32,7 +32,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よぅ！邪魔するぜ",
-   "en": "Yo! Excuse the intrusion."
+   "en": "Yo! I'm comin' in!"
   },
   {
    "id": "D8804",
@@ -3048,7 +3048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よぅ！邪魔するぜ",
-   "en": "Yo! Excuse the intrusion."
+   "en": "Yo! I'm comin' in!"
   },
   {
    "id": "D9181",
@@ -5920,7 +5920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "よぅ！邪魔するぜ",
-   "en": "Yo! Excuse the intrusion."
+   "en": "Yo! I'm comin' in!"
   },
   {
    "id": "D9540",
@@ -6776,7 +6776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お勘定、ここにおいてくで…ほなな",
-   "en": "I'll leave the bill here...[nl]See you around."
+   "en": "I'll leave the payment here...[nl]See you around."
   },
   {
    "id": "D9647",
@@ -8232,7 +8232,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ん〜〜[nl][nl]どれもおいしいけど[nl][wait:20]これも最高〜〜！[nl][nl]次は[color:1]クリームチーズ[color:0]を加えてくれたらもっと最高になるかも！[nl][nl]試してみてほしいな[nl][wait:20]だめ？",
-   "en": "[speed:04]Mmm~[nl][nl]They're all good, but[nl][wait:20]this is great too![nl][nl]With [color:1]cream cheese[color:0] added next time,[nl]it might be even better![nl][nl]I'd love it if you'd try it.[nl][wait:20]Please?"
+   "en": "[speed:04]Mmm~[nl][nl]They're all good, but[nl][wait:20]this is great too![nl][nl]With [color:1]cream cheese[color:0] added next time,[nl]it might be even better![nl][nl]I'd love it if you'd try it.[nl][wait:20]Would you mind?"
   },
   {
    "id": "D9829",

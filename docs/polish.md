@@ -300,3 +300,33 @@ Minor review findings, deferred to one polish pass (translation.md). Tick each [
 - [ ] D7079 - `Done.` sounds like Kurogane finished a task rather than the song ending; `Tell us of` is too formal for Kurogane. Suggest: `[speed:03]It's over.[nl][wait:20]Tell us about the [color:1]new type of Oni[color:0].`
 - [ ] D7125 - Awkward JP clause order ("the one I met in Clow Country, Seishiro-san"). Suggest: `...Why is [color:3]Seishiro-san[color:0],[nl]from [color:6]Clow Country[color:0],[nl][nl]here in another world...?[nl][nl]It's not just a lookalike...[nl][nl]Back there...[nl][wait:30]he really called my name.`
 - [ ] D7189 - Awkward "you can make ... for them too" and `'path'` instead of `"path"` for `「道筋」`. Suggest: `Their limit on how much they can[nl]interfere is no different.[nl][nl]Even if something unexpected[nl]happens,[nl][nl]that too is part of the "path."`
+- [ ] D7291 - Extra `!` placed inside `[color:3]...[color:0]`, producing four marks split across tags Suggest: `[speed:03][fx8][color:3]Fai---[color:0]!!![fx8]`
+- [ ] D7354 - Tense calque: `you were alive` Suggest: `[speed:05]Thank goodness,[wait:10] you're alive...`
+- [ ] D7391 - Typo: comma before capitalized `You` Suggest: `[color:3]Syaoran[color:0] has gotten stronger.[wait:10][nl][wait:20]You must be a good teacher.`
+- [ ] D7409 - Unnatural English `Something's out of Mokona's mouth!` Suggest: `[fx16]Whoa![fx16][nl][wait:20]Something came out of [color:3]Mokona[color:0]'s mouth!` (wrap at 34 chars: `Something came out of[nl][color:3]Mokona[color:0]'s mouth!`)
+- [ ] D7465 - Question missing `?` Suggest: `[speed:03]Did I get him...?!`
+- [ ] D7527 - Added soft `okay?` clashes with the rough boy's voice Suggest: `[speed:03]You tell me too,[wait:10] your real name!`
+- [ ] D7584 - Literal calque `our turn to go!` Suggest: `[speed:03]Now it's our turn to attack!`
+- [ ] D7593 - Stutter punctuated with comma `[fx8]H[fx8],[wait:20] [fx8]hey![fx8]` instead of hyphen Suggest: `[fx8]Ah![fx8][nl][wait:20][fx8]H-[fx8][wait:20][fx8]hey![fx8]`
+- [ ] D7655 - Uses plural `they'll` for a single monster (`it` in surrounding lines) Suggest: `Doesn't look like it'll give[nl]us time to search.`
+- [ ] D7740 - Definite `the sweets made with butter` sounds like one fixed menu item rather than a recipe category hint Suggest: `Everything looks delicious.[nl][wait:20]Um...[nl][nl]Well then, I'd like some[nl][color:1]sweets made with butter[color:0], please.`
+- [ ] D7763 - Stock-phrase calque `Thanks for the meal.` after eating sweets Suggest: `That was lovely.` / `Thank you for the treat.`
+- [ ] D8365, D8408, D8494, D8710 - "excuse me" leave-taking calque; use "I'll be going now." / "I'll be on my way."
+- [ ] D8295, D8307, D8318, D8338, D8584, D8596, D8607, D8694 - "I'll have some" calque; "time to tuck in/dig in", keep old man's voice
+- [ ] D8341 - "Whoa!" too rough for わわ; "Ooh! Delicious!"
+- [ ] D8373 - "Can I order?" -> "May I order?" (match D7783)
+- [ ] D8439, D8611, D8697 - "thanks for the meal" -> "thanks for the treat"
+- [ ] D8530, D8544, D8556, D8650, D8749, D8760, D8771, D8782 - "I'll expect more good sweets" sounds demanding; "Can't wait for more yummy sweets!"
+- [ ] D8568 - stray capital after comma: "Um,[nl][wait:20]were you..."
+- [ ] D8590, D8641, D8688, D8740 - "I'll come eat again" -> "I'll be back for more(!)"
+- [ ] D8641, D8740 - "give my best to the Little Doggy" -> "say hi to [color:3]Little Doggy[color:0] for me too!"
+- [ ] D8662, D8794 - "Do better next time. I'm counting on it." too harsh; "Give it your best next time! I'm looking forward to it."
+- [ ] D9320 - "very delicious" unidiomatic; "My, this looks most delicious."
+- [ ] D9323 - stiff + repeated "wonderful"; "So neatly and carefully prepared... How talented of you to make this!"
+- [ ] D9369, D9487, D9745, D9756 - "I'll come back to eat" calque; "I'll be back again / for more!"
+- [ ] D9412, D9455 - bare "Well then." farewell; "Goodbye." / D9455 "See ya."
+- [ ] D9443 - stiff casual-guy line; "Yeah, that's great flavor. Looking forward to next time!"
+- [ ] D9493, D9504, D9515, D9526 - "Then let's dig in~!" stiff/cutesy; "All right, time to dig in!"
+- [ ] D9530 - comma splice + harsh "what's wrong with you"; "Hey, what happened today? Do better next time. I'm looking forward to it."
+- [ ] D9566, D9579, D9602, D9682, D9696, D9708, D9767, D9816 - "I'll expect more good sweets" demanding, some drop 次も; "Can't wait for more next time!"
+- [ ] D9754 - "try the flavor with custard added" calque; "I'd like to try it with custard added too."

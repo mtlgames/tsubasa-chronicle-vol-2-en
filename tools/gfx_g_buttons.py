@@ -295,6 +295,120 @@ def notice(t):
 asset("notice", 0x020CE37C, 0x600, note="size 0x600; Notice!; word is tiles 16-39 (8 wide), tiles 0-15 leaves untouched")(notice)
 
 
+# ---- deck edit: Done button (編集終了), 88x24 plate = tiles m..m+23 (8 wide) + tiles tl..tl+11 (4 wide)
+DONE_FACE = [5, 6, 5, 6, 7, 5, 6, 6, 6, 7, 5, 6, 7, 5, 5]  # rows 4..18, read off the bare stripes right of the label
+
+
+def done_button(m, tl):
+    def build(t):
+        c = wide(t, m, tl)
+        c.patch_fill(11, 77, 4, 19, lambda x, y: DONE_FACE[y - 4])
+        c.text("Done", 45, 7, 15, outline=1, adv=9, bold=True, clip=(11, 4, 77, 19))
+        return [c]
+    return build
+
+
+asset("db_done_n", 0x020B49A8, 0xC00, note="size 0xC00; Done (deck edit), normal=tiles 0-23+32-43, pressed=tiles 48-71+80-91; 96x24 canvas each")(
+    lambda t: done_button(0, 32)(t) + done_button(48, 80)(t))
+
+
+# ---- cafe/shop buttons: banners (64x24, tiles b..b+23) and short plates (56x24, 7 tiles per row)
+def grid8(t, base, w=8):
+    return Canvas(t, [list(range(base + r * 8, base + r * 8 + w)) for r in range(3)])
+
+
+def vote_scallop(cs, rows=(3, 20), x0=17, x1=64):
+    """the scalloped top/bottom border repeats every 8 px; the label hides different bits in each banner of a family, so
+    take the most common pixel per (row, x mod 8) across the family and restore it under the label"""
+    for y in rows:
+        tab = {}
+        for ph in range(8):
+            vals = [int(c.orig[y, x]) for c in cs for x in range(x0, x1) if x % 8 == ph]
+            tab[ph] = max(set(vals), key=vals.count)
+        for c in cs:
+            c.patch_fill(x0, x1, y, y + 1, lambda x, y_: tab[x % 8])
+
+
+def banner_face(cs):
+    for c in cs:  # rows 4..19 are flat per row at x=12 (clean on every banner)
+        c.patch_fill(11, 64, 4, 20, lambda x, y: cs[0].orig[y, 12])  # banner 0's column: the others' kana touch x=12
+
+
+def cafe_sheet(t):
+    bn = [grid8(t, b) for b in (64, 144, 224)]
+    bp = [grid8(t, b) for b in (104, 184, 264)]
+    out = []
+    for fam in (bn, bp):
+        banner_face(fam)
+        vote_scallop(fam)
+    for c, w in zip(bn + bp, ("Back", "Cook", "Quit") * 2):
+        c.text(w, 36, 7, 15, outline=1, adv=9, bold=True, clip=(14, 4, 64, 20))
+        out.append(c)
+    # OK plates (決定): face rows read off the banner family, interior x 12..44
+    for base, fam in ((0, bn), (32, bp)):
+        out.append(plate(t, base, "OK", [int(fam[0].orig[y, 12]) for y in range(4, 20)]))
+    return out
+
+
+def plate(t, base, word, face, x0=12, x1=45):
+    """56x24 ornate plate: face = flat colour per row 4..19 (rows 3 and 20 repeat face[0]), interior x0..x1-1"""
+    c = grid8(t, base, 7)
+    c.patch_fill(x0, x1, 3, 21, lambda x, y: face[y - 4] if 4 <= y < 20 else face[0])
+    c.text(word, 28, 7, 15, outline=1, adv=9 if len(word) < 3 else 8, bold=True, clip=(x0, 3, x1, 21))
+    return c
+
+
+PLATE_N = [7, 13, 3, 4] + [7] * 9 + [13, 3, 4]
+PLATE_P = [10, 13, 2, 3] + [10] * 9 + [13, 2, 3]
+asset("cafe_quit", 0x02162B28, 0x800, note="size 0x800; Quit normal (tiles 0-22, 7 wide x 3 rows) + pressed (tiles 32-54)")(
+    lambda t: [plate(t, 0, "Quit", PLATE_N, 8, 49), plate(t, 32, "Quit", PLATE_P, 8, 49)])
+
+
+asset("cafe_sheet", 0x02163328, 0x2600, note="size 0x2600; OK x2 (tiles 0, 32; 7 wide), Back/Cook/Quit normal (tiles 64,144,224) + pressed (104,184,264), 8 wide x 3 rows each")(cafe_sheet)
+
+
+# ---- deck edit sort buttons: 12 x (32x24, 4 wide x 3 rows) from tile 64; 6 normal then 6 pressed. 攻 防 LV 属 名 ☆ + 順
+SORT_WORDS = ["ATK", "DEF", "Lv", "Type", "Name", "Cost"]
+
+
+def sort_sheet(t):
+    out = []
+    for k in range(12):
+        b = 64 + 12 * k
+        c = Canvas(t, [list(range(b + 4 * r, b + 4 * r + 4)) for r in range(3)])
+        # light label band (rows 1..14); the glyph strokes are index 1 on it, so the band is the per-row mode of the rest
+        # of the right-hand kanji (x 21..31)
+        tab = []
+        for y in range(1, 15):
+            vals = [int(v) for v in c.orig[y, 21:32] if v != 1]
+            tab.append(max(set(vals), key=vals.count))
+        c.patch_fill(2, 32, 1, 15, lambda x, y: tab[y - 1])
+        w = SORT_WORDS[k % 6]
+        c.text(w, 17, 2, 1, adv=7 if len(w) < 4 else 6, clip=(2, 1, 32, 15))
+        out.append(c)
+    return out
+
+
+asset("sort_sheet", 0x020B5D88, 0x1A00, note="size 0x1A00; sort buttons ATK/DEF/Lv/Type/Name/Cost, normal tiles 64+12k (k0-5) and pressed (k6-11), each 4 wide x 3 rows; hand sprites tiles 0-63 untouched")(sort_sheet)
+
+
+# ---- menu tabs: 64x16 pills stored as two 32x16 pieces (tiles b..b+7 left, b+8..b+15 right; 4 wide x 2 rows each)
+def tab_canvas(t, b):
+    return Canvas(t, [list(range(b, b + 4)) + list(range(b + 8, b + 12)),
+                      list(range(b + 4, b + 8)) + list(range(b + 12, b + 16))])
+
+
+def menu_tab(t, b, word, col, x1):
+    c = tab_canvas(t, b)
+    c.patch_fill(col + 1, x1, 1, 15, lambda x, y: c.orig[y, col])  # vertical shading only: the face is flat across the pill
+    c.text(word, 29, 4, 1, adv=8, clip=(col + 1, 3, x1, 14))
+    return c
+
+
+asset("menu_tabs", 0x020B0828, 0xE00, note="size 0xE00; tab pills Items (tiles 16-31) and Deck (tiles 32-47), each 64x16 = 2 pieces of 4x2 tiles side by side; tiles 0-15 and 48+ untouched (noise block and arrow/hex buttons)")(
+    lambda t: [menu_tab(t, 16, "Items", 5, 54), menu_tab(t, 32, "Deck", 6, 50)])
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--only")

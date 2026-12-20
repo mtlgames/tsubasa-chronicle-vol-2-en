@@ -256,7 +256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、その前に…[nl]あなたにお伝えします[nl][nl][color:1]鬼児狩り[color:0]しか入れない塔に…[nl]すべての情報が…",
-   "en": "But before that...[nl]let me tell you something.[nl][nl]The tower only [color:1]Oni hunters[color:0] can[nl]enter has all the information..."
+   "en": "But before that...[nl]I have something to tell you.[nl][nl]The tower only [color:1]Oni Hunters[color:0] can[nl]enter holds all the information..."
   },
   {
    "id": "D7732",
@@ -392,7 +392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]まぁ、とてもおいしそうですわ！[nl][wait:20]では、さっそくいただきます",
-   "en": "[speed:03]My, that looks delicious![nl][wait:20]Well then, let me dig in."
+   "en": "[speed:03]My, that looks lovely![nl][wait:20]Now, let me have a taste."
   },
   {
    "id": "D7749",
@@ -4984,7 +4984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "代金はここにおいておくわい…[nl][wait:20]ではのぉ",
-   "en": "I'll leave the payment here...[nl][wait:20]Now then."
+   "en": "I'll leave the payment here...[nl][wait:20]Good day, then."
   },
   {
    "id": "D8323",
@@ -7200,7 +7200,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]いや〜おいしいですね〜[nl][nl]ありがとう[nl][wait:20]次回も期待していますよ！",
-   "en": "[speed:04]My, this is delicious~[nl][nl]Thank you.[nl][wait:20]I'll look forward to next time!"
+   "en": "[speed:04]Man, this is delicious~[nl][nl]Thank you.[nl][wait:20]I'll look forward to next time!"
   },
   {
    "id": "D8600",
@@ -7776,7 +7776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こんにちは[nl][wait:20]オーダーよろしいですか？",
-   "en": "Hello![nl][wait:20]Are you ready to order?"
+   "en": "Hello.[nl][wait:20]May I order?"
   },
   {
    "id": "D8672",
@@ -8080,7 +8080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "申し訳ございません[nl][wait:20]調子の悪い日に来てしまって…",
-   "en": "I'm very sorry.[nl][wait:20]I came when you were off today..."
+   "en": "I'm terribly sorry.[nl][wait:20]I came on an off day for you..."
   },
   {
    "id": "D8710",
@@ -8176,7 +8176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[wait:20]今日は、んっとー…[nl][nl][color:1]カスタードたっぷりのシュークリーム[color:0]を頼む！",
-   "en": "[wait:20]Today, umm...[nl][nl]I'll have the [color:1]custard-filled[nl]cream puff[color:0]!"
+   "en": "[wait:20]Today, umm...[nl][nl]I'll have the [color:1]custard-stuffed[nl]cream puff[color:0]!"
   },
   {
    "id": "D8722",
@@ -8184,7 +8184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]カスタードたっぷりのシュークリーム[color:0]ですね",
-   "en": "[color:1]Custard-filled cream puff[color:0],[nl]right?"
+   "en": "[color:1]Custard-stuffed cream puff[color:0],[nl]right?"
   },
   {
    "id": "D8723",

@@ -1216,7 +1216,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]めきょ[fx8]",
-   "en": "[speed:03][fx8]Ta-da![fx8]"
+   "en": "[speed:03][fx8]Bweep![fx8]"
   },
   {
    "id": "D6752",
@@ -5248,7 +5248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "以前の[color:3]小狼[color:0]に移動の力はなかった",
-   "en": "The former [color:3]Syaoran[color:0] had no power[nl]to travel between worlds"
+   "en": "Back then, [color:3]Syaoran[color:0] had no power[nl]to travel between worlds."
   },
   {
    "id": "D7256",
@@ -5392,7 +5392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[wait:10]魔力は使わないって[nl]決めてるんで",
-   "en": "But[wait:10] you've decided not to[nl]use magic."
+   "en": "But[wait:10] I've decided not to[nl]use magic, you see."
   },
   {
    "id": "D7274",
@@ -5440,7 +5440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なーんて思ってたりもしてぇ……",
-   "en": "That's what I've been thinking..."
+   "en": "...Or something like that~"
   },
   {
    "id": "D7280",
@@ -5472,7 +5472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]めきょっ！[fx8]",
-   "en": "[fx8]Crrk![fx8]"
+   "en": "[fx8]Bweep![fx8]"
   },
   {
    "id": "D7284",
@@ -5584,7 +5584,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]ファイさん[color:0]を[color:1]鬼児[color:0]に襲わせたのは[nl]あなたですね",
-   "en": "You're the one who had[nl][color:3]Fai-san[color:0] attacked by an[color:1] Oni-child[color:0],[nl][nl]aren't you?"
+   "en": "You're the one who had [color:3]Fai-san[color:0][nl]attacked by an [color:1]Oni[color:0], aren't you?"
   },
   {
    "id": "D7298",
@@ -5712,7 +5712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:1]鬼児[color:0]は闘うために作られているから[nl]操るのがなかなか難しい[nl][nl]必要のないものを襲ったりね",
-   "en": "[speed:04][color:1]Oni-children[color:0] are made to fight,[nl]so they're quite hard to control.[nl][nl]They even attack things they[nl]don't need to."
+   "en": "[speed:04][color:1]Oni[color:0] are made to fight, so[nl]they're quite hard to control.[nl][nl]They even attack things they[nl]don't need to."
   },
   {
    "id": "D7314",
@@ -5800,7 +5800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]最強の鬼児[color:0]に会うために[nl][wait:10]それを倒す可能性のある[nl][nl]強い者には消えてもらう[nl][wait:30]もちろん君にも……",
-   "en": "To meet the [color:1]strongest Oni-child[color:0],[nl][wait:10]anyone who could defeat it[nl][nl]must disappear.[nl][wait:30]You too, of course..."
+   "en": "To meet the [color:1]strongest Oni[color:0],[nl][wait:10]anyone who could defeat it[nl][nl]must disappear.[nl][wait:30]You too, of course..."
   },
   {
    "id": "D7325",
@@ -6296,7 +6296,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "久しぶりに",
-   "en": "It's been a long while."
+   "en": "For the first time in a while..."
   },
   {
    "id": "D7387",
@@ -6584,7 +6584,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]めきょ！[fx8]",
-   "en": "[fx8]Crrk![fx8]"
+   "en": "[fx8]Bweep![fx8]"
   },
   {
    "id": "D7423",
@@ -6720,7 +6720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "今回もちがいましたか",
-   "en": "A miss again this time, huh."
+   "en": "Not this time either, I see."
   },
   {
    "id": "D7440",
@@ -6768,7 +6768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "僕が立ちされば[nl]ほどなく異変は収まります[nl][nl]ただし実体化した建物や[color:1]鬼児たち[color:0]は[nl]そのまま残るでしょう",
-   "en": "Once I leave,[nl]the anomaly will soon subside.[nl][nl]But materialized buildings[nl]and [color:1]Oni-children[color:0] will remain."
+   "en": "Once I leave,[nl]the anomaly will soon subside.[nl][nl]But materialized buildings[nl]and [color:1]Oni[color:0] will remain."
   },
   {
    "id": "D7446",
@@ -6784,7 +6784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児[color:0]は想像の産物だから[nl][wait:10]現実の世界で倒すことは不可能よ",
-   "en": "[color:1]Oni-children[color:0] are imaginary, so[nl][wait:10]you can't beat them in reality."
+   "en": "[color:1]Oni[color:0] are imaginary, so you[nl][wait:10]can't beat them in reality."
   },
   {
    "id": "D7448",
@@ -7184,7 +7184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]星史郎さん[color:0]って人は[wait:10][color:1]羽根[color:0]の力で[nl]仮想現実を実体化させたけど[nl][nl]たとえ実体がなくたって[nl][wait:10]現実に存在するものは沢山あるわ",
-   "en": "[color:3]Seishiro-san[color:0][wait:10] used the[nl][color:1]feather[color:0]'s power to materialize[nl][nl]virtual reality, but even[nl]without a body, many things[nl][nl][wait:10]exist in reality."
+   "en": "[color:3]Seishiro-san[color:0][wait:10] used the[nl][color:1]feather[color:0]'s power to materialize[nl][nl]virtual reality, but many things[nl][wait:10]without physical form still exist."
   },
   {
    "id": "D7498",
@@ -7384,7 +7384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:170][fx8]モコナ・モドキ・も・ドッキ[wait:03]ドキ[fx8][nl][wait:30][fx16]ぷう！[fx16]",
-   "en": "[close:170][fx8]Mokona Modoki, mo-dokki[wait:03]dokki![fx8][nl][wait:30][fx16]Puu![fx16]"
+   "en": "[close:170][fx8]Mokona's heart goes thump-[wait:03]thump![fx8][nl][wait:30][fx16]Pu![fx16]"
   },
   {
    "id": "D7523",
@@ -7520,7 +7520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]お、[wait:10]お前ら！[fx8]",
-   "en": "[fx8]O-Oi,[wait:10] you guys![fx8]"
+   "en": "[fx8]Y-[wait:10]you guys![fx8]"
   },
   {
    "id": "D7540",
@@ -7568,7 +7568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（あれは…[color:1]鬼児[color:0]…！）",
-   "en": "(That's...[color:1] an Oni-child[color:0]...!)"
+   "en": "(That's... an [color:1]Oni[color:0]...!)"
   },
   {
    "id": "D7546",
@@ -7608,7 +7608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（[color:1]鬼児[color:0]は月の満ち欠けで[nl][fx4]　強[fx4]さが変わる…）",
-   "en": "([color:1]Oni-child[color:0]'s strength[nl][fx4]changes[fx4] with the moon's phases...)"
+   "en": "(An [color:1]Oni[color:0]'s strength changes with[nl][fx4]the [fx4]moon's phases...)"
   },
   {
    "id": "D7551",
@@ -7664,7 +7664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]マイ[fx8][auto:18]",
-   "en": "[speed:03][fx8]Mai[fx8][auto:18]"
+   "en": "[speed:03][fx8]My...[fx8][auto:18]"
   },
   {
    "id": "D7558",
@@ -7768,7 +7768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:1]巧断[color:0]が宿主の意思に反した[nl]行動をすることはない…[nl][nl]けど、[wait:20]俺たちを攻撃したってことは[nl][wait:10]あの黒いやつが影響してるのかもな",
-   "en": "[speed:04]A [color:1]Kudan[color:0] never acts against[nl]its host's will...[nl][nl]But[wait:20] it attacking us means[nl][wait:10]that black thing may affect it."
+   "en": "[speed:04]A [color:1]Kudan[color:0] never acts against[nl]its host's will...[nl][nl]But[wait:20] them attacking us means[nl][wait:10]maybe that black thing got them."
   },
   {
    "id": "D7571",
@@ -7936,7 +7936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]だから、[wait:10]お前…",
-   "en": "[speed:04]So,[wait:10] you..."
+   "en": "[speed:04]I told you,[wait:10] man..."
   },
   {
    "id": "D7592",
@@ -8288,7 +8288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "しかし、[wait:10]領主は倒したはず…",
-   "en": "But[wait:10] we should have defeated[nl]the lord..."
+   "en": "But[wait:10] we already defeated[nl]the lord..."
   },
   {
    "id": "D7636",
@@ -8424,7 +8424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（アレっていうのは[nl][fx4]　[color:1]鬼[fx4]児[color:0]のことだったんだ）",
-   "en": "(So that's what 'that thing'[nl][fx4][color:1]was[fx4]: an[color:0] Oni-child.)"
+   "en": "(So 'that thing' meant[nl][fx4]the [color:1][fx4]Oni[color:0].)"
   },
   {
    "id": "D7653",
@@ -8616,7 +8616,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…[color:1]鬼児[color:0]の情報までもう少しです",
-   "en": "We're nearly at the intel on[nl]the [color:1]Oni-children[color:0]."
+   "en": "...We're almost to the intel[nl]on the [color:1]Oni[color:0]."
   },
   {
    "id": "D7677",
@@ -8800,7 +8800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だから、誰にも疑われることなく[nl][wait:10][color:6]城[color:0]に出入りすることができたのですね",
-   "en": "So you could slip in and out of[nl][wait:10]the [color:6]castle[color:0] unseen by anyone."
+   "en": "So you could come and go from[nl][wait:10]the [color:6]castle[color:0] without suspicion."
   }
  ]
 }

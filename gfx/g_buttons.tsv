@@ -23,3 +23,8 @@ arm9	0x020A178C	gfx/out/g_buttons/hx_end_p.bin	8	size 0x500; End pressed
 arm9	0x020AEF28	gfx/out/g_buttons/dk_back_n.bin	8	size 0x600; Back normal; 88x24 canvas = tiles 0-23 (8 wide) + tiles 32-43 (4 wide)
 arm9	0x020AF528	gfx/out/g_buttons/dk_back_p.bin	8	size 0x600; Back pressed; 88x24 canvas = tiles 0-23 (8 wide) + tiles 32-43 (4 wide)
 arm9	0x020CE37C	gfx/out/g_buttons/notice.bin	8	size 0x600; Notice!; word is tiles 16-39 (8 wide), tiles 0-15 leaves untouched
+arm9	0x020B49A8	gfx/out/g_buttons/db_done_n.bin	8	size 0xC00; Done (deck edit), normal=tiles 0-23+32-43, pressed=tiles 48-71+80-91; 96x24 canvas each
+arm9	0x02162B28	gfx/out/g_buttons/cafe_quit.bin	8	size 0x800; Quit normal (tiles 0-22, 7 wide x 3 rows) + pressed (tiles 32-54)
+arm9	0x02163328	gfx/out/g_buttons/cafe_sheet.bin	8	size 0x2600; OK x2 (tiles 0, 32; 7 wide), Back/Cook/Quit normal (tiles 64,144,224) + pressed (104,184,264), 8 wide x 3 rows each
+arm9	0x020B5D88	gfx/out/g_buttons/sort_sheet.bin	8	size 0x1A00; sort buttons ATK/DEF/Lv/Type/Name/Cost, normal tiles 64+12k (k0-5) and pressed (k6-11), each 4 wide x 3 rows; hand sprites tiles 0-63 untouched
+arm9	0x020B0828	gfx/out/g_buttons/menu_tabs.bin	8	size 0xE00; tab pills Items (tiles 16-31) and Deck (tiles 32-47), each 64x16 = 2 pieces of 4x2 tiles side by side; tiles 0-15 and 48+ untouched (noise block and arrow/hex buttons)

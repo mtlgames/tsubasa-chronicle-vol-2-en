@@ -1,0 +1,9 @@
+ancg	bmp/card_status0.ancg	gfx/out/g_cards/card_status0.ancg	8	Attack (plate tiles 16-31) and Defense (tiles 32-47); plates are 64x16 = 8x2 tiles each; Level and EXP. plates already English
+ancg	bmp/card_joken0.ancg	gfx/out/g_cards/card_joken0.ancg	1	Trigger (発動条件); 80x16 plate = tiles 0-7 + 8-15 side by side + 16-19 cap; tile stream edited as 1-tile-wide raster
+ancg	bmp/card_joken1.ancg	gfx/out/g_cards/card_joken1.ancg	1	Ability (特殊能力, Special Ability will not fit); 80x16 plate = tiles 0-7 + 8-15 + 16-19 cap; tile stream edited as 1-tile-wide raster
+ancg	bmp/font_announce0_2.ancg	gfx/out/g_cards/font_announce0_2.ancg	1	V CARD MATCH (the sheet reads Vカードマッチ, not カードゲット); 4 pieces of 8x4 tiles = 256x32; tile stream edited as 1-tile-wide raster
+ancg	bmp/menu_bot_moco0.ancg	gfx/out/g_cards/menu_bot_moco0.ancg	1	Fortune (モコナ占い); 8x3 + two 4x3 pieces; tile stream edited as 1-tile-wide raster
+ancg	bmp/mes_deck.ancg	gfx/out/g_cards/mes_deck.ancg	32	Notice! + 2 lines (the graphic says 16 cards, not 15)
+ancg	bmp/double01.ancg	gfx/out/g_cards/double01.ancg	32	8bpp 256x224 tutorial diagram: 決定 -> OK, name tags -> Sakura / Syaoran
+ancg	bmp/double02.ancg	gfx/out/g_cards/double02.ancg	32	8bpp 256x224 tutorial diagram: 決定 -> OK, name tags -> Sakura / Syaoran
+ancg	bmp/double03.ancg	gfx/out/g_cards/double03.ancg	32	8bpp 256x224 tutorial diagram: 決定 -> OK, name tags -> Sakura / Syaoran

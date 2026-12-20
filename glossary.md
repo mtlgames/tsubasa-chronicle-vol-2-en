@@ -84,6 +84,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | イの一 / イの二 | I-1 / I-2 | | Oni ranks (I-1 Oni = top rank); ハ rank = Rank Ha | I-no-Ichi, Rank One, foremost Oni-child |
 | 銀竜 | Ginryu | | Kurogane's sword | |
 | 黒わんわん | Kuro-wan-wan | | Fai's nickname for Kurogane | Kuro-wan-pup, Kuro-wanwan |
+| めきょ | Bweep! | | Mokona's eye-pop SFX | Mekyo |
 | 黒網 | Kurogane | | game typo for 黒鋼 | Kuroami |
 | 蒼氷 | Sohi | | Kurogane's sword (Del Rey) | Souhi |
 | 志勇草薙 | Kusanagi Shiyu | | Western order | Shiyuu |
