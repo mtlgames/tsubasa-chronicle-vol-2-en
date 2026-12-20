@@ -152,22 +152,52 @@ def ui_single_line_cells(raw):
     return n
 
 
-def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=None):
-    entries, docs = load_entries()
-    eff = {eid: effective_text(e) for eid, e in entries.items()}
-    # Collect pair cells from dialogue/UI texts and wireless prompts.
-    dlg_ui_texts = [eff[eid] for eid in entries if eid.startswith(("D", "U"))]
-    wireless_texts = [eff[eid] for eid in entries if eid.startswith("W")]
-    codec = make_codec(dlg_ui_texts, wireless_texts)
-    if verbose:
-        print("final font pair cells:", len(codec.pairs))
+def _pack_item_desc_grid(text):
+    """Pack a [u0]-separated item description (<=3 lines x <=24 chars) into flat 12-cell rows for 0x020227D0.
 
+    0x020227D0 stops on any halfword >= 0x8000 (including [u0] = 0xFFFE) and blits 12 cells per OAM row strip.
+    """
+    lines = text.split("[u0]")
+    if len(lines) > 3:
+        raise ValueError(f"item description has {len(lines)} lines > 3: {text!r}")
+    out = []
+    for i, line in enumerate(lines):
+        if len(line) > 24:
+            raise ValueError(f"item description line exceeds 24 chars ({len(line)}): {line!r}")
+        if i < len(lines) - 1:
+            out.append(line.ljust(24))
+        else:
+            out.append(line)
+    return "".join(out)
+
+
+def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=None):
     orig = ROM_PATH.read_bytes()
     rom = ndspy.rom.NintendoDSRom(orig)
     orig_arm9 = bytes(rom.arm9)
     arm9 = bytearray(orig_arm9)
     ov = {fid: bytes(rom.files[fid]) for fid in range(11)}
     orig_sizes = {fid: len(ov[fid]) for fid in range(11)}
+
+    # Identify the 26 item description UI entries (0x020901A4) rendered by 0x020227D0 in 3x12-cell strips.
+    item_desc_eids = {
+        f"U{struct.unpack_from('<I', orig_arm9, 0x901A4 + i * 4)[0] - extract.OVA:04X}"
+        for i in range(26)
+    }
+
+    entries, docs = load_entries()
+    eff = {}
+    for eid, e in entries.items():
+        t = effective_text(e)
+        if eid in item_desc_eids:
+            t = _pack_item_desc_grid(t)
+        eff[eid] = t
+    # Collect pair cells from dialogue/UI texts and wireless prompts.
+    dlg_ui_texts = [eff[eid] for eid in entries if eid.startswith(("D", "U"))]
+    wireless_texts = [eff[eid] for eid in entries if eid.startswith("W")]
+    codec = make_codec(dlg_ui_texts, wireless_texts)
+    if verbose:
+        print("final font pair cells:", len(codec.pairs))
 
     writes = []
 
@@ -218,12 +248,14 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
     starts, refs, base_refs = extract.scan_ui_starts(orig_arm9, orig_sizes[0])
     ui_items = []
     ui_cells = {}
+    ui_raw = {}
     ui_raw_by_va = {}
     for old_off in starts:
         eid = f"U{old_off:04X}"
         raw = codec.encode(eff[eid], "ui")
         ui_items.append((old_off, eid, raw))
         ui_cells[eid] = ui_single_line_cells(raw)
+        ui_raw[eid] = raw
         ui_raw_by_va[extract.OVA + old_off] = (eid, raw)
     assert len(ui_items) == len([k for k in entries if k.startswith("U")])
     new0, uimap, new_size0 = pack_overlay(ov[0], ui_items)
@@ -257,21 +289,31 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
                 put(p_off, struct.pack("<I", nc), f"ability_cap_{aid:#x}_{eid}", expect=struct.pack("<I", orig_c))
 
     # Patch the 14 clipped literal 0x020477D8/0x02047778 draw calls (mov r0, #imm / slot literal pool words).
-    def mov_r0(imm):
-        assert 0 <= imm <= 0xFF
-        return struct.pack("<I", 0xE3A00000 | imm)
+    def mov_reg(reg, imm):
+        assert 0 <= reg <= 15 and 0 <= imm <= 0xFF
+        return struct.pack("<I", 0xE3A00000 | (reg << 12) | imm)
 
-    def mov_r2(imm):
-        assert 0 <= imm <= 0xFF
-        return struct.pack("<I", 0xE3A02000 | imm)
+    def add_reg(rd, rn, imm):
+        assert 0 <= rd <= 15 and 0 <= rn <= 15 and 0 <= imm <= 0xFF
+        return struct.pack("<I", 0xE2800000 | (rn << 16) | (rd << 12) | imm)
+
+    def patch_mov_reg(va, reg, orig_imm, new_imm, label):
+        if new_imm != orig_imm:
+            put(va - 0x02000000, mov_reg(reg, new_imm), label, expect=mov_reg(reg, orig_imm))
+
+    def patch_add_reg(va, rd, rn, orig_imm, new_imm, label):
+        if new_imm != orig_imm:
+            put(va - 0x02000000, add_reg(rd, rn, new_imm), label, expect=add_reg(rd, rn, orig_imm))
 
     def patch_mov(va, orig_imm, new_imm, label):
-        if new_imm != orig_imm:
-            put(va - 0x02000000, mov_r0(new_imm), label, expect=mov_r0(orig_imm))
+        patch_mov_reg(va, 0, orig_imm, new_imm, label)
 
     def patch_mov_r2(va, orig_imm, new_imm, label):
-        if new_imm != orig_imm:
-            put(va - 0x02000000, mov_r2(new_imm), label, expect=mov_r2(orig_imm))
+        patch_mov_reg(va, 2, orig_imm, new_imm, label)
+
+    def patch_u16(va, orig_val, new_val, label):
+        if new_val != orig_val:
+            put(va - 0x02000000, struct.pack("<H", new_val), label, expect=struct.pack("<H", orig_val))
 
     def patch_u32(va, orig_val, new_val, label):
         if new_val != orig_val:
@@ -352,6 +394,114 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
     patch_mov_r2(0x0203E094, 0x68, 0x7C, "x_save_area")
     patch_mov(0x0203E12C, 0x0C, 0x11, "slot_save_status")
     patch_mov_r2(0x0203E154, 0x20, 0x18, "x_save_status")
+
+    # Group 12: World Map location banners (195 0x7F0A script commands in 0x0216D88C..0x02170F80),
+    # area tile slot 0x38 -> 0x3A (world uses 0x32..0x39 for 8-cell names), and bottom-left box widened 11 -> 15 tiles
+    # (120 px, inner 108 px = 9 cells) with center x 0x2C -> 0x3C so full 7-9 cell names fit inside the frame.
+    loc_eids = [ui_raw_by_va[struct.unpack_from("<I", orig_arm9, 0x16CFD0 + i * 4)[0]][0] for i in range(64)]
+    n_7f0a = 0
+    for off in range(0x16D88C, 0x170F80, 2):
+        cmd, loc_id, orig_cap = struct.unpack_from("<hhh", orig_arm9, off)
+        if cmd == 0x7F0A and 0 <= loc_id < 64 and 1 <= orig_cap <= 20:
+            n_7f0a += 1
+            nc = ui_cells[loc_eids[loc_id]]
+            if nc != orig_cap:
+                put(off + 4, struct.pack("<h", nc), f"wmap_7f0a_{off + 0x02000000:#x}_{loc_eids[loc_id]}",
+                    expect=struct.pack("<h", orig_cap))
+    assert n_7f0a == 195, f"expected 195 0x7F0A world-map commands, found {n_7f0a}"
+    for va in (0x02078158, 0x0207860C, 0x02079314, 0x02079C08, 0x0207B558):
+        patch_mov(va, 0x38, 0x3A, f"wmap_area_slot_{va:#x}")
+    patch_u16(0x0216CC04, 11, 15, "wmap_box_width")
+    for va in (0x02078144, 0x02078194, 0x020785F8, 0x02078648, 0x02079300,
+               0x02079350, 0x02079BCC, 0x02079C34, 0x0207B544, 0x0207B594):
+        patch_mov_r2(va, 0x2C, 0x3C, f"wmap_box_x_{va:#x}")
+
+    # Group 13: Item struct table (0x02090C0C..0x0209101C, 26 records x 0x28 B, byte +2 = cell count).
+    item_ptrs = [struct.unpack_from("<I", orig_arm9, 0x9013C + i * 4)[0] for i in range(26)]
+    for i in range(26):
+        rec_off = 0x90C0C + i * 0x28
+        idx = orig_arm9[rec_off + 1]
+        orig_c = orig_arm9[rec_off + 2]
+        eid, _ = ui_raw_by_va[item_ptrs[idx]]
+        nc = ui_cells[eid]
+        if nc != orig_c:
+            put(rec_off + 2, bytes([nc]), f"item_cap_{i}_{eid}", expect=bytes([orig_c]))
+
+    # Group 14: Cafe rank-up memcpy (0x02006730) routines at 0x02072B90..0x02072D00 and 0x02075FA4..0x02076110.
+    c_u16f4 = ui_cells["U16F4"]
+    c_u1d68 = ui_cells["U1D68"]
+    len_u1d68 = len(ui_raw["U1D68"])
+    len_u3b64 = len(ui_raw["U3B64"])
+    patch_mov_reg(0x02072B98, 2, 0x0A, c_u16f4 * 2, "cafe_rank1_copy_U16F4")
+    patch_mov_reg(0x02072BA4, 4, 5, c_u16f4, "cafe_rank1_idx_U16F4")
+    patch_mov_reg(0x02072C2C, 2, 0x0E, len_u1d68, "cafe_rank1_copy_U1D68")
+    patch_add_reg(0x02072C34, 0, 4, 7, c_u1d68, "cafe_rank1_adv_U1D68")
+    patch_mov_reg(0x02072CF4, 2, 0x1E, len_u3b64, "cafe_rank1_copy_U3B64")
+    patch_mov_reg(0x02075FAC, 2, 0x0A, c_u16f4 * 2, "cafe_rank2_copy_U16F4")
+    patch_mov_reg(0x02075FB8, 6, 5, c_u16f4, "cafe_rank2_idx_U16F4")
+    patch_mov_reg(0x02076040, 2, 0x0E, len_u1d68, "cafe_rank2_copy_U1D68")
+    patch_add_reg(0x02076048, 0, 6, 7, c_u1d68, "cafe_rank2_adv_U1D68")
+    patch_mov_reg(0x02076108, 2, 0x1E, len_u3b64, "cafe_rank2_copy_U3B64")
+
+    # Group 15: Wireless direct 0x020227D0 callers (paired 0x02023404 cell cap, 0x020233B4 tile count, buffer offsets).
+    for wh_va, vram_va, eid, orig_wh, orig_vram, label in (
+        (0x020275B4, 0x020275C4, "U3304", 0x0B, 0x2C, "wl_U3304"),
+        (0x02027D4C, 0x02027D5C, "U2D34", 0x0A, 0x28, "wl_U2D34_a"),
+        (0x0202871C, 0x0202872C, "U328C", 0x0B, 0x2C, "wl_U328C_a"),
+        (0x020288F0, 0x02028900, "U328C", 0x0B, 0x2C, "wl_U328C_b"),
+        (0x020289A0, 0x020289B0, "U2D34", 0x0A, 0x28, "wl_U2D34_b"),
+        (0x0202A030, 0x0202A024, "U38FC", 0x10, 0x40, "wl_U38FC"),
+        (0x0202F27C, 0x0202F28C, "U3D14", 0x10, 0x40, "wl_U3D14"),
+    ):
+        nc = max(orig_wh, ui_cells[eid])
+        patch_mov_reg(wh_va, 1, orig_wh, nc, f"{label}_wh")
+        patch_mov_reg(vram_va, 1, orig_vram, nc * 4, f"{label}_vram")
+    # Wireless Group 2: U3AA4 at tile 0x28 followed by player number at tile 0x60 -> shift number to 0x28 + nc*4
+    c_u3aa4 = max(0x0E, ui_cells["U3AA4"])
+    t_num = 0x28 + c_u3aa4 * 4
+    patch_mov_reg(0x02027E28, 1, 0x0E, c_u3aa4, "wl_U3AA4_wh")
+    patch_mov_reg(0x02027E34, 0, 0x60, t_num, "wl_U3AA4_clr")
+    patch_mov_reg(0x02027E50, 0, 0x60, t_num, "wl_U3AA4_num")
+    patch_mov_reg(0x02027E64, 1, 0x88, t_num + 0x28, "wl_U3AA4_vram")
+    patch_mov_reg(0x02027E6C, 0, 0x62, t_num + 2, "wl_U3AA4_oam")
+    # Wireless Group 5: U2D7C at tile 0 followed by U2D94 at tile 0x28 -> shift U2D94 to c_u2d7c*4
+    c_u2d7c = max(0x0A, ui_cells["U2D7C"])
+    c_u2d94 = max(0x0A, ui_cells["U2D94"])
+    patch_mov_reg(0x0202865C, 1, 0x0A, c_u2d7c, "wl_U2D7C_wh")
+    patch_mov_reg(0x02028668, 0, 0x2A, c_u2d7c * 4 + 2, "wl_U2D94_oam")
+    patch_mov_reg(0x0202869C, 0, 0x28, c_u2d7c * 4, "wl_U2D94_blit")
+    patch_mov_reg(0x020286B0, 1, 0x0A, c_u2d94, "wl_U2D94_wh")
+    patch_mov_reg(0x020286C0, 1, 0x50, (c_u2d7c + c_u2d94) * 4, "wl_U2D7C_U2D94_vram")
+    # Wireless Group 10: U039C ("Opponent") at tile 0x40 followed by U047C ("You") at 0x48 -> shift U047C to 0x40 + nc*4
+    c_u039c = max(2, ui_cells["U039C"])
+    t_you = 0x40 + c_u039c * 4
+    patch_mov_reg(0x0202A94C, 1, 2, c_u039c, "wl_U039C_wh")
+    patch_mov_reg(0x0202A958, 0, 0x48, t_you, "wl_U047C_blit")
+    patch_mov_reg(0x0202A968, 0, 0x4A, t_you + 2, "wl_U047C_oam")
+    # Wireless Groups 15/16/18: dynamic r4 fragment chains (SET_WH + add r4, r4, #cells)
+    for wh_va, add_va, eid, orig_c, label in (
+        (0x0202CE14, 0x0202CE20, "U1AE8", 6, "wl_U1AE8"),
+        (0x0202D678, 0x0202D684, "U2088", 7, "wl_U2088"),
+        (0x0202DD78, 0x0202DD84, "U1AD8", 6, "wl_U1AD8"),
+    ):
+        nc = max(orig_c, ui_cells[eid])
+        patch_mov_reg(wh_va, 1, orig_c, nc, f"{label}_wh")
+        patch_add_reg(add_va, 4, 4, orig_c, nc, f"{label}_r4")
+
+    # Group 16: Deck preset/type labels (0x020DD5D8[0..3]) caps and loop tile-slot strides at both draw loops.
+    preset_cells = [ui_cells[ui_raw_by_va[struct.unpack_from("<I", orig_arm9, 0xDD5D8 + i * 4)[0]][0]] for i in range(4)]
+    c_preset = max(2, max(preset_cells[1:]))
+    patch_mov_reg(0x0204EEDC, 1, 2, c_preset, "deck_preset1_cap")
+    patch_mov_reg(0x0204EF74, 0, 2, c_preset, "deck_preset1_stride")
+    patch_mov_reg(0x020509D8, 0, 2, c_preset, "deck_preset2_cap")
+    patch_mov_reg(0x02050A70, 0, 2, c_preset, "deck_preset2_stride")
+
+    # Group 17: Clover Cafe "Cat's Eye" label (U0A7C, 5 cells) at 3 stack-selected draw sites + "Recipe" slot shift.
+    c_u0a7c = max(3, ui_cells["U0A7C"])
+    patch_mov(0x020763D8, 3, c_u0a7c, "cafe_catseye_cap1")
+    patch_mov(0x0207688C, 3, c_u0a7c, "cafe_catseye_cap2")
+    patch_mov(0x020768C0, 0x6C, 0x6F, "cafe_recipe_slot")
+    patch_mov(0x02077684, 3, c_u0a7c, "cafe_catseye_cap3")
 
     # Overlay table sizes (ramSize = word 2 at entry offset 8).
     ovt = bytearray(rom.arm9OverlayTable)

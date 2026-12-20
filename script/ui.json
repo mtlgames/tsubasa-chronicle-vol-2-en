@@ -8575,7 +8575,7 @@
    "box": "ui",
    "max": 38,
    "jp": "攻撃力が３上昇する証。",
-   "en": "A crest that raises Attack by 3."
+   "en": "A crest that raises[u0]Attack by 3."
   },
   {
    "id": "U307C",
@@ -8583,7 +8583,7 @@
    "box": "ui",
    "max": 38,
    "jp": "防御力が１上昇する証。",
-   "en": "A crest that raises Defense by 1."
+   "en": "A crest that raises[u0]Defense by 1."
   },
   {
    "id": "U3094",
@@ -8591,7 +8591,7 @@
    "box": "ui",
    "max": 38,
    "jp": "防御力が５上昇する証。",
-   "en": "A crest that raises Defense by 5."
+   "en": "A crest that raises[u0]Defense by 5."
   },
   {
    "id": "U30AC",
@@ -8743,7 +8743,7 @@
    "box": "ui",
    "max": 38,
    "jp": "攻撃力が５上昇する証。",
-   "en": "A crest that raises Attack by 5."
+   "en": "A crest that raises[u0]Attack by 5."
   },
   {
    "id": "U3274",
@@ -8815,7 +8815,7 @@
    "box": "ui",
    "max": 38,
    "jp": "防御力が３上昇する証。",
-   "en": "A crest that raises Defense by 3."
+   "en": "A crest that raises[u0]Defense by 3."
   },
   {
    "id": "U334C",
@@ -8887,7 +8887,7 @@
    "box": "ui",
    "max": 38,
    "jp": "攻撃力が１上昇する証。",
-   "en": "A crest that raises Attack by 1."
+   "en": "A crest that raises[u0]Attack by 1."
   },
   {
    "id": "U3424",
@@ -9663,7 +9663,7 @@
    "box": "ui",
    "max": 38,
    "jp": "カードの属性を「パー」に変更する書。",
-   "en": "A book that changes a card's[u0]attribute to \"Paper\"."
+   "en": "A book that changes a[u0]card's attribute to[u0]\"Paper\"."
   },
   {
    "id": "U3FD4",
@@ -9671,7 +9671,7 @@
    "box": "ui",
    "max": 38,
    "jp": "カードの属性を「グー」に変更する書。",
-   "en": "A book that changes a card's[u0]attribute to \"Rock\"."
+   "en": "A book that changes a[u0]card's attribute to[u0]\"Rock\"."
   },
   {
    "id": "U3FFC",
@@ -9687,7 +9687,7 @@
    "box": "ui",
    "max": 38,
    "jp": "カードの属性を「チョキ」に変更する書。",
-   "en": "A book that changes a card's[u0]attribute to \"Scissors\"."
+   "en": "A book that changes a[u0]card's attribute to[u0]\"Scissors\"."
   },
   {
    "id": "U404C",
@@ -9703,7 +9703,7 @@
    "box": "ui",
    "max": 38,
    "jp": "攻撃力、防御力がそれぞれ１０上昇する。",
-   "en": "Attack and Defense each rise by 10."
+   "en": "Attack and Defense each[u0]rise by 10."
   },
   {
    "id": "U409C",
@@ -9767,7 +9767,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子の基本材料。卵黄、卵白とも用途は幅広い。",
-   "en": "Basic sweet ingredient.[u0]Yolk and white both have many uses."
+   "en": "Basic sweet ingredient.[u0]Yolk and white both[u0]have many uses."
   },
   {
    "id": "U420C",
@@ -9839,7 +9839,7 @@
    "box": "ui",
    "max": 38,
    "jp": "攻撃力が２０減少するかわりに、防御力が２０上昇する。",
-   "en": "Raises Defense by 20, but[u0]lowers Attack by 20."
+   "en": "Raises Defense by 20,[u0]but lowers Attack by 20."
   },
   {
    "id": "U43EC",
@@ -9855,7 +9855,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＨＰが１００回復する薬。戦いに疲れた体を休めてくれる。",
-   "en": "A medicine that restores 100 HP.[u0]It soothes a body tired from battle."
+   "en": "A medicine restoring[u0]100 HP. Soothes a body[u0]tired from battle."
   },
   {
    "id": "U445C",
@@ -9959,7 +9959,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子の基本材料。材料と混ぜて固める凝固剤として使用される。",
-   "en": "Basic sweet ingredient. Sets when[u0]mixed with other ingredients."
+   "en": "Basic sweet ingredient.[u0]Sets when mixed with[u0]other ingredients."
   },
   {
    "id": "U4770",
@@ -9967,7 +9967,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＨＰが最大値まで回復する薬。どんな怪我でもすぐに治してしまう。",
-   "en": "A medicine that fully restores HP.[u0]It heals any wound instantly."
+   "en": "A medicine that fully[u0]restores HP. Heals any[u0]wound instantly."
   },
   {
    "id": "U47B0",
@@ -9975,7 +9975,7 @@
    "box": "ui",
    "max": 38,
    "jp": "最大ＨＰが２０上昇する雫。めったに手に入らない貴重なアイテム。",
-   "en": "A drop that raises max HP by 20.[u0]A rare, hard-to-find treasure."
+   "en": "A drop that raises max[u0]HP by 20. A rare,[u0]hard-to-find treasure."
   },
   {
    "id": "U47F0",
@@ -9983,7 +9983,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ＨＰが５０回復する薬。少しくらいの疲れならこれで十分回復できる。",
-   "en": "A medicine that restores 50 HP.[u0]Enough to cure a little fatigue."
+   "en": "A medicine restoring[u0]50 HP. Enough to cure[u0]a little fatigue."
   },
   {
    "id": "U4834",
@@ -9991,7 +9991,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]パイの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best pie shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best pie shop![u2]"
   },
   {
    "id": "U4878",
@@ -9999,7 +9999,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]アイスの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best ice cream shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best ice cream shop![u2]"
   },
   {
    "id": "U48BC",
@@ -10007,7 +10007,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]ゼリーの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best jelly shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best jelly shop![u2]"
   },
   {
    "id": "U4900",
@@ -10015,7 +10015,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]ムースの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best mousse shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best mousse shop![u2]"
   },
   {
    "id": "U4944",
@@ -10023,7 +10023,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]プリンの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best pudding shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best pudding shop![u2]"
   },
   {
    "id": "U4988",
@@ -10031,7 +10031,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]タルトの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best tart shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best tart shop![u2]"
   },
   {
    "id": "U49CC",
@@ -10039,7 +10039,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子のトッピング材料。最高のカカオを使用しているため香りがよい。",
-   "en": "Sweet topping. Made with top cacao,[u0]so it smells wonderful."
+   "en": "Sweet topping. Made with[u0]top cacao, so it smells[u0]wonderful."
   },
   {
    "id": "U4A10",
@@ -10055,7 +10055,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]ババロアの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best bavarois shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best bavarois shop![u2]"
   },
   {
    "id": "U4A9C",
@@ -10063,7 +10063,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]シフォンの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best chiffon shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best chiffon shop![u2]"
   },
   {
    "id": "U4AE4",
@@ -10071,7 +10071,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]クレープの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best crepe shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best crepe shop![u2]"
   },
   {
    "id": "U4B2C",
@@ -10079,7 +10079,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]クッキーの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best cookie shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best cookie shop![u2]"
   },
   {
    "id": "U4B74",
@@ -10087,7 +10087,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子のトッピング材料。卵、牛乳、バニラの香りを大切にしたクリーム。",
-   "en": "Sweet topping. A cream that[u0]highlights egg, milk and vanilla."
+   "en": "Sweet topping. A cream[u0]highlighting egg, milk,[u0]and vanilla."
   },
   {
    "id": "U4BBC",
@@ -10095,7 +10095,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「隠れた名店」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Hidden Gem\"![u2]"
+   "en": "Congrats! \"Cat's Eye\" was picked[u2]as a \"Hidden Gem\"![u2]"
   },
   {
    "id": "U4C04",
@@ -10103,7 +10103,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「通の一押し」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Connoisseur's Pick\"![u2]"
+   "en": "Congrats! \"Cat's Eye\" was picked[u2]as a \"Connoisseur's Pick\"![u2]"
   },
   {
    "id": "U4C4C",
@@ -10119,7 +10119,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「気になる店」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Shop to Watch\"![u2]"
+   "en": "Congrats! \"Cat's Eye\" was picked[u2]as a \"Shop to Watch\"![u2]"
   },
   {
    "id": "U4CDC",
@@ -10127,7 +10127,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子のトッピング材料。牛乳の中に含まれている乳脂肪分を凝縮したもの。",
-   "en": "Sweet topping. The butterfat of[u0]milk, concentrated."
+   "en": "Sweet topping. The[u0]butterfat of milk,[u0]concentrated."
   },
   {
    "id": "U4D24",
@@ -10135,7 +10135,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子のトッピング材料。生のフルーツからドライフルーツまで揃っている。",
-   "en": "Sweet topping. Fresh and dried fruit[u0]of every kind."
+   "en": "Sweet topping. Fresh[u0]and dried fruit of[u0]every kind."
   },
   {
    "id": "U4D6C",
@@ -10143,7 +10143,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「ケーキの名店」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best cake shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best cake shop![u2]"
   },
   {
    "id": "U4DB4",
@@ -10151,7 +10151,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「三ツ星の名店」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named[u2]a \"Three-Star Shop\"![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]a \"Three-Star Shop\"![u2]"
   },
   {
    "id": "U4DFC",
@@ -10159,7 +10159,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子の基本材料。有塩と無塩とがあり、お菓子作りには無塩バターを使う。",
-   "en": "Basic sweet ingredient. Comes salted[u0]or unsalted; baking uses unsalted."
+   "en": "Basic sweet ingredient.[u0]Salted or unsalted;[u0]baking uses unsalted."
   },
   {
    "id": "U4E44",
@@ -10167,7 +10167,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]バターケーキの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best butter cake shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best butter cake shop![u2]"
   },
   {
    "id": "U4E90",
@@ -10175,7 +10175,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]ロールケーキの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best roll cake shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best roll cake shop![u2]"
   },
   {
    "id": "U4EDC",
@@ -10183,7 +10183,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子の基本材料。お菓子の口当たりを滑らかにし、風味を高めて水分を補う。",
-   "en": "Basic sweet ingredient. Makes[u0]sweets smooth, rich and moist."
+   "en": "Basic sweet ingredient.[u0]Makes sweets smooth,[u0]rich, and moist."
   },
   {
    "id": "U4F28",
@@ -10191,7 +10191,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子の基本材料。粉に含まれるたんぱく質の質と量により様々な用途がある。",
-   "en": "Basic sweet ingredient. Its protein[u0]quality and amount give it many uses."
+   "en": "Basic sweet ingredient.[u0]Protein quality and[u0]amount give many uses."
   },
   {
    "id": "U4F74",
@@ -10199,7 +10199,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子のトッピング材料。牛乳に生クリームを加えて作る熟成させないチーズ。",
-   "en": "Sweet topping. Fresh cheese made[u0]from milk and fresh cream."
+   "en": "Sweet topping. Fresh[u0]cheese made from milk[u0]and fresh cream."
   },
   {
    "id": "U4FC0",
@@ -10207,7 +10207,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]ミルフィーユの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best mille-feuille shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best mille-feuille shop![u2]"
   },
   {
    "id": "U500C",
@@ -10215,7 +10215,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「行列が出来る店」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Line-Out-the-Door Shop\"![u2]"
+   "en": "Congrats! \"Cat's Eye\" was picked[u2]as a \"Line-Out-the-Door Shop\"![u2]"
   },
   {
    "id": "U5058",
@@ -10223,7 +10223,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]ショートケーキの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best shortcake shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best shortcake shop![u2]"
   },
   {
    "id": "U50A4",
@@ -10231,7 +10231,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]シュークリームの名店に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was named the[u2]best cream puff shop![u2]"
+   "en": "Congrats! \"Cat's Eye\" was named[u2]the best cream puff shop![u2]"
   },
   {
    "id": "U50F0",
@@ -10239,7 +10239,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「一度は行きたい店」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Must-Visit Shop\"![u2]"
+   "en": "Congrats! \"Cat's Eye\" was picked[u2]as a \"Must-Visit Shop\"![u2]"
   },
   {
    "id": "U513C",

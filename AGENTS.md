@@ -16,7 +16,7 @@ One-time per clone: `git config core.hooksPath tools/hooks` (pre-commit runs the
 
 ## Paths
 - Original ROM: `rom/Tsubasa Chronicle Vol. 2 (Japan).nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/desmume/` (DeSmuME QA fork qa-5, https://github.com/mtlgames/desmume/releases/download/qa-5/desmume-qa-f676d0d-win64.zip; gitignored). Also `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0), via the skill's `scripts/fetch_emu.py`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (format TBD, phase 4). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/*.json` (dialogue_01..10, ui, wireless; phase 4). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
@@ -24,7 +24,7 @@ One-time per clone: `git config core.hooksPath tools/hooks` (pre-commit runs the
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
 - Title screen waits for a touch, not Start: routes use `t128,96` (selfcheck needs `--mash-key t128,96`).
-- `ndspy` rebuild is not byte-identical yet (`tools/ndsrom.py` on the dump: 3641 blocks differ); phase 3 fixes it.
+- `tools/ndsrom.py` repacks byte-identically to the dump (verified by `tools/identity_check.py`).
 
 ## Status
 `docs/status.md`: done, next, open bugs. `docs/status.json`: each phase's check and whether it passed (rules inside); flip `passes` only after its check exits 0. Update both at the end of every session.

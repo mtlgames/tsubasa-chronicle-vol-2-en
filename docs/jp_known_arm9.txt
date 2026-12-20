@@ -1,5 +1,5 @@
 # Verified internal Shift-JIS runs in arm9.bin (not drawn on screen; strcmp'd at 0x0204D274 to map event speaker keys to portrait/nameplate IDs).
-# Generated from built arm9.bin after verifying every offset lies in the 12-byte-stride speaker key table 0x020D7FA0..0x020D8A10.
+# Generated from built arm9.bin after verifying every offset lies in the 12-byte-stride speaker key records aligned to 0x020D7FA4 (0x020D7FA0+4; table spans 0x020D7FA0..0x020D8A10).
 0x0D83F8  speaker key グロサム (strcmp 0x0204D274)
 0x0D8410  speaker key グロサム (strcmp 0x0204D274)
 0x0D8440  speaker key 町の仲間 (strcmp 0x0204D274)

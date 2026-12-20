@@ -1,12 +1,12 @@
 """Phase 7 (Insert, fit, check) done-when, one command; exits 0 only when every check holds.
 
 1. `build.py`: rebuilds build/tsubasa2_en.nds + build/arm9_writes.txt + build/strings.tsv.
-2. `tools/check.py`: all unit tests (identity, extract, debug, final build romdiff/leaves/pointers) + `batches.py lint`.
+2. `tools/check.py`: all unit tests (identity, extract, debug, final build romdiff/leaves/pointers/caps/gfx),
+   `batches.py lint`, `rectcover_check.py`, and `boxes.py`.
 3. Width gate: `make_text_tsv.py` + `boxes.py build/text.tsv docs/boxes.tsv` (0 problems on final English).
 4. `tools/phase6_check.py`: every graphics survey row covered & story verdicts current.
 5. Leftover Japanese scan: `jp_left.py` on built arm9.bin (`--sjis --known docs/jp_known_arm9.txt`).
-6. Graphics generator sync: every gfx/*.tsv asset exists, non-empty, and matches arm9/ANCG/SWF structural checks.
-7. Smoke test: `emu.py build/tsubasa2_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`.
+6. Smoke test: `emu.py build/tsubasa2_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`.
 """
 import struct
 import subprocess

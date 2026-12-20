@@ -51,6 +51,7 @@ PLACEHOLDERS = {"ph1000", "ph1014", "ph2000"}
 _NONCOLOR_PREFIXES = ("wait:", "speed:", "fx")
 _CLOSING_COLORS = {"[color:0]", "[u1][u5]"}
 _INLINE_PUNCT = set(".,!?:~-")
+_NONCOLOR_PULL = _INLINE_PUNCT | set("\"')")
 _POSS_FOLLOW = set(" .,!?:;~-\"')]")
 
 
@@ -173,13 +174,18 @@ def normalize_pieces(text):
                         merged[k][1] = a + "..."
                         merged[t_end][1] = b[3:]
                     elif (len(toks) == 1 and f"[{toks[0]}]" in _CLOSING_COLORS
-                          and b.startswith("'s") and len(b) >= 3 and b[2] in _POSS_FOLLOW):
-                        merged[k][1] = a + b[:3]
-                        merged[t_end][1] = b[3:]
+                          and b.startswith("'s") and (len(b) == 2 or b[2] in _POSS_FOLLOW)):
+                        take = 2 if len(b) == 2 else 3
+                        merged[k][1] = a + b[:take]
+                        merged[t_end][1] = b[take:]
+                    elif (len(toks) == 1 and f"[{toks[0]}]" in _CLOSING_COLORS
+                          and b.startswith("'") and (len(b) == 1 or b[1] in _POSS_FOLLOW)):
+                        merged[k][1] = a + b[0]
+                        merged[t_end][1] = b[1:]
                     elif len(toks) == 1 and f"[{toks[0]}]" in _CLOSING_COLORS and b[0] in _INLINE_PUNCT:
                         merged[k][1] = a + b[0]
                         merged[t_end][1] = b[1:]
-                    elif all(_is_noncolor_token(t) for t in toks):
+                    elif all(_is_noncolor_token(t) for t in toks) and b[0] in _NONCOLOR_PULL:
                         merged[k][1] = a + b[0]
                         merged[t_end][1] = b[1:]
             k += 1

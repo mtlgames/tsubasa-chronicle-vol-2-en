@@ -6976,7 +6976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（こいつの嫁がたしか亜女だったな…[wait:20][fx4]　ホ[fx4]ントに記憶の世界なのか…？）[nl][nl]（[color:1]試練[color:0]ってのはどういうことだ！？）",
-   "en": "(His wife was a shrine maiden...[nl][wait:20][fx4] Really[fx4] a world of memories...?)[nl][nl]([color:1]Trial[color:0]... What does that mean!?)"
+   "en": "(His wife was a shrine maiden...[nl][wait:20][fx4] Really[fx4] a world of memories...?)[nl][nl](A [color:1]Trial[color:0]...? What does[nl]that even mean!?)"
   },
   {
    "id": "D4172",
@@ -7184,7 +7184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（あの時、[wait:10]俺は何も[nl]　気配を感じなかった）[nl][nl]（影の気配も、[wait:10][color:3]知世姫[color:0]の気配も…）[nl][nl]（…こいつらからも気配を感じねぇ）[nl]（もしかしてこれが…[nl][wait:20]　[color:1]試練[color:0]…なのか？）[nl][nl]（だが、[wait:10]これが本当に[nl]　起こっているとしたら…）[nl][nl]（[color:3]知世姫[color:0]は本当に[nl]　連れさられたことになる…）",
-   "en": "(Back then,[wait:10] I sensed[nl]no presence at all...)[nl][nl](Not the shadow's presence,[nl][wait:10]not [color:3]Princess Tomoyo[color:0]'s...)[nl][nl](I don't feel any presence[nl]from these two, either.)[nl][nl](Maybe this is...[nl][wait:20]the [color:1]Trial[color:0]...?)[nl][nl](But,[wait:10] if this is really[nl]happening...)[nl][nl]([color:3]Princess Tomoyo[color:0] really was[nl]taken away...)"
+   "en": "(Back then,[wait:10] I sensed[nl]no presence at all...)[nl][nl](Not the shadow's presence,[nl][wait:10]not [color:3]Princess Tomoyo[color:0]'s...)[nl][nl](I don't feel any presence[nl]from these two, either.)[nl][nl](Maybe this is...[nl][wait:20]the [color:1]Trial[color:0]...?)[nl][nl](But,[wait:10] if this is really[nl]happening...)[nl][nl](So [color:3]Princess Tomoyo[color:0] really[nl]was taken away...)"
   },
   {
    "id": "D4198",
