@@ -1,0 +1,64 @@
+# Scene list for Tsubasa Chronicle Vol. 2 (NDS): scene<TAB>addr=val<TAB>frames
+# Verified by scene_states.py regen against tools/debug/warp.lua.
+
+# Top-level modes
+title	0x022CD988=0x03	700
+mode_select	0x022CD988=0x05	700
+story_select	0x022CD98A=0x03	850
+wireless_menu	0x022CE93C=0x88	800
+wireless_room	0x022CE93C=0x88	900
+mokona_fortune	0x022CE9AC=0x60	850
+mokona_fortune_result	0x022CE9AC=0x60	2450
+
+# Story chapters / World Maps (all 11 worlds)
+ch1_outo_map	0x022CE788=0x06	850
+ch2_koryo_map	0x022CE788=0x06	850
+ch3_west_map	0x022CE788=0x06	850
+ch4_map	0x022CE788=0x06	850
+ch5_map	0x022CE788=0x06	850
+ch6_map	0x022CE788=0x06	850
+ch7_finale_map	0x022CE788=0x06	850
+ch8_map	0x022CE788=0x06	850
+ch9_map	0x022CE788=0x06	850
+ch10_map	0x022CE788=0x06	850
+ch11_map	0x022CE788=0x06	850
+
+# Story chapter dialogue events
+ch0_opening	0x022CE2AC=0xE0	1100
+ch1_outo_event	0x022CE2AC=0xE0	1150
+ch2_koryo_event	0x022CE2AC=0xE0	1000
+ch3_event	0x022CE2AC=0xE0	1150
+ch4_event	0x022CE2AC=0xE0	1000
+ch5_event	0x022CE2AC=0xE0	1000
+ch6_event	0x022CE2AC=0xE0	1000
+ch7_event	0x022CE2AC=0xE0	1000
+ch8_event	0x022CE2AC=0xE0	1000
+ch9_event	0x022CE2AC=0xE0	1000
+gallery_event	0x022CE2AC=0xE0	1150
+
+# Story Pause Menu & every submenu
+pause_menu	0x022CD8A8=0x03	900
+menu_items	0x022CD8A8=0x03	1050
+menu_gallery	0x022CD8A8=0x03	1000
+menu_gallery_char	0x022CD8AA=0x0B	1100
+menu_gallery_bgm	0x022CD8AA=0x0B	1050
+menu_gallery_event	0x022CD8AA=0x0B	1050
+menu_deck_edit	0x022CE31C=0x5C	1100
+menu_card_album	0x022CEBDC=0xC8	1100
+menu_save	0x022CD8AA=0x11	1000
+menu_config	0x022CD8A8=0x03	1000
+
+# Shops & Cafe
+shop_items	0x022CE00C=0x58	1400
+shop_cards	0x022CE07C=0x60	1350
+cafe_menu	0x022CEA1C=0x50	1500
+cafe_event	0x022CE2AC=0xE0	1150
+
+# Battles & Defeat / Game Over
+battle_normal	0x022CE0ED=0x11	1300
+battle_active	0x022CE0F8=0x03	1750
+battle_boss	0x022CE0ED=0x11	1300
+battle_lose	0x022CE2AC=0xE0	1150
+
+# Ending Credits / Staff Roll
+credits	0x022CD82C=0x84	1150

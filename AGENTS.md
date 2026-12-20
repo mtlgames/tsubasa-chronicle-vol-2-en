@@ -8,7 +8,9 @@ One-time per clone: `git config core.hooksPath tools/hooks` (pre-commit runs the
 - Build:    `python -X utf8 build.py`        -> build/tsubasa2_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tsubasa2_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tsubasa2_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/tsubasa2_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 1200 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Regen:    `python -X utf8 tools/debug/phase2_check.py` (regenerates all 48 scene states + 3 edited saves via `scene_states.py regen` and checks `tools/debug/msgview.lua`)
+- Save/Msg: `python -X utf8 tools/debug/save.py work/saves/base.dsv -o work/saves/<out>.dsv --stress` | string viewer: `--script tools/debug/msgview.lua --var "MSG_FROM=0" --var "MSG_TO=99"`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (xdelta patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
