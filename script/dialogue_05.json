@@ -568,7 +568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "これだけ探して[nl]誰の[color:1]巧断[color:0]かわからないのはおかしい[nl][nl]影を見たやつも[nl]人の形には見えなかったと言っていた",
-   "en": "It's odd we still can't tell[nl]whose [color:1]Kudan[color:0] it is after all this.[nl][nl]Even the people who saw it[nl]said it wasn't human-shaped."
+   "en": "It's odd we still can't tell[nl]whose [color:1]Kudan[color:0] it is by now.[nl][nl]Even the people who saw it[nl]said it wasn't human-shaped."
   },
   {
    "id": "D4471",
@@ -1072,7 +1072,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]本当っす！[fx8][nl][nl][color:6]臨海地区[color:0]を探してたら[nl]急に現れて襲ってきたんっす！",
-   "en": "[fx8]It's true![fx8][nl][nl]We searched the [color:6]Seaside District[color:0],[nl]then it appeared and attacked!"
+   "en": "[fx8]It's true![fx8][nl][nl]We searched [color:6]Seaside District[color:0],[nl]then it appeared and attacked!"
   },
   {
    "id": "D4534",
@@ -3048,7 +3048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いや……[nl][wait:20]前はすごく平和な町だったんだ[nl][nl]でも最近、秘術師の親子が[nl]怪物を連れてこの町にやってきて…[nl][nl]あっという間に前の領主様を追い出し[color:6]城[color:0]を乗っ取ってしまったんだ",
-   "en": "No... [wait:20]It used to be a[nl]very peaceful town.[nl][nl]But recently a sorcerer and[nl]his son brought a monster here...[nl][nl]They quickly drove out the[nl]old Lord and took over the [color:6]Castle[color:0]."
+   "en": "No... [wait:20]It used to be a[nl]very peaceful town.[nl][nl]Recently a sorcerer and his son[nl]brought a monster here...[nl][nl]They quickly drove out the[nl]old Lord and took over the [color:6]Castle[color:0]."
   },
   {
    "id": "D4781",
@@ -3080,7 +3080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、私はあきらめない[nl][wait:20]きっとこの町にも[color:3]密偵衆[color:0]が来てくれる[nl]その時は、[wait:10]きっと[nl][wait:20]この町を取りもどしてみせる！",
-   "en": "But I won't give up.[wait:20] I'm sure[nl][color:3]Secret Agents[color:0] will come here too.[nl][nl]And then,[wait:10] I will surely[nl][wait:20]take this town back!"
+   "en": "But I won't give up.[wait:20] I'm sure[nl][color:3]Secret Agents[color:0] will come here.[nl][nl]And then,[wait:10] I will surely[nl][wait:20]take this town back!"
   },
   {
    "id": "D4785",
@@ -3696,7 +3696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…あなたに頼みたいことがあります[nl][wait:20]あなたの強さを見込んで…",
-   "en": "...There's something I want to ask[nl]of you.[wait:20] We need your strength..."
+   "en": "...There's something I must ask[nl]of you.[wait:20] We need your strength..."
   },
   {
    "id": "D4862",
@@ -3912,7 +3912,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（まだ真実を暴くって[nl][fx4]　ど[fx4]ういうことかわからないけど）[nl][nl]（今のところ[nl][fx4]　そ[fx4]れらしいことはないよねぇ）",
-   "en": "(I'm not sure what[nl][fx4] uncovering[fx4] the truth means, but)[nl][nl](So far, nothing[nl][fx4] like[fx4] that has happened, I guess~)"
+   "en": "(I'm not sure what[nl][fx4] uncovering[fx4] the truth means,)[nl][nl](So far, nothing[nl][fx4] like[fx4] that has happened, I guess~)"
   },
   {
    "id": "D4889",
@@ -4360,7 +4360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それではお前たちも術が使えぬな[nl][nl]術を解けば私の秘術世界に落ちる…",
-   "en": "Then none of you can use arts.[nl][nl]Release the technique, and you'll[nl]fall into my secret-art world..."
+   "en": "Then none of you can use arts.[nl][nl]Release the art, and you'll[nl]fall into my secret-art world..."
   },
   {
    "id": "D4945",
@@ -4624,7 +4624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "まだまだそこのわらしたちには[nl]かなわないが…[nl][nl]お前には才能がある…[nl][nl]己を磨き…[nl][wait:20]私と秘術で競えるようになれ…",
-   "en": "You're still no match for[nl]those children over there, but...[nl][nl]You have real talent...[nl][nl]Refine yourself...[nl][wait:20]and rival me in secret arts..."
+   "en": "You're still no match for[nl]those children over there...[nl][nl]You have real talent...[nl][nl]Refine yourself...[nl][wait:20]and rival me in secret arts..."
   },
   {
    "id": "D4978",
@@ -5032,7 +5032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それしかなさそうだな[nl][wait:20]わかった、[wait:20]やろう",
-   "en": "That seems to be our only option.[nl][wait:20]Okay,[wait:20] let's do it."
+   "en": "That seems our only option.[nl][wait:20]Okay,[wait:20] let's do it."
   },
   {
    "id": "D5029",
@@ -6032,7 +6032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いいんだ[nl][nl]領主を倒してもどってくるから[nl]待っていてくれ",
-   "en": "It's all right.[nl][nl]We'll beat the lord and come back,[nl]so wait for us."
+   "en": "It's all right.[nl][nl]We'll beat the lord and return,[nl]so wait for us."
   },
   {
    "id": "D5154",
@@ -6456,7 +6456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]やっぱり、伝説の勇者だ！[nl][wait:20]早く[color:3]グロサムさん[color:0]に知らせよう！[nl][nl]いっしょに来てくれ！",
-   "en": "[speed:03]You are the legendary hero![nl][wait:20]Let's tell [color:3]Grosam-san[color:0] right away![nl][nl]Come with me!"
+   "en": "[speed:03]You are the legendary hero![nl][wait:20]Let's tell [color:3]Grosam-san[color:0] now![nl][nl]Come with me!"
   },
   {
    "id": "D5207",
@@ -6592,7 +6592,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]たとえ伝説の勇者であったとしても[nl]この者は、まだ子どもだ[nl][nl]希望がほしいお前の気持ちは[nl]わからなくはない…[nl][nl]だが、[wait:20]子どもを危険なことに[nl]巻き込むわけにはいかないだろう",
-   "en": "[speed:04]Even if he were the[nl]legendary hero, he's still a kid.[nl][nl]I don't blame you for wanting[nl]something to hope for...[nl][nl]But,[wait:20] I cannot drag a child[nl]into danger like that."
+   "en": "[speed:04]Even if he were the legendary[nl]hero, he's still a kid.[nl][nl]I don't blame you for wanting[nl]something to hope for...[nl][nl]But,[wait:20] I cannot drag a child[nl]into danger like that."
   },
   {
    "id": "D5224",
@@ -6640,7 +6640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺……[nl][wait:20]てっきり志願者かと思って…[nl][nl][speed:03]すまなかった！",
-   "en": "I...[nl][wait:20]I thought you were a volunteer...[nl][nl][speed:03]Sorry about that!"
+   "en": "I...[nl][wait:20]I thought you volunteered...[nl][nl][speed:03]Sorry about that!"
   },
   {
    "id": "D5230",
@@ -6696,7 +6696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "三百年前、この町の[color:6]北にある城[color:0]に[nl]美しい[color:3]金の髪の姫[color:0]がいたのじゃ[nl][nl]しかし、[wait:20]その姫を手に入れようと[nl]やってきた者が魔物を呼び出し[nl][nl][color:6]城[color:0]に攻め込んだのじゃ…[nl][nl]…姫以外の者は魔物の犠牲になり[nl][wait:20]町も危機に陥った…[nl][nl]だが、そんな時[nl][wait:20]異国から旅人がやってきて[nl][nl]魔物たちを封印したという話じゃ",
-   "en": "300 years ago, the [color:6]north castle[color:0][nl]had a fair [color:3]golden-haired princess[color:0].[nl][nl]But,[wait:20] a man who came to take[nl]that princess summoned monsters[nl][nl]and attacked the [color:6]castle[color:0]...[nl][nl]All but the princess fell to[nl][wait:20]monsters; the town was in peril...[nl][nl]But just then,[nl][wait:20]a traveler came from afar[nl][nl]and sealed the monsters away,[nl]or so the story goes."
+   "en": "300 years ago, the [color:6]north castle[color:0][nl]had a [color:3]golden-haired princess[color:0].[nl][nl]But,[wait:20] a man who came to take[nl]that princess summoned monsters[nl][nl]and attacked the [color:6]castle[color:0]...[nl][nl]All but the princess fell to[nl][wait:20]monsters; the town faced ruin...[nl][nl]But just then,[nl][wait:20]a traveler came from afar[nl][nl]and sealed the monsters away,[nl]or so the story goes."
   },
   {
    "id": "D5237",
@@ -6728,7 +6728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だから、私は討伐隊を結成するため[nl]広く志願者を募ったのだ…",
-   "en": "That's why I formed a subjugation[nl]squad and called for volunteers..."
+   "en": "So I formed a subjugation squad[nl]and called for volunteers..."
   },
   {
    "id": "D5241",
@@ -6960,7 +6960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]そろそろ[color:6]川岸[color:0]へ集合する時間だ[nl][wait:20]私は他の者を連れてくる[nl][nl]お前たちは先に[color:6]川岸[color:0]へ行っていろ",
-   "en": "[speed:04]Time to gather at the[nl][color:6]riverbank[color:0]. [wait:20]I'll bring the others.[nl][nl]You all go on ahead[nl]to the [color:6]riverbank[color:0]."
+   "en": "[speed:04]Time to gather at the[nl][color:6]riverbank[color:0].[wait:20] I'll get the rest.[nl][nl]You all go on ahead[nl]to the [color:6]riverbank[color:0]."
   },
   {
    "id": "D5270",
@@ -7400,7 +7400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]町の人も無事を祈ってくれています[nl][wait:20]さぁ、急ぎましょう！",
-   "en": "[speed:03]The townsfolk are praying for us.[nl][wait:20]Now, let's hurry!"
+   "en": "[speed:03]Townsfolk are praying for us.[nl][wait:20]Now, let's hurry!"
   },
   {
    "id": "D5325",
@@ -8080,7 +8080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:1]歴史書[color:0]はガレキで埋もれていた[nl][color:6]城の倉庫[color:0]にあったため[nl][nl]長い間見つかることがなかったのです",
-   "en": "[speed:04]The [color:1]history book[color:0] was in the[nl][color:6]castle warehouse[color:0] under rubble, so[nl][nl]no one found it for a long time."
+   "en": "[speed:04]The [color:1]history book[color:0] lay buried[nl]in the [color:6]castle warehouse[color:0] rubble,[nl][nl]so no one found it for ages."
   },
   {
    "id": "D5410",
@@ -8312,7 +8312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（まだ終わっていないから[nl][fx4]　[color:6]桜[fx4]都国[color:0]へもどれなかったのか）[nl][nl]（…でも、いったい誰が[nl][fx4]　封[fx4]印を解いたんだ…）",
-   "en": "(It's not over yet--that's why I[nl][fx4]couldn't return to[fx4] [color:6]Oto Country[color:0]...)[nl][nl](...But who on earth[nl][fx4]broke [fx4]the seal...?)"
+   "en": "(It's not over yet--so I[nl][fx4]couldn't leave[fx4] [color:6]Oto Country[color:0]...)[nl][nl](...But who on earth[nl][fx4]broke [fx4]the seal...?)"
   },
   {
    "id": "D5439",
@@ -8408,7 +8408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この記憶の世界の[color:1]歴史書[color:0]は[nl][nl]城にあったと[nl][color:3]エメロード姫[color:0]は言っていた…[nl][nl]それじゃ、[color:3]エメロード姫[color:0]の言った通り[color:3]カイル先生[color:0]が魔物を…！？",
-   "en": "The [color:1]history book[color:0] of this[nl]memory world...[nl][nl][color:3]Princess Emeraude[color:0] said it[nl]was in the castle...[nl][nl]Then [color:3]Princess Emeraude[color:0] was right.[nl]So [color:3]Kyle-sensei[color:0] really is the one[nl][nl]who freed the monsters...!?"
+   "en": "The [color:1]history book[color:0] of this[nl]memory world...[nl][nl][color:3]Princess Emeraude[color:0] said it[nl]was in the castle...[nl][nl]Then [color:3]Princess Emeraude[color:0] was[nl]right. [color:3]Kyle-sensei[color:0] really freed[nl][nl]the monsters...!?"
   },
   {
    "id": "D5451",

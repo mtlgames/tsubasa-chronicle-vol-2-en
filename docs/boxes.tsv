@@ -1,7 +1,7 @@
 # group	wrap	line_max	shot	note
 # Cells are 6 px half-width units; measured in the game with the dialogue/UI marker screenshots.
 # dialogue: auto-wraps at 17 glyph cells/line (34 cells); UI: 19 glyph cells (38 cells);
-# wireless: inline Shift-JIS prompt slot holds 14 fullwidth characters (28 cells), single line.
+# wireless: inline Shift-JIS prompt slot holds 15 fullwidth characters (30 cells), single line.
 dialogue	self	34	docs/boxes_shots/dialogue.png	measured dialogue box: 17 glyph cells/line auto-wrap, 2 lines/page
 ui	self	38	docs/boxes_shots/ui.png	measured UI/menu prompt box screenshot + 17-19 glyph cell line width
 wireless	none	30	docs/boxes_shots/wireless.png	2 live Shift-JIS trade prompts, 15 fullwidth chars = 30 cells

@@ -14,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import ndspy.rom  # noqa: E402
+from ndspy import _common as ndspy_common  # noqa: E402
 import ndsrom  # noqa: E402
 import extract  # noqa: E402
 import engfont  # noqa: E402
@@ -260,9 +261,17 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
         assert 0 <= imm <= 0xFF
         return struct.pack("<I", 0xE3A00000 | imm)
 
+    def mov_r2(imm):
+        assert 0 <= imm <= 0xFF
+        return struct.pack("<I", 0xE3A02000 | imm)
+
     def patch_mov(va, orig_imm, new_imm, label):
         if new_imm != orig_imm:
             put(va - 0x02000000, mov_r0(new_imm), label, expect=mov_r0(orig_imm))
+
+    def patch_mov_r2(va, orig_imm, new_imm, label):
+        if new_imm != orig_imm:
+            put(va - 0x02000000, mov_r2(new_imm), label, expect=mov_r2(orig_imm))
 
     def patch_u32(va, orig_val, new_val, label):
         if new_val != orig_val:
@@ -286,9 +295,10 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
     # Group 4: Bottom-left status box labels (0x02046010: U2890 Saving., 0x02046404: U050C Settings)
     patch_mov(0x02045FF0, 3, max(3, ui_cells["U2890"]), "cap_U2890")
     patch_mov(0x020463E4, 2, max(2, ui_cells["U050C"]), "cap_U050C")
-    # Group 5: Card-change dialog (0x0204F0EC: U232C at slot 0x1C2, then U0D1C Cancel at pool 0x0204F45C)
+    # Group 5: Card-change dialog (0x0204F0EC & duplicate 0x0204F694: U232C at slot 0x1C2, U0D1C at pool 0x0204F45C)
     c_u232c = max(8, ui_cells["U232C"])
     patch_mov(0x0204F0CC, 8, c_u232c, "cap_U232C")
+    patch_mov(0x0204F674, 8, c_u232c, "cap_U232C_dup")
     patch_u32(0x0204F45C, 0x1CA, 0x1C2 + c_u232c, "slot_U0D1C")
     # Group 6: Battle rule banner (0x02067854: U2A34 at slot 0x1C2, U33DC at pool 0x02068444)
     c_u2a34 = max(9, ui_cells["U2A34"])
@@ -304,6 +314,44 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
     patch_mov(0x020708D4, 5, max(5, ui_cells["U15D4"]), "cap_U15D4")
     # Group 8: Cafe ingredients header (0x02074D6C: U07F4)
     patch_mov(0x02074D44, 3, max(3, ui_cells["U07F4"]), "cap_U07F4")
+    # Group 9: Clover Cafe menu buttons (0x0207777C: U1D78 slot 7, 0x02077844: U170C slot 7+c_u1d78; slots 21..49 free)
+    c_u1d78 = max(6, ui_cells["U1D78"])
+    c_u170c = max(5, ui_cells["U170C"])
+    patch_mov(0x02077750, 6, c_u1d78, "cap_U1D78")
+    patch_mov(0x02077810, 0x0D, 7 + c_u1d78, "slot_U170C")
+    patch_mov(0x02077818, 5, c_u170c, "cap_U170C")
+    # Group 10: Gallery Shop / Gallery Menu card/event/BGM names (table 0x0209101C, 359 entries).
+    # HUD OBJ tiles begin at slot 85, so keep all Gallery Shop / Gallery Menu text slots strictly inside 0..84:
+    #   Gallery Menu: list base=0 (slots 0..59), header "Choose an item." moved 0x32 -> 0x3C (slots 60..71).
+    #   Gallery Shop: header moved 0x1B -> 0 (cap 8, slots 0..7), preview slot 9..20, list base 0x28 -> 0x15 (21..80).
+    card_cells = [ui_cells[ui_raw_by_va[struct.unpack_from("<I", orig_arm9, 0x9101C + i * 4)[0]][0]] for i in range(359)]
+    c_cards = max(9, max(card_cells))
+    if c_cards > 12:
+        raise ValueError(f"table 0x0209101C card name needs {c_cards} cells > 12 slot/bar cap")
+    c_u3528 = max(8, ui_cells["U3528"])
+    if c_u3528 > 9:
+        raise ValueError(f"U3528 needs {c_u3528} cells > 9 slots before preview slot 9")
+    patch_mov(0x02041CF8, 9, c_cards, "cap_card_preview")        # 0x02041D28 slot 9..20 (next slot 0x1B=27)
+    patch_mov(0x02040934, 9, c_cards, "stride_card_list")        # 0x020409A4 5-row list stride
+    patch_mov(0x0204094C, 9, c_cards, "cap_card_list")           # 0x020409A4 5-row list cap
+    patch_mov(0x02044040, 0x32, 0x3C, "slot_gallery_hdr1")       # Gallery Menu header slot 50 -> 60 (60..71 < 85)
+    patch_mov(0x0204517C, 0x32, 0x3C, "slot_gallery_hdr2")
+    patch_mov(0x02041448, 0x1B, 0x00, "slot_gshop_hdr")          # Gallery Shop header slot 27 -> 0 (0..7)
+    patch_mov(0x02041450, 0x0D, c_u3528, "cap_gshop_hdr")        # Gallery Shop header cap 13 -> 8
+    patch_mov(0x020412C8, 0x28, 0x15, "base_slot_gshop_list1")   # Gallery Shop list base 40 -> 21 (21..80 < 85)
+    patch_mov(0x02041A28, 0x28, 0x15, "base_slot_gshop_list2")
+    # Group 11: Save/Continue world & area names (0x0203E038, 0x0203E09C, 0x0203E15C; table 0x0216CFD0[0..63])
+    # Box is x=16..240 (inner 24..232 = 208 px): world x=24 (8 cells -> 120), area x=124 (9 cells -> 232), status x=24 slot 17.
+    loc_cells = [ui_cells[ui_raw_by_va[struct.unpack_from("<I", orig_arm9, 0x16CFD0 + i * 4)[0]][0]] for i in range(64)]
+    if max(loc_cells) > 9:
+        raise ValueError(f"table 0x0216CFD0[0..63] location name needs {max(loc_cells)} cells > 9 cap")
+    patch_mov(0x0203E008, 6, 8, "cap_save_world")
+    patch_mov_r2(0x0203E030, 0x20, 0x18, "x_save_world")
+    patch_mov(0x0203E064, 6, 8, "slot_save_area")
+    patch_mov(0x0203E06C, 6, 9, "cap_save_area")
+    patch_mov_r2(0x0203E094, 0x68, 0x7C, "x_save_area")
+    patch_mov(0x0203E12C, 0x0C, 0x11, "slot_save_status")
+    patch_mov_r2(0x0203E154, 0x20, 0x18, "x_save_status")
 
     # Overlay table sizes (ramSize = word 2 at entry offset 8).
     ovt = bytearray(rom.arm9OverlayTable)
@@ -377,6 +425,13 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
         rom.files[fid] = bytes(out)
     if verbose:
         print(f"  graphics: {n_gfx} rows applied, arm9 writes: {len(writes)}")
+
+    # Translate the NDS home-menu banner's English slot (offset 0x340..0x440) and update CRC16 (offset 0x02).
+    banner = bytearray(rom.iconBanner)
+    en_title = "Tsubasa Chronicle Vol. 2\nARIKA".encode("utf-16le")
+    banner[0x340:0x440] = en_title.ljust(0x100, b"\x00")
+    struct.pack_into("<H", banner, 0x02, ndspy_common.crc16(bytes(banner[0x20:0x840])))
+    rom.iconBanner = bytes(banner)
 
     rom.arm9 = bytes(arm9)
     rom.arm9OverlayTable = bytes(ovt)

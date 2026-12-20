@@ -7,7 +7,7 @@ Method (**verified**):
 
 > **Important architectural discovery:** Many UI buttons and character/country name sheets exist as `.ancg` files in `bmp/` with **zero** filename references in `arm9.bin` because the developers compiled them directly into `arm9.bin` as uncompressed 4bpp C arrays — often **duplicated 2–4 times** across separate C modules (verified by exact MD5 hash!). Any redraw of those embedded sheets MUST patch **all identical copies** in `arm9.bin` (and we should confirm via poison test in Phase 6/7 whether any unreferenced `.ancg` is ever loaded dynamically).
 
-Per D5 (`docs/decisions.md`): translate **all** graphics text (titles, menus, banners, cards, buttons); keep the Japanese logo only if no official English version exists (Tsubasa: Reservoir Chronicle has an official English logo!).
+Per D5 and D9 (`docs/decisions.md`): translate **all** graphics text (titles, menus, banners, cards, buttons); keep the Japanese `ツバサクロニクル` title logo (`title_rogo00/01`, `#01..#06` eyecatch, `swf:945` opening) because this game has no official English release or logo.
 
 ---
 

@@ -3,7 +3,7 @@
 Newlines: dialogue [nl] and UI [u0]/[u2] become the literal two characters \\n;
 all other control tokens are stripped.
 Groups: D* -> dialogue (self-wrapping box, 17 glyph cells = 34 half-cells per line);
-U* -> ui (self-wrapping box, 19 glyph cells = 38 half-cells); W* -> wireless (single line, 14 fullwidth = 28 half-cells).
+U* -> ui (self-wrapping box, 19 glyph cells = 38 half-cells); W* -> wireless (single line, 15 fullwidth = 30 half-cells).
 """
 import json
 import re
@@ -11,13 +11,28 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import engfont  # noqa: E402
+
 SCRIPT = ROOT / "script"
 OUT = ROOT / "build" / "text.tsv"
-TOKEN = re.compile(r"\[([^\]\n]+)\]")
+# Match UI colour codes [u1][uN] before generic tokens so [u1][u0]/[u1][u2] are not turned into newlines.
+TOKEN = re.compile(r"\[u1\]\[u\d\]|\[([^\]\n]+)\]")
 LINE_TAGS = {"nl", "u0", "u2"}
 
 
-def flat(text, mode):
+def flat(text, mode, encoded=False):
+    if encoded and mode in ("dialogue", "ui") and text:
+        out = []
+        for is_tok, val in engfont.normalize_pieces(text):
+            if is_tok:
+                if val in LINE_TAGS:
+                    out.append("\\n")
+                elif val in engfont.PLACEHOLDERS:
+                    out.append("? ")
+            else:
+                out.append(val + (" " if len(val) % 2 else ""))
+        return "".join(out)
     out = []
     pos = 0
     for m in TOKEN.finditer(text):
@@ -49,7 +64,7 @@ def rows():
             eid = e["id"]
             group, mode = group_for(eid)
             jp = flat(e.get("jp", ""), mode)
-            en = flat(e.get("en", ""), mode)
+            en = flat(e.get("en", ""), mode, encoded=True)
             if "\t" in jp or "\t" in en:
                 raise ValueError("tab in text for %r" % eid)
             yield eid, group, jp, en

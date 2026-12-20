@@ -46,8 +46,12 @@ _ASCII_B64 = (
     "x33VUMMd27mLEUR72bXpZUyzi3q4rhfuun68Fa7PbvJ6qVU3fPy/6T+QDmo+"
 )
 
-TOKEN_RE = re.compile(r"\[([^\]\n]+)\]")
+TOKEN_RE = re.compile(r"\[u1\]\[u\d\]|\[([^\]\n]+)\]")
 PLACEHOLDERS = {"ph1000", "ph1014", "ph2000"}
+_NONCOLOR_PREFIXES = ("wait:", "speed:", "fx")
+_CLOSING_COLORS = {"[color:0]", "[u1][u5]"}
+_INLINE_PUNCT = set(".,!?:~-")
+_POSS_FOLLOW = set(" .,!?:;~-\"')]")
 
 
 def ascii_glyphs():
@@ -99,15 +103,102 @@ def pair_bitmap(left, right):
 
 
 def split_tokens(text):
-    """Yield (is_token, value) pieces: tokens yield inner text, plain text chunks."""
+    """Yield (is_token, value) pieces: tokens yield inner text (or 'u1][uN' for UI color), plain text chunks."""
     pos = 0
     for m in TOKEN_RE.finditer(text):
         if m.start() > pos:
             yield False, text[pos:m.start()]
-        yield True, m.group(1)
+        yield True, m.group(0)[1:-1]
         pos = m.end()
     if pos < len(text):
         yield False, text[pos:]
+
+
+def _is_inline_token(tok):
+    """Inline tokens within a line that do not break lines or insert runtime values."""
+    return tok.startswith("u1][u") or tok.startswith("color:") or tok.startswith(_NONCOLOR_PREFIXES)
+
+
+def _is_noncolor_token(tok):
+    return tok.startswith(_NONCOLOR_PREFIXES)
+
+
+def normalize_pieces(text):
+    """Align odd-length plain runs across inline tokens so digraph padding never splits words or inserts stray spaces.
+
+    Returns a list of (is_token, inner_or_plain) pairs with the same convention as split_tokens().
+    Rules (applied left-to-right within each inline span between newlines / placeholders / structural tokens):
+      1. Trailing space before inline token(s): move space after the token(s) (space has 0 ink pixels).
+      2. Leading space after inline token(s): move space before the token(s) (space has 0 ink pixels).
+      3. Single closing color token ([color:0] or [u1][u5]) before punctuation: pull '...' (3 chars),
+         "'s<sep>" (3 chars), or one trailing punctuation char into the closing colored cell so punctuation
+         never floats 6 px to the right.
+      4. Non-color inline tokens ([wait:*], [speed:*], [fx*]): shift 1 char right onto an even pair boundary.
+    """
+    raw = [[is_tok, val] for is_tok, val in split_tokens(text)]
+    out = []
+    i = 0
+    while i < len(raw):
+        if raw[i][0] and not _is_inline_token(raw[i][1]):
+            out.append((True, raw[i][1]))
+            i += 1
+            continue
+        seg = []
+        while i < len(raw) and not (raw[i][0] and not _is_inline_token(raw[i][1])):
+            seg.append(raw[i])
+            i += 1
+        merged = []
+        for is_tok, val in seg:
+            if not is_tok and merged and not merged[-1][0]:
+                merged[-1][1] += val
+            else:
+                merged.append([is_tok, val])
+        k = 0
+        while k < len(merged):
+            if not merged[k][0] and len(merged[k][1]) % 2 == 1:
+                t_start = k + 1
+                t_end = t_start
+                while t_end < len(merged) and merged[t_end][0]:
+                    t_end += 1
+                if t_start < t_end and t_end < len(merged) and not merged[t_end][0] and merged[t_end][1]:
+                    toks = [merged[m][1] for m in range(t_start, t_end)]
+                    a, b = merged[k][1], merged[t_end][1]
+                    if a.endswith(" "):
+                        merged[k][1] = a[:-1]
+                        merged[t_end][1] = " " + b
+                    elif b.startswith(" "):
+                        merged[k][1] = a + " "
+                        merged[t_end][1] = b[1:]
+                    elif len(toks) == 1 and f"[{toks[0]}]" in _CLOSING_COLORS and b.startswith("..."):
+                        merged[k][1] = a + "..."
+                        merged[t_end][1] = b[3:]
+                    elif (len(toks) == 1 and f"[{toks[0]}]" in _CLOSING_COLORS
+                          and b.startswith("'s") and len(b) >= 3 and b[2] in _POSS_FOLLOW):
+                        merged[k][1] = a + b[:3]
+                        merged[t_end][1] = b[3:]
+                    elif len(toks) == 1 and f"[{toks[0]}]" in _CLOSING_COLORS and b[0] in _INLINE_PUNCT:
+                        merged[k][1] = a + b[0]
+                        merged[t_end][1] = b[1:]
+                    elif all(_is_noncolor_token(t) for t in toks):
+                        merged[k][1] = a + b[0]
+                        merged[t_end][1] = b[1:]
+            k += 1
+        for is_tok, val in merged:
+            if is_tok or val:
+                out.append((is_tok, val))
+    return out
+
+
+def line_encoded_cells(line_text):
+    """Exact number of 12-px glyph cells Codec.encode() emits for a single line (with inline tokens)."""
+    cells = 0
+    for is_tok, val in normalize_pieces(line_text):
+        if is_tok:
+            if val in PLACEHOLDERS:
+                cells += 1
+        else:
+            cells += (len(val) + 1) // 2
+    return cells
 
 
 def plain_pairs(seg):
@@ -126,7 +217,7 @@ def plain_pairs(seg):
 def collect_pairs(texts):
     pairs = set()
     for text in texts:
-        for is_tok, val in split_tokens(text):
+        for is_tok, val in normalize_pieces(text):
             if is_tok:
                 if val in PLACEHOLDERS:
                     pairs.update(plain_pairs("?"))
@@ -154,10 +245,13 @@ class Codec:
     def encode(self, text, mode):
         """Encode a script-format text (tokens + ASCII) -> bytes incl. FFFF terminator."""
         out = bytearray()
-        for is_tok, val in split_tokens(text):
+        for is_tok, val in normalize_pieces(text):
             if is_tok:
                 if val in PLACEHOLDERS:
                     out += self.encode_plain("?")
+                elif val.startswith("u1][u"):
+                    out += extract.token_to_bytes("u1", mode)
+                    out += extract.token_to_bytes(val[4:], mode)
                 else:
                     out += extract.token_to_bytes(val, mode)
             else:

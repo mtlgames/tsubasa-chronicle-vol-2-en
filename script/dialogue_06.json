@@ -80,7 +80,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "三百年前には魔物を倒すには至らず[nl]封印することしかできませんでした",
-   "en": "Three hundred years ago, it could[nl]not be defeated, only sealed."
+   "en": "Three hundred years ago, they[nl]could only seal, not defeat it."
   },
   {
    "id": "D5510",
@@ -1920,7 +1920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx16]へぇー[fx16][nl][nl][color:6]喫茶店[color:0]でお菓子作ったり[nl]いろんな人と[color:4]バトル[color:0]したりとか[nl][nl]いつでもできるんだー",
-   "en": "[fx16]Ooh.[fx16][nl][nl]We can bake sweets at the[nl][color:6]cafe[color:0], [color:4]battle[color:0] all kinds of folks...[nl][nl]We can do it anytime!"
+   "en": "[fx16]Ooh.[fx16][nl][nl]We can bake sweets at the[nl][color:6]cafe[color:0] and [color:4]battle[color:0] everyone...[nl][nl]We can do it anytime!"
   },
   {
    "id": "D5740",
@@ -8664,7 +8664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "また挑戦を受けるぞ[nl][wait:20]いつでも来なさい",
-   "en": "I'll accept your challenge again.[nl][wait:20]Come anytime."
+   "en": "I'll accept your challenge.[nl][wait:20]Come anytime."
   },
   {
    "id": "D6583",

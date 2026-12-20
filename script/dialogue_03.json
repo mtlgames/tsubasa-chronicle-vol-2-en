@@ -736,7 +736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "干渉できる値が限られているのは[nl]あちらも同じ[nl][nl]たとえ予測とちがうことが[nl]起こったとしても[nl][nl]それもまた「道筋」のうちだ",
-   "en": "Their interference is limited too.[nl][nl]Even if something beyond[nl]our predictions happens,[nl][nl]that too is part of the[nl]'path'."
+   "en": "Their interference is limited.[nl][nl]Even if something beyond[nl]our predictions happens,[nl][nl]that too is part of the[nl]'path'."
   },
   {
    "id": "D2292",
@@ -832,7 +832,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児[color:0]といっしょにいた人のことを[nl]考えてたの？",
-   "en": "Were you thinking about the person[nl]who was with the [color:1]Oni[color:0]?"
+   "en": "Were you thinking of the person[nl]who was with the [color:1]Oni[color:0]?"
   },
   {
    "id": "D2304",
@@ -1064,7 +1064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[wait:10]何かできることがあったら[nl]言ってね",
-   "en": "But [wait:10]if there's anything I can do,[nl]tell me, okay?"
+   "en": "But [wait:10]if there's anything I can[nl]do, tell me, okay?"
   },
   {
    "id": "D2333",
@@ -1184,7 +1184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]情報屋[color:0]に行って[nl]他に事件がないか聞いてきます",
-   "en": "I'll go to the [color:6]info broker[color:0] and ask[nl]if there are other incidents."
+   "en": "I'll ask the [color:6]info broker[color:0] if[nl]there are other incidents."
   },
   {
    "id": "D2348",
@@ -1456,7 +1456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ならないと言ったらウソになります[nl][nl]あの人の記憶を[nl]消すことなんてできません",
-   "en": "I'd be lying if I said it didn't.[nl][nl]I can't just erase my memories[nl]of him."
+   "en": "I'd be lying if I said no.[nl][nl]I can't just erase my memories[nl]of him."
   },
   {
    "id": "D2382",
@@ -1800,7 +1800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "桜の木の下で声が聞こえて[nl]その声を聞いた者は[nl][nl]消えてしまうんですよね",
-   "en": "A voice is heard under the cherry[nl]tree, and whoever hears it[nl][nl]vanishes, right?"
+   "en": "A voice calls under the cherry[nl]tree, and whoever hears it[nl][nl]vanishes, right?"
   },
   {
    "id": "D2425",
@@ -2112,7 +2112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だけど、すべて終わらせても[nl]何も聞けなかったんです",
-   "en": "But even after finishing them all,[nl]we learned nothing."
+   "en": "Even after finishing them all,[nl]we learned nothing."
   },
   {
    "id": "D2464",
@@ -2360,7 +2360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[color:1]鬼児を従えるモノ[color:0]に関しては[nl]ここでは教えられないと答えました",
-   "en": "But she said she couldn't tell us[nl]about [color:1]the one who commands Oni[color:0]."
+   "en": "She said she couldn't tell us[nl]about [color:1]the one who commands Oni[color:0]."
   },
   {
    "id": "D2495",
@@ -2600,7 +2600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（ちょっと離れると見失う[nl][wait:20][fx4]　[color:3]黒[fx4]網さん[color:0]とはぐれないように…）[nl][nl]（目隠しして歩いたときのように[nl][fx4]　気[fx4]配を感じるんだ…）[nl][nl]（見えなくても反応できるように）",
-   "en": "(If I fall behind, I'll lose him.[nl][wait:20][fx4] D[fx4]on't lose [color:3]Kurogane-san[color:0]...)[nl][nl](Like when I walked blindfolded,[nl][fx4] s[fx4]ense everything around me...)[nl][nl](So I can react even if I can't[nl]see...)"
+   "en": "(If I fall behind, I'll lose[nl]him.[wait:20][fx4] Don't[fx4] lose [color:3]Kurogane-san[color:0]...)[nl][nl](Like when I walked blindfolded,[nl][fx4] sense[fx4] everything around me...)[nl][nl](So I can react even if I can't[nl]see...)"
   },
   {
    "id": "D2525",
@@ -3088,7 +3088,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それなりの実力を持った[nl][color:1]鬼児狩り[color:0]であるということ",
-   "en": "that you possess some real skill,[nl]that you are [color:1]Oni Hunters[color:0]."
+   "en": "that you have real skill,[nl]that you are [color:1]Oni Hunters[color:0]."
   },
   {
    "id": "D2586",
@@ -3376,7 +3376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]ファイ[color:0]、[wait:10]前に言ったよね…[nl][nl]笑ったり楽しんだりしたからって[nl]誰も[color:3]小狼[color:0]を責めないって",
-   "en": "[color:3]Fai[color:0],[wait:10] you said it before, right...[nl][nl]Even if he smiles and has fun,[nl]nobody blames [color:3]Syaoran[color:0]."
+   "en": "[color:3]Fai[color:0],[wait:10] you said it before...[nl][nl]Even if he smiles and has fun,[nl]nobody blames [color:3]Syaoran[color:0]."
   },
   {
    "id": "D2622",
@@ -3448,7 +3448,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でもね……[nl][nl]いっしょに旅してる間に[nl][wait:10]そのさびしいがちょっとでも減って[nl][nl][color:3]サクラ[color:0]みたいなあったかーい感じが[nl][wait:20]ちょっとでも増えたらいいなって[nl][nl][color:3]モコナ[color:0]思うの",
-   "en": "But you know...[nl]while we travel together,[nl][nl][wait:10]if that loneliness eased[nl]even a little, and a warm feeling[nl][nl]like [color:3]Sakura[color:0]'s could grow[nl][wait:20]even a little,[nl][nl]that's what [color:3]Mokona[color:0] hopes."
+   "en": "But you know...[nl]while we travel together,[nl][nl][wait:10]if that loneliness eased a bit[nl]and a warm feeling[nl][nl]like [color:3]Sakura[color:0]'s could grow[nl][wait:20]even a little,[nl][nl]that's what [color:3]Mokona[color:0] hopes."
   },
   {
    "id": "D2631",
@@ -4024,7 +4024,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]星史郎さん[color:0]って人だよ[nl][wait:20]その人、[wait:10][color:1]サクラの羽根[color:0]を持ってたの[nl][nl][color:3]小狼[color:0]を桜の下で待ってるって…",
-   "en": "The one called [color:3]Seishiro-san[color:0]![nl][wait:20]That person had [wait:10][color:1]Sakura's feather[color:0].[nl][nl]He's waiting for [color:3]Syaoran[color:0] under[nl]the cherry tree, he said..."
+   "en": "The one called [color:3]Seishiro-san[color:0]![nl][wait:20]He had [wait:10][color:1]Sakura's feather[color:0].[nl][nl]He's waiting for [color:3]Syaoran[color:0] under[nl]the cherry tree, he said..."
   },
   {
    "id": "D2703",
@@ -4536,7 +4536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この国の人々はすべて消え去り[nl][wait:10]そして、[wait:10][color:3]小狼[color:0]も死んだ……",
-   "en": "Everyone in this country vanished,[nl][wait:10]and [wait:10][color:3]Syaoran[color:0] died too..."
+   "en": "Everyone in this land vanished,[nl][wait:10]and [wait:10][color:3]Syaoran[color:0] died too..."
   },
   {
    "id": "D2767",
@@ -4944,7 +4944,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この国の人たちの娯楽施設[nl][wait:20]ようするに遊び場……[nl][nl]いわば遊園地かなぁ",
-   "en": "An amusement facility for locals.[nl][wait:20]In short, a playground...[nl][nl]An amusement park, I guess~"
+   "en": "A recreation spot for locals.[nl][wait:20]In short, a playground...[nl][nl]An amusement park, I guess~"
   },
   {
    "id": "D2818",
@@ -5856,7 +5856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "むこうも実体化したのなら[nl][nl]こっちだって[nl][color:1][color:1]鬼児狩り[color:0]の力があるはずだ",
-   "en": "If they've materialized here too,[nl][nl]then we should also have[nl]the power of [color:1][color:1]Oni Hunters[color:0]."
+   "en": "If they materialized here too,[nl][nl]then we should also have[nl]the power of [color:1][color:1]Oni Hunters[color:0]."
   },
   {
    "id": "D2932",
@@ -6064,7 +6064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "元はそっちが教えてたんだろ？[nl][wait:20]身のこなしが小僧とそっくりだぜ",
-   "en": "You taught him first, didn't you?[nl][wait:20]You move just like the kid."
+   "en": "You taught him first, right?[nl][wait:20]You move just like the kid."
   },
   {
    "id": "D2958",
@@ -6104,7 +6104,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……あなた、[wait:10]呪が掛かっていますね[nl][wait:30][speed:05]それもかなり強力な……",
-   "en": "...You have a curse on you,[wait:10] I see.[nl][wait:30][speed:05]And a rather powerful one..."
+   "en": "...You have a curse on you,[wait:10] huh.[nl][wait:30][speed:05]And a rather powerful one..."
   },
   {
    "id": "D2963",
@@ -6712,7 +6712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ゲームをおもしろくするために[nl][wait:10]誤った情報をワザと与えたのです",
-   "en": "To make the game more interesting,[nl][wait:10]she purposely fed you false info."
+   "en": "To make the game more fun,[nl][wait:10]she purposely fed you false info."
   },
   {
    "id": "D3039",
@@ -6744,7 +6744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "仮想現実のゲーム空間には[nl][wait:10]俺たちのように「生きている者」が[nl][nl]別の姿になって演じる[nl]プレイヤーキャラクターと……",
-   "en": "In the virtual game space,[nl][wait:10]there are 'living people' like us[nl][nl]who take another form and play[nl]player characters, and..."
+   "en": "In the virtual game space,[nl][wait:10]there are 'living folk' like us[nl][nl]who take another form and play[nl]player characters, and..."
   },
   {
    "id": "D3043",
@@ -6752,7 +6752,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]市役所[color:0]の受付さんみたいに[nl][wait:10]ゲーム上に最初から設定されている[nl][nl]演じ手のいない登場人物がいるのよ",
-   "en": "Like [color:6]City Hall[color:0]'s receptionist,[nl][wait:10]characters are pre-set in the game[nl][nl]who have no player from the start."
+   "en": "Like [color:6]City Hall[color:0]'s receptionist,[nl][wait:10]some characters are pre-set[nl][nl]with no player from the start."
   },
   {
    "id": "D3044",
@@ -6776,7 +6776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そういや、小僧が言ってたな[nl][nl][color:1]鬼児[color:0]は生きてるモンの[nl]気配がしねえのに襲ってくるってな",
-   "en": "Come to think of it, the kid said[nl][nl]the [color:1]Oni[color:0] attack even though[nl]they have no living presence."
+   "en": "Come to think of it, the kid[nl]said[nl][nl]the [color:1]Oni[color:0] attack even though[nl]they have no living presence."
   },
   {
    "id": "D3047",
@@ -6848,7 +6848,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]実は彼女も私と同じように[nl][wait:10]このパークを作った一人なのです",
-   "en": "[speed:04]Actually, she is one of the people[nl][wait:10]who built this park, like me."
+   "en": "[speed:04]Actually, she is also one of[nl][wait:10]those who built this park."
   },
   {
    "id": "D3056",
@@ -6968,7 +6968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "僕が立ちされば[nl]ほどなく異変は収まります[nl][nl]ただし実体化した建物や[color:1]鬼児たち[color:0]は[nl]そのまま残るでしょう",
-   "en": "If I leave,[nl]the anomaly will soon settle down.[nl][nl]But the buildings that took form[nl]and the [color:1]Oni[color:0] will remain."
+   "en": "If I leave,[nl]the anomaly will soon settle.[nl][nl]But the buildings that took form[nl]and the [color:1]Oni[color:0] will remain."
   },
   {
    "id": "D3071",
@@ -7384,7 +7384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの男の子と[color:1]羽根[color:0]は[nl]消えてしまったけど[nl][nl][color:1]羽根[color:0]の力の一部は[nl][wait:10]まだわずかに残されているの",
-   "en": "That boy and the [color:1]feather[color:0] are gone,[nl]but part of the [color:1]feather[color:0]'s power[nl][nl][wait:10]still remains, just a little."
+   "en": "That boy and the [color:1]feather[color:0] are[nl]gone, yet part of the [color:1]feather[color:0]'s[nl][nl]power [wait:10]still remains, just a bit."
   },
   {
    "id": "D3123",
@@ -7560,7 +7560,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "命を張って生きてねえやつに[nl][wait:10]人の生き死にを扱う資格はねぇ[nl][nl]たとえそれが仮想の世界でも[wait:30]だ",
-   "en": "Someone who doesn't put their life[nl]on the line[wait:10] has no right[nl][nl]to toy with life and death.[nl][nl]Even in a virtual world![wait:30]"
+   "en": "Someone who won't put their life[nl]on the line[wait:10] has no right[nl][nl]to toy with life and death.[nl][nl]Even in a virtual world![wait:30]"
   },
   {
    "id": "D3145",
@@ -7896,7 +7896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]羽根[color:0]の力が[color:6]桜都国[color:0]に[nl]異変を起こし始めた時[nl][nl]同じ力を発している存在があった…[nl][nl]それが[color:3]サクラさん[color:0][nl][wait:10]あなただったの[nl][nl]だからあの時[nl][wait:10]私はあなたに接触した……",
-   "en": "When the [color:1]feather[color:0]'s power began to[nl]cause anomalies in [color:6]Oto Country[color:0],[nl][nl]there was an existence giving off[nl]the same power...[nl][nl]That was [color:3]Sakura-san[color:0],[nl][wait:10]it was you...[nl][nl]That's why, back then,[nl][wait:10]I made contact with you..."
+   "en": "When the [color:1]feather[color:0]'s power began[nl]causing trouble in [color:6]Oto Country[color:0],[nl][nl]there was someone giving off[nl]the same power...[nl][nl]That was [color:3]Sakura-san[color:0],[nl][wait:10]it was you...[nl][nl]That's why, back then,[nl][wait:10]I made contact with you..."
   },
   {
    "id": "D3187",
@@ -7960,7 +7960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]星史郎さん[color:0]って人は[wait:10][color:1]羽根[color:0]の力で[nl]仮想現実を実体化させたけど[nl][nl]たとえ実体がなくたって[nl][wait:10]現実に存在するものは沢山あるわ",
-   "en": "[color:3]Seishiro-san[color:0],[wait:10] using the [color:1]feather[color:0]'s[nl]power, made virtual reality real,[nl][nl]but even without physical form,[nl][wait:10]many things exist in reality."
+   "en": "[color:3]Seishiro-san[color:0],[wait:10] using the[nl][color:1]feather[color:0]'s power, made VR real,[nl][nl]but even without physical form,[nl][wait:10]many things exist in reality."
   },
   {
    "id": "D3195",

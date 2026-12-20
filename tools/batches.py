@@ -135,28 +135,52 @@ def limit_label(entry):
     return f"{entry['max']}" if entry.get("max") else ""
 
 
+if str(ROOT / "tools") not in sys.path:
+    sys.path.insert(0, str(ROOT / "tools"))
+import engfont  # noqa: E402
+
+
+def raw_lines(en):
+    """Lines with inline tokens intact (splitting on newline tokens / \\n, keeping UI [u1][uN] atomic)."""
+    s = re.sub(r"(?<!\[u1\])\[(?:nl|u0|u2)\]", "\n", en)
+    return s.replace(NEWLINE, "\n").split("\n")
+
+
 def lines(en):
     """The English as the box shows it, one string per line (our newline tokens split lines)."""
-    s = re.sub(r"(?<!\[u1\])\[(?:nl|u0|u2)\]", "\n", en)
-    return TOKEN.sub("", s.replace(NEWLINE, "\n")).split("\n")
+    return [TOKEN.sub("", line) for line in raw_lines(en)]
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """One line's encoded width in 6-px half-cells (dialogue/UI use engfont's actual 2-char cell count)."""
+    if WIDTH_UNIT == "bytes":
+        return len(line.encode())
+    if entry.get("box") in ("dialogue", "ui"):
+        return 2 * engfont.line_encoded_cells(line)
+    return len(TOKEN.sub("", line))
 
 
 def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
     out = []
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
+    rlines = raw_lines(en)
+    if entry.get("max") and max(width(line, entry) for line in rlines) > entry["max"]:
         out.append(f"over the {entry['max']} limit")
     if entry.get("box") == "dialogue":
         # the box shows 2 lines and does not scroll: a 3rd line before [nl][nl] draws under the frame (D0139 shot)
         # choice rows ([flag6]..) are drawn by the choice menu, so lines from the first [flag on don't count
-        for page in re.sub(r"(\[nl\])+$", "", en.split("[flag")[0]).split("[nl][nl]"):  # [nl]s before [flag6] only separate
+        body = en.split("[flag")[0]
+        for page in re.sub(r"(\[nl\])+$", "", body).split("[nl][nl]"):  # [nl]s before [flag6] only separate
             if page.count("[nl]") + 1 > 2:
                 out.append("3+ lines on one page (max 2; [nl][nl] starts a page)")
+                break
+        # Hardware auto-wrap triggers after the 17th glyph cell (arm9 0x02053A90), setting [r4,#0x38]=1;
+        # any [nl] right after a 17-cell line triggers a page break at 0x02053E78 -> 0x0205504C (mid-sentence
+        # break for single [nl], or a blank line 1 + overflow on the next page for [nl][nl]).
+        parts = body.split("[nl]")
+        for part in parts[:-1]:
+            if engfont.line_encoded_cells(part) >= 17:
+                out.append("17-cell line before [nl] triggers spurious page break (max 16 cells / 32 half-cells)")
                 break
     return out
 
@@ -531,8 +555,8 @@ def fit(text, box=None, key=None):
     entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
-    for line in lines(text):
-        print(f"{width(line, entry):5}  {line}")
+    for line in raw_lines(text):
+        print(f"{width(line, entry):5}  {TOKEN.sub('', line)}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
     print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0

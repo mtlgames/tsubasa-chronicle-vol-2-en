@@ -7,7 +7,7 @@ Every translatable string in the game falls into one of three buckets:
 3. **Shift-JIS strings in `arm9.bin`**: **2 identical live prompt strings** (`0x020A02E8` and `0x020A0308`: `このカードでトレードしますか？`, wireless card trade prompt) plus 1-char quotation marks (`0x020D656C`: `「`, `0x02101A98`/`0x02101AA4`/`0x02101AA8`: `」`), rendered by `0x02022834`.
 
 ### Non-Text / Do-Not-Translate Shift-JIS Strings (**verified**)
-- **`0x020D7FA0..0x020D8600`** (referenced by pointer table `0x020E1858`, 184 entries, e.g. `黒鋼`, `カイル`, `サクラ`, `男の子`, `モコナ`, `グロサム`, `町の仲間`):
+- **`0x020D7FA0..0x020D8A10`** (referenced by pointer table `0x020E1858`, 184 entries, e.g. `黒鋼`, `カイル`, `サクラ`, `男の子`, `モコナ`, `グロサム`, `町の仲間`):
   - **DO NOT TRANSLATE.** Disassembly of `0x0204D274..0x0204D2DC` proves the engine compares these strings with `strcmp` (`0x0204731C`) against `0x020E5920` to look up the speaker's portrait/nameplate index. They are never drawn to screen (`0x02022834` cannot even render kanji!).
 
 ---
@@ -85,7 +85,7 @@ All 11 overlays load at RAM `0x023197E0`. Overlay switcher `0x0201A378(slot)` ta
 
 Arm9 data refs in `0x020F7xxx..0x02101xxx` are mostly one big all-strings index; a string's real uses are its
 code literal-pool refs and small tables next to code. Findings that bind the English (fixed in `ui.json`):
-- **Draw call `0x020477D8` / `0x02047778` (coloured) -> core `0x020475CC`**: `r0` string, `r2`,`r3` = x,y px, `[sp+8]` = cell count (`r4`). **Verified in phase 7**: `0x020475CC` clears/uploads/displays exactly `r4` cells (clipping anything past `r4` and overflowing into subsequent tile slots). `tools/final_build.py` patches all 53 card-ability table cell counts (`0x020B43DC..0x020B49A8`, fitting existing VRAM slots `0..11`/`12..25`/`26+`) and all 14 clipped literal draw call sites (21 instructions/pool words with original-byte checks).
+- **Draw call `0x020477D8` / `0x02047778` / `0x02047718` -> core `0x020475CC`**: `r0` string, `r2`,`r3` = x,y px, `[sp+8]` = cell count (`r4`). **Verified in phase 7**: `0x020475CC` clears/uploads/displays exactly `r4` cells (clipping anything past `r4` and overflowing into subsequent tile slots). `tools/final_build.py` patches all 53 card-ability table cell counts (`0x020B43DC..0x020B49A8`, fitting existing VRAM slots `0..11`/`12..25`/`26+`), all 15 clipped literal draw call sites (incl. duplicate `0x0204F674`), the Clover Cafe menu buttons (`0x02077750`, `0x02077810`, `0x02077818`), the 359-entry card/gallery name table callers (`0x02041CF8`, `0x02040934`/`0x0204094C`, `0x02044040`/`0x0204517C`, `0x02041448`/`0x02041450`, `0x020412C8`/`0x02041A28`), and the Save/Continue world/area/status fields (`0x0203E008`..`0x0203E154`). All 159 draw call sites are checked automatically by `tests/test_final_build.py`.
 - **Battle result `0x02064A00`** (table `0x02103290`, index x4): `memcpy` (`0x02006730`, byte count) of JP-sized
   lengths: `U09A4` prefix (0x80 B, number at cell 3) + number + `U04D4` (6 B = 2 cells) / `U1C58` (14 B = 6 cells);
   `U101C` (number at cell 4) + `U2688` (18 B); `U09B4` (number at cell 3) + `U2168` (16 B); card name + `U1034`, then

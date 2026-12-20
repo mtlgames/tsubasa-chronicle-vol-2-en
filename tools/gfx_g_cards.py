@@ -93,13 +93,13 @@ def build_joken(stem, word):
     s = T.sheet(stem)
     px = s.canvas.load()
     for y, i in JK_FACE.items():  # also wipes the divider bars between the old character cells
-        for x in range(8, 63):
+        for x in range(8, 64):
             px[x, y] = s.pal[i]
     pts, w = T.glyph_mask(word, 0, 1)
     x0 = 36 - w // 2
     for (x, y) in pts:
         px[x0 + x, 4 + y] = s.pal[JK_INK[y]]
-    return s, [(8, 4, 55, 11)]
+    return s, [(8, 4, 56, 11)]
 
 
 # --- Mokona fortune button (menu_bot_moco0): wooden plate 96x24, label x 10..84

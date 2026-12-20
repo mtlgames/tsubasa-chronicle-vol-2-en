@@ -216,7 +216,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "もっと強いやつが出てくれば[nl]おもしろいんだがな",
-   "en": "It'd be more fun if a stronger guy[nl]showed up."
+   "en": "It'd be more fun if someone[nl]stronger showed up."
   },
   {
    "id": "D3327",
@@ -600,7 +600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ここは[color:3]小狼くん[color:0]が[nl][color:3]黒網さん[color:0]と修行している池？[nl][nl]わたしも[color:3]小狼くん[color:0]の力になれるように[nl]がんばらなくっちゃ！",
-   "en": "[speed:04]This is the pond where [color:3]Syaoran-kun[color:0][nl]trains with [color:3]Kurogane-san[color:0]?[nl][nl]I have to work hard so I can[nl]help [color:3]Syaoran-kun[color:0] too!"
+   "en": "[speed:04]Is this the pond where[nl][color:3]Syaoran-kun[color:0] and [color:3]Kurogane-san[color:0][nl][nl]train? I have to work hard so[nl]I can help [color:3]Syaoran-kun[color:0] too!"
   },
   {
    "id": "D3375",
@@ -5192,7 +5192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]…なんか勝った気がしねぇ[nl][wait:20]手加減したんじゃないだろうな？",
-   "en": "[speed:04]...Kinda feels like I didn't win.[nl][wait:20]Were you going easy on me?"
+   "en": "[speed:04]...Feels like I didn't win.[nl][wait:20]Were you going easy on me?"
   },
   {
    "id": "D3949",
@@ -6912,7 +6912,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "せいふくを着てて長い黒髪…[nl][wait:20]それに声だ[nl][nl]あの悲鳴は[color:3]知世姫[color:0]の声だった[nl][wait:20]…まちがいねぇ",
-   "en": "A uniform, long black hair...[nl][wait:20]And that voice.[nl][nl]That scream was [color:3]Princess Tomoyo[color:0]'s[nl][wait:20]...No doubt about it."
+   "en": "A uniform, long black hair...[nl][wait:20]And that voice.[nl][nl]That scream was[nl][color:3]Princess Tomoyo[color:0]'s...[wait:20]No doubt."
   },
   {
    "id": "D4164",
@@ -6976,7 +6976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（こいつの嫁がたしか亜女だったな…[wait:20][fx4]　ホ[fx4]ントに記憶の世界なのか…？）[nl][nl]（[color:1]試練[color:0]ってのはどういうことだ！？）",
-   "en": "(His wife was a shrine maiden...[wait:20][nl][fx4] Re[fx4]ally a world of memories...?)[nl][nl]([color:1]Trial[color:0]... What does that mean!?)"
+   "en": "(His wife was a shrine maiden...[nl][wait:20][fx4] Really[fx4] a world of memories...?)[nl][nl]([color:1]Trial[color:0]... What does that mean!?)"
   },
   {
    "id": "D4172",
@@ -8272,7 +8272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]それで、[wait:10]その[color:1]黒い巧断[color:0]だが[nl][wait:10]形とか大きさとか[nl][nl]黒いって以外になんかないのか？",
-   "en": "[speed:04]Now then,[wait:10] about that [color:1]black Kudan[color:0].[nl][wait:10]Its shape, its size... was there[nl][nl]anything besides being black?"
+   "en": "[speed:04]Now then,[wait:10] about that[nl][color:1]black Kudan[color:0].[nl][nl][wait:10]Its shape, its size... anything[nl]else besides being black?"
   },
   {
    "id": "D4334",

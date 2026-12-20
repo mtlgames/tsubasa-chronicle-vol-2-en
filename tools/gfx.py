@@ -10,8 +10,8 @@ NAME is a NitroFS path like bmp/sys_modeselect0.ancg.  VA is an arm9 virtual add
 Render writes an RGB PNG at native tile size (optionally scaled for viewing; import takes native size only).
 Import compares every pixel with the original render: unchanged pixels keep their original palette index, changed
 pixels are mapped to the nearest palette colour (4bpp crops use a fixed 16-colour index palette where RGB
-components are i*17, so exact index recovery is trivial).  ANCG files are recompressed as literal-only Arika LZ,
-which is always valid; the FAT handles the size change.
+components are i*17, so exact index recovery is trivial).  ANCG files are recompressed with greedy Arika LZ
+(`compress_arika`), matching the original compressor; the FAT handles any size change.
 """
 import argparse
 import json
@@ -307,7 +307,7 @@ def cmd_import_ancg(a):
                     else:
                         raw.append(nearest_index(rgb, pal) & 0xFF)
     dec = b"ANCG" + struct.pack("<I", len(raw)) + bytes(raw)
-    out = compress_arika_literal(dec)
+    out = compress_arika(dec)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_bytes(out)
     print("%s -> %s (%d -> %d bytes compressed)" % (name, a.out, len(_comp), len(out)))

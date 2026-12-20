@@ -1208,7 +1208,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "カフェだったら、[wait:10]お客さんから[nl]いろんな情報聞けるしねー",
-   "en": "With a cafe,[wait:10] we can hear all sorts[nl]of info from the customers~"
+   "en": "With a cafe,[wait:10] we can hear lots[nl]of info from the customers~"
   },
   {
    "id": "D6751",
@@ -1984,7 +1984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]市役所[color:0]の子が[nl]偽名でもいいって言うからさー[nl][nl]でも、[wait:10]この国の字わかんないからー[nl][wait:10]だからコレ描いて",
-   "en": "[speed:04]The [color:6]City Hall[color:0] kid said[nl]a fake name was fine, so~[nl][nl]But,[wait:10] I can't write this country's[nl]letters,[wait:10] so I drew this~"
+   "en": "[speed:04]The [color:6]City Hall[color:0] kid said[nl]a fake name was fine, so~[nl][nl]But,[wait:10] I can't write their[nl]letters,[wait:10] so I drew this~"
   },
   {
    "id": "D6848",
@@ -2136,7 +2136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]ファイさん[color:0]に教えてもらっていれたの[nl]チョコレートっていうのを[nl]温めた飲み物なんですって",
-   "en": "[color:3]Fai-san[color:0] taught me how to make it.[nl][nl]It's a warm drink called[nl]chocolate, he says."
+   "en": "[color:3]Fai-san[color:0] showed me how.[nl][nl]It's a warm drink called[nl]chocolate, he says."
   },
   {
    "id": "D6867",
@@ -2432,7 +2432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:06]……いつか…[nl][wait:10]…[color:1]羽根[color:0]が全部もどったら……[nl][nl][color:3]小狼くん[color:0]のことも…[nl]…思い出せるよね……[nl][nl]きっと………",
-   "en": "[speed:06]...Someday...[nl][wait:10]...when all my [color:1]feathers[color:0] return...[nl][nl]I'll remember you too,[nl][color:3]Syaoran-kun[color:0]... won't I...?[nl][nl]I'm sure of it..."
+   "en": "[speed:06]...Someday...[nl][wait:10]...when all my [color:1]feathers[color:0] return[nl][nl]I'll remember you too,[nl][color:3]Syaoran-kun[color:0]... won't I...?[nl][nl]I'm sure of it..."
   },
   {
    "id": "D6904",
@@ -2592,7 +2592,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも[color:3]黒網[color:0]がね[nl][nl][color:3]侑子[color:0]がただで差し入れするわけ[nl]ないって言って食べなかったの！[nl][nl]でもね、[wait:20][color:3]ファイ[color:0]が「[fx8]えいっ！[fx8]」[wait:10]って[nl]お口に入れちゃった！",
-   "en": "But [color:3]Kurogane[color:0], you know--[nl][nl]he said [color:3]Yuko[color:0] wouldn't send a[nl]free gift, so he wouldn't eat it![nl][nl]But then,[wait:20] [color:3]Fai[color:0] went \"[fx8]Take that![fx8]\"[wait:10][nl]and popped it right in his mouth!"
+   "en": "But [color:3]Kurogane[color:0], you know--[nl][nl]he said [color:3]Yuko[color:0] wouldn't send a[nl]free gift, so he refused it![nl][nl]Then,[wait:20] [color:3]Fai[color:0] went \"[fx8]Take that![fx8]\"[wait:10][nl]and popped it right in his mouth!"
   },
   {
    "id": "D6924",
@@ -2600,7 +2600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "一口でも食べたことには[nl]変わりないわね[nl][nl]ホワイトデー期待して待ってるわ[nl][nl][speed:05]お返しは倍返し[nl][wait:30]遅れた罰は三倍返しが基本なのよ",
-   "en": "Either way, he did eat a bite,[nl]so it's the same thing.[nl][nl]I'm looking forward to White Day.[nl][nl][speed:05]A return gift is double,[nl][wait:30]late returns are triple, you see."
+   "en": "Either way, he did eat a bite,[nl]so it's the same thing.[nl][nl]I'll be waiting for White Day.[nl][nl][speed:05]A return gift is double,[nl][wait:30]late returns are triple, you see."
   },
   {
    "id": "D6925",
@@ -2624,7 +2624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]きっと誰かが噂してるんだー[nl][wait:10]ひゅ〜ひゅ〜",
-   "en": "[speed:04]Someone must be talking about you~[nl][wait:10]Whoo-hoo~"
+   "en": "[speed:04]Someone's talking about you~[nl][wait:10]Whoo-hoo~"
   },
   {
    "id": "D6928",
@@ -3320,7 +3320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お前強いな！[nl][wait:20][speed:04]けど右側の反応がちょっと遅い[nl][nl]どうかしたのか？",
-   "en": "You're strong![nl][wait:20][speed:04]But your right reacts a bit slow.[nl][nl]What's wrong?"
+   "en": "You're strong![nl][wait:20][speed:04]Your right reacts a bit slow.[nl][nl]What's wrong?"
   },
   {
    "id": "D7015",
@@ -3808,7 +3808,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]オレはずっと待ってたからなぁ…[nl][nl]…連れてってくれる[nl][wait:20]誰かを…",
-   "en": "[speed:05]I've been waiting all this time...[nl][nl]...for someone to[nl][wait:20]take me away..."
+   "en": "[speed:05]I waited all this time...[nl][nl]...for someone to[nl][wait:20]take me away..."
   },
   {
    "id": "D7076",
@@ -4000,7 +4000,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この国は、[wait:10]小競り合いやケンカ以上の人間同土の争いは存在しないの[nl][nl]けれど…[nl][wait:20]彼は[color:1]鬼児[color:0]を操っていた……",
-   "en": "Here,[wait:10] there are no human conflicts[nl]beyond little fights.[nl][nl]But...[nl][wait:20]he was controlling [color:1]Oni[color:0]..."
+   "en": "Here,[wait:10] there's no human strife[nl]beyond little fights.[nl][nl]But...[nl][wait:20]he was controlling [color:1]Oni[color:0]..."
   },
   {
    "id": "D7100",
@@ -4400,7 +4400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたの言葉が嘘かどうかは[nl]おれにはわかりません[nl][nl]でも、その吸血鬼を[nl]ずっと探してるっていうのは[nl][nl]本当だと思うから",
-   "en": "I can't tell whether your[nl]words are a lie or not.[nl][nl]But I think you really have[nl]been searching for those vampires[nl][nl]all this time."
+   "en": "I can't tell whether your[nl]words are a lie or not.[nl][nl]But I think you really have[nl]hunted those vampires[nl][nl]all this time."
   },
   {
    "id": "D7150",
@@ -5120,7 +5120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でもね……[nl][nl]いっしょに旅してる間に[nl][wait:10]そのさびしいがちょっとでも減って[nl][nl][color:3]サクラ[color:0]みたいなあったかーい感じが[nl][wait:20]ちょっとでも増えたらいいなって[nl][nl][color:3]モコナ[color:0]思うの",
-   "en": "But you know...[nl][nl]While we travel together,[nl][wait:10]if that loneliness shrinks a bit,[nl][nl]and a warm feeling like [color:3]Sakura[color:0]'s[nl][wait:20]grows a little too...[nl][nl]that's what [color:3]Mokona[color:0] hopes."
+   "en": "But you know...[nl][nl]While we travel together,[nl][wait:10]if that loneliness eases a bit,[nl][nl]and a warm feeling like[nl][color:3]Sakura[color:0]'s[wait:20] grows a little too...[nl][nl]that's what [color:3]Mokona[color:0] hopes."
   },
   {
    "id": "D7240",
@@ -5256,7 +5256,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ということは[nl][color:3]次元の魔女[color:0]に対価をわたしたのかな",
-   "en": "That means he paid a price to the[nl][color:3]Dimension Witch[color:0], I guess."
+   "en": "So he paid a price to the[nl][color:3]Dimension Witch[color:0], I guess."
   },
   {
    "id": "D7257",
@@ -5288,7 +5288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さすがですね[nl][nl]これを得るために本物の右目は[nl]対価として魔女にわたしました",
-   "en": "As expected.[nl][nl]To get this, I gave my true right[nl]eye to the Witch as the price."
+   "en": "As expected.[nl][nl]For this, I gave my true right[nl]eye to the Witch as the price."
   },
   {
    "id": "D7261",
@@ -5296,7 +5296,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "けれど、[wait:10]その魔力は[nl]回数限定ですよねぇ？[nl][nl]わたれる世界の回数が限られている",
-   "en": "But[wait:10] that magic can only be used[nl]a limited number of times, right?[nl][nl]The number of worlds you can[nl]travel to is limited."
+   "en": "But[wait:10] that magic only works a[nl]limited number of times, right?[nl][nl]The number of worlds you can[nl]travel to is limited."
   },
   {
    "id": "D7262",
@@ -7120,7 +7120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]羽根[color:0]の力が[color:6]桜都国[color:0]に[nl]異変を起こし始めた時[nl][nl]同じ力を発している存在があった…[nl][nl]それが[color:3]サクラさん[color:0][nl][wait:10]あなただったの[nl][nl]だからあの時[nl][wait:10]私はあなたに接触した……",
-   "en": "When the [color:1]feather[color:0]'s power began[nl]causing anomalies in [color:6]Oto Country[color:0],[nl][nl]there was a being giving off the[nl]same power...[nl][nl]And [color:3]Sakura-san[color:0]...[nl][wait:10]that was you.[nl][nl]That's why I reached out to[nl][wait:10]you back then..."
+   "en": "When the [color:1]feather[color:0]'s power began[nl]causing trouble in [color:6]Oto Country[color:0],[nl][nl]there was a being giving off[nl]the same power...[nl][nl]And [color:3]Sakura-san[color:0]...[nl][wait:10]that was you.[nl][nl]That's why I reached out to[nl][wait:10]you back then..."
   },
   {
    "id": "D7490",
@@ -8792,7 +8792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "初めて[color:6]城[color:0]へ来た時に[nl][color:1]歴史書[color:0]だけではなく[nl][nl]この[color:6]城[color:0]の地図も[nl]見つけることができたのだよ[nl][nl]そして、その地図には[nl][color:6]水門[color:0]を使わずとも[nl][nl][color:6]地下礼拝堂[color:0]に通じる[nl]隠し通路のことが書いてあったのだ",
-   "en": "When I first came to the [color:6]castle[color:0], I[nl]found not only the [color:1]history book[color:0],[nl][nl]I was also able to find a map[nl]of this [color:6]castle[color:0].[nl][nl]And that map showed a secret[nl]path needing no [color:6]sluice gate[color:0],[nl][nl]leading to the [color:6]underground chapel[color:0]."
+   "en": "When I first came to the [color:6]castle[color:0],[nl]I found the [color:1]history book[color:0],[nl][nl]and I also found a map[nl]of this [color:6]castle[color:0].[nl][nl]And that map showed a secret[nl]path needing no [color:6]sluice gate[color:0],[nl][nl]leading to the [color:6]underground chapel[color:0]."
   },
   {
    "id": "D7699",

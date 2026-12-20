@@ -512,7 +512,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "目的はちがうけど手段はいっしょ[nl][nl]ようはちがう次元……[nl][wait:20]異世界へ行きたいの",
-   "en": "Your goals differ, but your means[nl]are the same.[nl][nl]In short, you want to go to[nl]another dimension...[wait:20]a new world."
+   "en": "Your goals differ, yet your[nl]means are the same.[nl][nl]In short, you want to go to[nl]another dimension...[wait:20]a new world."
   },
   {
    "id": "D0064",
@@ -728,7 +728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この競技の基本ルールは[nl]ジャンケンと同じです[nl][nl]まず、４枚の[color:4]カード[color:0]の中から[nl]ジャンケンで出す[color:4]カード[color:0]を決めます",
-   "en": "The basic rules are the same as[nl]rock-paper-scissors.[nl][nl]First, from your four [color:4]cards[color:0], pick[nl]the [color:4]card[color:0] for rock-paper-scissors."
+   "en": "The basic rules are the same as[nl]rock-paper-scissors.[nl][nl]First, from your four [color:4]cards[color:0],[nl]pick a [color:4]card[color:0] for the match."
   },
   {
    "id": "D0091",
@@ -2408,7 +2408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "「バランス重視」は攻撃力も防御力もバランスよく上がって",
-   "en": "\"Balance Focus\" raises attack and[nl]defense evenly,"
+   "en": "\"Balance Focus\" raises attack[nl]and defense evenly,"
   },
   {
    "id": "D0301",
@@ -2808,7 +2808,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お仕事探しのついでに[nl][color:6]市役所[color:0]のおねえさんに聞いてみよー",
-   "en": "While we look for work, let's ask[nl]the lady at the [color:6]City Hall[color:0]~"
+   "en": "While looking for work, let's[nl]ask the lady at [color:6]City Hall[color:0]~"
   },
   {
    "id": "D0351",
@@ -2992,7 +2992,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児[color:0]はこの国に現れる敵…[nl][wait:20]倒すべきものです[nl][nl]彼らは主に夜現れますが[nl][wait:10]まれに陽が高いうちにも出現します[nl][nl]強さは月の満ち欠けの[nl]影響を受けます[nl][nl]月が満ちるほど強く[nl][wait:10]新月に近いほど弱まります",
-   "en": "[color:1]Oni[color:0] are enemies that appear[nl]in this country...[wait:20]foes to defeat.[nl][nl]They mainly appear at night, but[nl][wait:10]occasionally even in daylight.[nl][nl]Their strength is affected by[nl]the phases of the moon.[nl][nl]Stronger when the moon is full,[nl][wait:10]weaker near the new moon."
+   "en": "[color:1]Oni[color:0] are enemies that appear[nl]in this land...[wait:20]foes to defeat.[nl][nl]They mainly appear at night, but[nl][wait:10]occasionally even in daylight.[nl][nl]Their strength is affected by[nl]the phases of the moon.[nl][nl]Stronger when the moon is full,[nl][wait:10]weaker near the new moon."
   },
   {
    "id": "D0374",
@@ -3320,7 +3320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こちらがこの国の服です[nl]それから、[wait:20]こちらもお持ち下さい",
-   "en": "These are this country's clothes.[nl]Also,[wait:20] please take this too."
+   "en": "Here are this country's clothes.[nl]Also,[wait:20] please take this too."
   },
   {
    "id": "D0415",
@@ -3776,7 +3776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "カフェだったら、[wait:10]お客さんから[nl]いろんな情報聞けるしねー",
-   "en": "With a cafe, [wait:10]you can get all sorts[nl]of info from the customers~"
+   "en": "With a cafe, [wait:10]you can hear all[nl]sorts of info from customers~"
   },
   {
    "id": "D0472",
@@ -4136,7 +4136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あのね、[wait:20]心配されたらあやまるより[nl][wait:20]こう言ったらどうかな……",
-   "en": "[speed:04]Um, [wait:20]when someone worries[nl]about you, instead of apologizing,[nl][nl][wait:20]maybe say this..."
+   "en": "[speed:04]Um, [wait:20]when someone worries about[nl]you, instead of apologizing,[nl][nl][wait:20]maybe say this..."
   },
   {
    "id": "D0517",
@@ -5328,7 +5328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児[color:0]の強さはイが最強で[nl][nl]ロ・ハ・ニ・ホ・ヘ・ト[nl]と下がっていくんです[nl][nl]それらをさらに五段階にわけていて…[nl]たとえばホの一段階だと[nl][wait:10]ホのランクで一番強い[color:1]鬼児[color:0]で[nl][nl]ホの五段階だと、[wait:10]ホのランクで[nl]一番弱い[color:1]鬼児[color:0]ってことになるんです",
-   "en": "[color:1]Oni[color:0] strength ranks from[nl]the top: Rank I is the strongest.[nl][nl]Then Ro, Ha, Ni, Ho, He, To,[nl]getting weaker in that order.[nl][nl]Each rank is split into five[nl]tiers...[nl][nl]For example, Ho-1 is[nl][wait:10]the strongest [color:1]Oni[color:0] in Rank Ho.[nl][nl]While [wait:10]Ho-5 is the[nl]weakest [color:1]Oni[color:0] in Rank Ho."
+   "en": "[color:1]Oni[color:0] strength ranks from the[nl]top: Rank I is the strongest.[nl][nl]Then Ro, Ha, Ni, Ho, He, To,[nl]getting weaker in that order.[nl][nl]Each rank is split into five[nl]tiers...[nl][nl]For example, Ho-1 is[nl][wait:10]the strongest [color:1]Oni[color:0] in Rank Ho.[nl][nl]While [wait:10]Ho-5 is the[nl]weakest [color:1]Oni[color:0] in Rank Ho."
   },
   {
    "id": "D0666",
@@ -5632,7 +5632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "知らない人じゃないよね……[nl][nl]だってわたしの[color:1]羽根[color:0]を探すために[nl][wait:20]危ない目にあって、ケガをして[nl][nl]こんなに遅くまで[nl]がんばってくれていて……",
-   "en": "You're not a stranger, are you...[nl][nl]After all, to find my [color:1]feather[color:0],[nl][wait:20]you've faced danger, gotten hurt,[nl][nl]and worked so hard[nl]until this late..."
+   "en": "You're no stranger, are you...[nl][nl]After all, to find my [color:1]feather[color:0],[nl][wait:20]you faced danger and got hurt,[nl][nl]and worked so hard[nl]until this late..."
   },
   {
    "id": "D0704",
@@ -5848,7 +5848,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:06]……いつか…[nl][wait:10]…[color:1]羽根[color:0]が全部もどったら……[nl][nl][color:3]小狼くん[color:0]のことも…[nl]…思い出せるよね……[nl][nl]きっと………",
-   "en": "[speed:06]...Someday...[nl][wait:10]when all the [color:1]feathers[color:0] are back...[nl][nl]I'll be able to remember you[nl]too, [color:3]Syaoran-kun[color:0]... right?[nl][nl]I'm sure..."
+   "en": "[speed:06]...Someday...[nl][wait:10]when all my [color:1]feathers[color:0] return...[nl][nl]I'll be able to remember you[nl]too, [color:3]Syaoran-kun[color:0]... right?[nl][nl]I'm sure..."
   },
   {
    "id": "D0731",
@@ -6240,7 +6240,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]絵は魔法陣の要領だし[nl][wait:10]料理は魔法薬の調合と同じだしねー[nl][nl][color:3]小狼くん[color:0]も[color:3]モコナ[color:0]も喜んでくれたけど[nl][color:3]おっきいワンコ[color:0]がねぇ……",
-   "en": "[speed:04]Drawing is like magic circles,[nl][wait:10]cooking is like mixing potions~[nl][nl][color:3]Syaoran-kun[color:0] and [color:3]Mokona[color:0] enjoyed it,[nl]but [color:3]Big Puppy[color:0]..."
+   "en": "[speed:04]Drawing is like magic circles,[nl][wait:10]cooking is like mixing potions~[nl][nl][color:3]Syaoran-kun[color:0] and [color:3]Mokona[color:0] liked[nl]it, but [color:3]Big Puppy[color:0]..."
   },
   {
    "id": "D0780",
@@ -6416,7 +6416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "昨夜の報奨金は[nl]こちらに入れておきます[nl][nl]正式な登録も終わりましたので[nl][wait:10]今後は自動でこの札に入金されます",
-   "en": "I will credit last night's reward[nl]to this card.[nl][nl]Your registration is complete,[nl][wait:10]so rewards will be credited to[nl][nl]this card automatically."
+   "en": "I will credit last night's[nl]reward to this card.[nl][nl]Your registration is complete,[nl][wait:10]so rewards will be credited to[nl][nl]this card automatically."
   },
   {
    "id": "D0802",
@@ -6704,7 +6704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、オープンに向けて[nl]お菓子作りやってみようか",
-   "en": "Then let's try making some sweets[nl]to get ready for opening."
+   "en": "Then let's try making sweets[nl]to get ready for opening."
   },
   {
    "id": "D0838",
@@ -6848,7 +6848,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "まず、お菓子を作るには[nl]材料が必要なんだ[nl][nl]材料は[color:6]ショップ[color:0]で売っているから[nl]こまめに買い出しに行くといいね",
-   "en": "First, to make sweets you[nl]need ingredients.[nl][nl]Ingredients are sold at the [color:6]shop[color:0],[nl]so buy them as often as you can."
+   "en": "First, to make sweets you[nl]need ingredients.[nl][nl]You can buy them at the [color:6]shop[color:0],[nl]so stock up as often as you can."
   },
   {
    "id": "D0856",
@@ -6856,7 +6856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ちなみに、今日はオレが準備した[nl]材料を使って作るから[nl][nl][color:6]ショップ[color:0]に行かなくても大丈夫だよ",
-   "en": "By the way, today you'll use[nl]ingredients I prepared,[nl][nl]so you don't need to hit the [color:6]shop[color:0][nl]today."
+   "en": "By the way, today you'll use[nl]ingredients I prepared,[nl][nl]so you don't need to visit[nl]the [color:6]shop[color:0] today."
   },
   {
    "id": "D0857",
@@ -7328,7 +7328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "試験よ[nl][nl]弱い相手に危ない情報をわたしても[nl]しかたないでしょう[nl][nl]あなたたちは合格",
-   "en": "It was a test.[nl][nl]It'd be no good handing dangerous[nl]info to weaklings, right?[nl][nl]You pass."
+   "en": "It was a test.[nl][nl]It'd be no good giving risky[nl]info to weaklings, right?[nl][nl]You pass."
   },
   {
    "id": "D0916",
@@ -7456,7 +7456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ま、[wait:10]この二人は[nl]ハの五段階を倒してるんだから[nl][nl]それなりの実力の持ち主[nl]ってことだけど",
-   "en": "Well, [wait:10]these two did beat a Ha-5,[nl][nl]so I guess they're pretty skilled[nl]after all."
+   "en": "Well, [wait:10]these two beat a Ha-5,[nl][nl]so I guess they're skilled[nl]after all."
   },
   {
    "id": "D0932",
@@ -7568,7 +7568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それと…[nl][wait:20][color:1]鬼児[color:0]の動向がちょっとおかしいわね[nl][nl]出現地点じゃない場所に出たり[nl][wait:10]昼間の横行が増えてるみたいね",
-   "en": "Also...[wait:20] the [color:1]Oni[color:0] have[nl]been acting a bit strange lately.[nl][nl]They appear away from their[nl]usual spots,[nl][nl][wait:10]and I hear their daytime[nl]activity has increased."
+   "en": "Also...[wait:20] the [color:1]Oni[color:0] have been[nl]acting a bit strange lately.[nl][nl]They appear away from their[nl]usual spots,[nl][nl][wait:10]and I hear their daytime[nl]activity has increased."
   },
   {
    "id": "D0946",
@@ -7736,7 +7736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…飛び石ってのはあれか[nl][nl][color:6]情報屋[color:0]は石の途中で[nl]落ちたって言ってたが[nl][nl]別に変わったことはなさそうだぞ",
-   "en": "...Those are the stepping stones,[nl]huh.[nl][nl]The [color:6]info broker[color:0] said[nl]someone fell halfway across...[nl][nl]But nothing looks strange here."
+   "en": "...Those are the stepping[nl]stones, huh.[nl][nl]The [color:6]info broker[color:0] said[nl]someone fell halfway across...[nl][nl]But nothing looks strange here."
   },
   {
    "id": "D0967",
@@ -7928,7 +7928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "聞いた事故の話どおりになって[nl][wait:10]ビックリしました[nl][nl]でも良かったです[nl][wait:20]すぐ上がってきて…",
-   "en": "It happened just like the[nl]accident story,[wait:10] so I was shocked.[nl][nl]But I'm glad...[nl][wait:20]You came right back up..."
+   "en": "It happened just like the story[nl]about the accidents,[wait:10] oh my![nl][nl]But I'm glad...[nl][wait:20]You came right back up..."
   },
   {
    "id": "D0991",
@@ -8280,7 +8280,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]桜ヶ池[color:0]で起きている事故のことを[nl][color:6]情報屋[color:0]に聞いて、調べていたんです[nl][nl]そしたら池に落ちてしまって[nl][wait:20]それで…",
-   "en": "We asked the [color:6]info broker[color:0][nl]about the accidents at [color:6]Sakura Pond[color:0][nl][nl]and were investigating them.[nl][nl]Then he fell into the pond,[nl][wait:20]and so..."
+   "en": "We asked the [color:6]info broker[color:0] about[nl]accidents at [color:6]Sakura Pond[color:0][nl][nl]and were investigating them.[nl][nl]Then he fell into the pond,[nl][wait:20]and so..."
   },
   {
    "id": "D1035",
@@ -8384,7 +8384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]職業登録に行ったのはお前らだろ[nl][wait:20]聞いてなかったのか？",
-   "en": "[speed:03]You guys went to register, right?[nl][wait:20]Weren't you listening?"
+   "en": "[speed:03]You went to register, right?[nl][wait:20]Weren't you listening?"
   },
   {
    "id": "D1048",
@@ -8632,7 +8632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの時、[color:3]小狼くん[color:0]と[color:3]モコナ[color:0]は[nl]桜の花の話をしてたんだよねー",
-   "en": "Back then, [color:3]Syaoran-kun[color:0] and[color:3] Mokona[color:0][nl]were talking about sakura flowers~"
+   "en": "Back then, [color:3]Syaoran-kun[color:0] and[nl][color:3]Mokona[color:0] talked about sakura~"
   },
   {
    "id": "D1079",
@@ -8704,7 +8704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋[color:0]から[color:6]桜ヶ池[color:0]で[nl]事故が多発していると聞いて[nl][nl]行ってみたんです",
-   "en": "[speed:04]The [color:6]info broker[color:0] told us[nl]of many accidents at [color:6]Sakura Pond[color:0],[nl][nl]so we went to look."
+   "en": "[speed:04]The [color:6]info broker[color:0] told us of[nl]accidents at [color:6]Sakura Pond[color:0],[nl][nl]so we went to look."
   },
   {
    "id": "D1088",

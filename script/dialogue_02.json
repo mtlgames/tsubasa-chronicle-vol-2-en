@@ -976,7 +976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（わたしが笑うと[nl][wait:10][fx4]　[color:3]小[fx4]狼くん[color:0]も笑顔を見せてくれる…）[nl]（…[color:3]小狼くん[color:0]が笑うと[nl][wait:10][fx4]　わ[fx4]たしも楽しくなる……）",
-   "en": "(When I smile,[nl][wait:10][fx4] [color:3]Sya[fx4]oran-kun[color:0] smiles back at me...)[nl][nl](...when [color:3]Syaoran-kun[color:0] smiles,[nl][wait:10][fx4] I[fx4] feel brighter too...)"
+   "en": "(When I smile,[nl][wait:10][fx4] [color:3]Syaoran-kun[fx4][color:0] smiles back...)[nl][nl](...when [color:3]Syaoran-kun[color:0] smiles,[nl][wait:10][fx4] I[fx4] feel brighter too...)"
   },
   {
    "id": "D1222",
@@ -984,7 +984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（これからも、[wait:10]ふたりでずっと[nl][wait:20][fx4]　笑[fx4]顔でいられるといいな…）",
-   "en": "(I hope from now on,[wait:10] the two[nl]of us can always stay[wait:20][fx4] [fx4]smiling...)"
+   "en": "(I hope from now on,[wait:10] the two[nl]of us can stay[wait:20][fx4] smiling[fx4]...)"
   },
   {
    "id": "D1223",
@@ -2472,7 +2472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ここでは、[wait:10]ある段階以上の[color:1]鬼児[color:0]は[nl]武器でないと倒せないそうです",
-   "en": "Here, [wait:10]they say [color:1]Oni[color:0] past a certain[nl]stage can't be beaten unarmed."
+   "en": "Here, [wait:10]they say stronger [color:1]Oni[color:0][nl]can't be beaten unarmed."
   },
   {
    "id": "D1409",
@@ -2544,7 +2544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]黒りん[color:0]に教えを諸うなら[nl][wait:10]自分に向かってくるやつとか[nl][nl]生涯守ると決めたモノを[nl]奪おうとするやつを[nl][nl]すべて倒す覚悟がないとねぇ…",
-   "en": "If you want [color:3]Kuro-rin[color:0] to teach you,[nl][wait:10]you need the resolve to defeat[nl][nl]everyone who comes at you or[nl]tries to steal what you've[nl][nl]sworn to protect for life..."
+   "en": "If you want [color:3]Kuro-rin[color:0] to teach[nl]you,[wait:10] you need the resolve[nl][nl]to defeat everyone who comes[nl]at you or tries to steal[nl][nl]what you've sworn to protect[nl]for life..."
   },
   {
    "id": "D1418",
@@ -2912,7 +2912,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やるべきことをやるためだって[nl][wait:10][color:3]ファイ[color:0]が言ってた！",
-   "en": "It's so you can do what you must,[nl][wait:10]that's what [color:3]Fai[color:0] said!"
+   "en": "So you can do what you must,[nl][wait:10]that's what [color:3]Fai[color:0] said!"
   },
   {
    "id": "D1464",
@@ -3432,7 +3432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]「桜並木の事件」[color:0]と[color:1]「新種の鬼児」[color:0]…",
-   "en": "[color:1]\"The Cherry Blossom Path Incident\"[color:0][nl]and[color:1] \"the new Oni\"[color:0]..."
+   "en": "[color:1]\"The Sakura Avenue Incident\"[color:0][nl]and[color:1] \"the new Oni\"[color:0]..."
   },
   {
    "id": "D1529",
@@ -3864,7 +3864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "気難しいが[nl][wait:10]お前さんなら御せるかもしれん[nl][nl]名は[color:1]「緋炎」[nl]（ひえん）[color:0]という",
-   "en": "It's a difficult one,[nl][wait:10]but you might be able to tame it.[nl][nl]Its name is [color:1]\"Hien\"[color:0]."
+   "en": "It's a difficult one,[nl][wait:10]yet you might just tame it.[nl][nl]Its name is [color:1]\"Hien\"[color:0]."
   },
   {
    "id": "D1583",
@@ -4192,7 +4192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "まずは左右のバラツキを[nl]なんとかしねぇと[nl][nl]剣を使うことはできねえぜ",
-   "en": "First you've got to fix that[nl]difference between left and right,[nl][nl]or you won't be able to[nl]use a sword."
+   "en": "First you've got to fix the gap[nl]between your left and right,[nl][nl]or you won't be able to[nl]use a sword."
   },
   {
    "id": "D1624",
@@ -5416,7 +5416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だから、ついでに見てこようよ[nl][wait:20][color:1]試練[color:0]ならオレがいないとだめでしょー",
-   "en": "So let's check it out while we're[nl]at it.[nl][nl][wait:20]A [color:1]Trial[color:0] needs me there, right~?"
+   "en": "So let's go check it out while[nl]we're at it.[nl][nl][wait:20]A [color:1]Trial[color:0] needs me there, right~?"
   },
   {
    "id": "D1777",
@@ -5792,7 +5792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "今まで素手で戦ってきたんだ[nl][wait:20]まず、[wait:10]剣を持つってことに慣れろ",
-   "en": "You've fought barehanded till now.[nl][wait:20]First, [wait:10]get used to a sword."
+   "en": "You fought barehanded till now.[nl][wait:20]First, [wait:10]get used to a sword."
   },
   {
    "id": "D1824",
@@ -6480,7 +6480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…ほんとに一瞬の出来事なんだな[nl][wait:20]俺の時もそうだったのか…[nl][nl]それより[color:1]試練[color:0]は達成したのか？",
-   "en": "...So it's really just an instant.[nl][wait:20]Was mine like that too...[nl][nl]Anyway, did you clear the [color:1]Trial[color:0]?"
+   "en": "...Really just an instant, huh.[nl][wait:20]Was mine like that too...[nl][nl]Anyway, did you clear the [color:1]Trial[color:0]?"
   },
   {
    "id": "D1910",
@@ -6672,7 +6672,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "今後ともごひいきにしてや[nl][nl]それで、何にします？",
-   "en": "Be sure to come back often, yeah?[nl][nl]So, what'll it be?"
+   "en": "Come back again often, yeah?[nl][nl]So, what'll it be?"
   },
   {
    "id": "D1934",
@@ -6720,7 +6720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おるけど[nl]簡単には教えられへんよ[nl][nl]この店で情報を聞くのは難しいんやで",
-   "en": "They're here, alright, but I don't[nl]spill that easy.[nl][nl]Info at this place ain't cheap."
+   "en": "They're here, yeah, but I don't[nl]spill that easy.[nl][nl]Info at this place ain't cheap."
   },
   {
    "id": "D1940",
@@ -7184,7 +7184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "私との[color:4]カードバトル[color:0]に勝った[nl]有能な[color:1]鬼児狩りさんたち[color:0]に[nl][nl]プレゼントをあげるわ",
-   "en": "Here's a gift for beating me in a[nl][color:4]card battle[color:0], my capable[nl][nl][color:1]Oni Hunters[color:0]."
+   "en": "Here's a gift for beating me in[nl]a [color:4]card battle[color:0], my capable[nl][nl][color:1]Oni Hunters[color:0]."
   },
   {
    "id": "D1998",
@@ -7224,7 +7224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "これから新しく手に入れた[color:4]カード[color:0]も[nl]この[color:4]カードリスト[color:0]に追加されるわ[nl][nl]これはメニューのギャラリーから[nl]いつでも見ることができるのよ",
-   "en": "Any new [color:4]cards[color:0] you get will also be[nl]added to this [color:4]Card List[color:0].[nl][nl]You can view it anytime from the[nl]Gallery in the menu."
+   "en": "Any new [color:4]cards[color:0] you get will be[nl]added to this [color:4]Card List[color:0].[nl][nl]You can view it anytime from[nl]the Gallery in the menu."
   },
   {
    "id": "D2003",
@@ -7736,7 +7736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "コイツが一番「戦ってる」って[nl]実感できるんだ",
-   "en": "With this, I feel like I'm really[nl]'fighting' the most."
+   "en": "With this, I really feel like[nl]I'm 'fighting' the most."
   },
   {
    "id": "D2067",
@@ -7760,7 +7760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺はそいつと戦うために強くなる[nl][nl]もし、[wait:10]そいつを倒しても[nl][wait:10]まだまだ、もっと強いやつがいる[nl][nl]それを目指して走っていけば",
-   "en": "I get stronger to fight that one.[nl][nl]Even if [wait:10]I beat them,[nl][wait:10]there's always someone stronger.[nl][nl]If I keep running toward that,"
+   "en": "I get stronger to fight him.[nl][nl]Even if [wait:10]I beat them,[nl][wait:10]someone stronger's out there.[nl][nl]If I keep running toward that,"
   },
   {
    "id": "D2070",
@@ -8552,7 +8552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "私が遊びにきたら[nl][nl][color:3]ちっこいにゃんこさん[color:0]が[nl]出て行くのを見つけて[nl][nl]なんだか、[wait:10]いつもとちがうから[nl]心配で後を追ったんです[nl][nl]そしたら、[color:3]ちっこいわんこさん[color:0]と[nl][color:3]龍王[color:0]がいて…",
-   "en": "When I came to visit,[nl][nl]I saw [color:3]Little Kitty-san[color:0] heading[nl]out,[nl][nl]and something seemed off,[wait:10] so I[nl]followed her out of worry.[nl][nl]Then I found [color:3]Little Puppy-san[color:0] and[nl][color:3]Ryuoh[color:0] there..."
+   "en": "When I came to visit,[nl][nl]I saw [color:3]Little Kitty-san[color:0] going[nl]outside,[nl][nl]and something seemed off,[wait:10] so I[nl]followed her out of worry.[nl][nl]Then I saw [color:3]Little Puppy-san[color:0] and[nl][color:3]Ryuoh[color:0] there..."
   },
   {
    "id": "D2169",
@@ -8568,7 +8568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][nl]広場の桜を見に行く[nl]途中だったみたいです[nl][nl]それで、[wait:10]二人に会った時[nl][wait:10]広場の近くに[color:1]鬼児[color:0]が出て[nl][nl]二人は[color:1]鬼児[color:0]のところへ行きました[nl][nl]私は[color:3]ちっこいわんこさん[color:0]に[nl][color:3]ちっこいにゃんこさん[color:0]を[nl][nl]頼むって言われて…",
-   "en": "Yes.[nl][nl]They were on their way to see[nl]the cherry blossoms in the plaza.[nl][nl]Then, [wait:10]when I met them,[nl][wait:10]an [color:1]Oni[color:0] appeared near the plaza,[nl][nl]and the two went after the [color:1]Oni[color:0].[nl][nl]Then [color:3]Little Puppy-san[color:0] asked me[nl]to look after [color:3]Little Kitty-san[color:0],[nl][nl]that's what he told me..."
+   "en": "Yes.[nl][nl]They were on their way to see[nl]the blossoms in the plaza.[nl][nl]Then, [wait:10]when I met them,[nl][wait:10]an [color:1]Oni[color:0] appeared nearby,[nl][nl]and the two went after the [color:1]Oni[color:0].[nl][nl][color:3]Little Puppy-san[color:0] asked me to[nl]look after [color:3]Little Kitty-san[color:0],[nl][nl]that's what he told me..."
   },
   {
    "id": "D2171",
@@ -8632,7 +8632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]前にもあったよねぇ[nl][nl][color:3]サクラちゃん[color:0]が無意識に[nl][color:1]羽根[color:0]に近付いてったこと",
-   "en": "[speed:04]This happened before too, right?[nl][nl][color:3]Sakura-chan[color:0] drifting unconsciously[nl]toward the [color:1]feather[color:0]..."
+   "en": "[speed:04]That happened before too, right?[nl][nl][color:3]Sakura-chan[color:0] drifting off[nl]toward the [color:1]feather[color:0]..."
   },
   {
    "id": "D2179",
