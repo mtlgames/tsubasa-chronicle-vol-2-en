@@ -75,11 +75,17 @@ def main():
         fails += check_pair(f"g_cards/{stem}", s.orig, chk.canvas, rects, diff=diff)
         checked += 1
 
-    # 3. g_cards/card_status0 (8-tile-wide 4bpp strip)
+    # 3. g_cards/card_status0 (8-tile-wide 4bpp strip) & ic08_11 (8-tile-wide 4bpp map icon)
     _n, _c, payload, pal, bpp, _a = gfx.ancg_parts("bmp/card_status0.ancg")
     orig = gfx.render_tiles(payload, pal, bpp, 8)
     new = gfx.render_tiles(gfx.decomp_arika((ROOT / "gfx/out/g_cards/card_status0.ancg").read_bytes())[8:], pal, bpp, 8)
     fails += check_pair("g_cards/card_status0", orig, new, [(0, 16, 46, 15), (0, 32, 46, 15)])
+    checked += 1
+
+    _n, _c, payload, pal, bpp, _a = gfx.ancg_parts("bmp/ic08_11.ancg")
+    orig = gfx.render_tiles(payload, pal, bpp, 8)
+    new = gfx.render_tiles(gfx.decomp_arika((ROOT / "gfx/out/g_cards/ic08_11.ancg").read_bytes())[8:], pal, bpp, 8)
+    fails += check_pair("g_cards/ic08_11", orig, new, [(9, 13, 31, 13)], diff=48)
     checked += 1
 
     # 4. g_cards 2D BG sheets (18 ANCG: mes_deck, double01..03, 14 B08_* tutorials)

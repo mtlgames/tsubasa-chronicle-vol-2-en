@@ -104,19 +104,26 @@ def make_codec(texts, wireless_texts):
     all_pairs.update(wireless_pairs)
     all_pairs.update(engfont.plain_pairs("?"))
     # Preserve hardcoded glyphs: 0x00 space, 0x08 fallback, 0x35/0x36 quotes, 0x92..0x9B digits (0x02065108 / 0x02054CC0).
+    # Assign all trailing-space pairs (ch, ' ') first (< odd_cutoff) so 0x020475CC can subtract 6 px for odd-length
+    # centered strings in a single `cmp r2, #odd_cutoff` instruction; keep all wireless pairs <= 0x178.
     free_ids = [i for i in range(engfont.GLYPH_COUNT) if i not in RESERVED_GLYPHS]
-    priority = sorted(wireless_pairs)
-    rest = sorted(all_pairs - set(priority))
-    ordered = priority + rest
+    odd_pairs = sorted(p for p in all_pairs if p[1] == " ")
+    wl_non_odd = sorted(p for p in wireless_pairs if p[1] != " ")
+    rest = sorted(all_pairs - set(odd_pairs) - set(wl_non_odd))
+    ordered = odd_pairs + wl_non_odd + rest
     if len(ordered) > len(free_ids):
         raise ValueError("English script needs %d distinct pair cells; only %d glyph ids available"
                          % (len(ordered), len(free_ids)))
     codes = {p: free_ids[i] for i, p in enumerate(ordered)}
-    if priority and max(codes[p] for p in priority) > 0x178:
+    odd_cutoff = free_ids[len(odd_pairs)]
+    if odd_cutoff > 0xFF:
+        raise ValueError(f"odd_cutoff {odd_cutoff:#x} exceeds ARM 8-bit immediate")
+    if wireless_pairs and max(codes[p] for p in wireless_pairs) > 0x178:
         raise ValueError("wireless prompt pair cells need glyph ids <=0x178")
     codec = engfont.Codec(texts=[])
     codec.pairs = ordered
     codec.codes = codes
+    codec.odd_cutoff = odd_cutoff
     return codec
 
 
@@ -241,7 +248,7 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
         assert ptrs[mid] == extract.OVA + old_off
         new_va = extract.OVA + dlg_new[fid][old_off]
         dlg_ptr_block += struct.pack("<I", new_va)
-        string_rows.append(f"D{mid:04d}\t{new_va:08X}")
+        string_rows.append(f"D{mid:04d}\t{mid:04X}")
     put(extract.DLG_PTR_OFF, bytes(dlg_ptr_block), "dlg_ptrs")
 
     # UI overlay.
@@ -334,8 +341,9 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
     patch_mov(0x0203F034, 12, c_u34b8, "slot_U1DA8")
     patch_mov(0x0203F03C, 7, c_u1da8, "cap_U1DA8")
     patch_mov(0x0203F070, 19, c_u34b8 + c_u1da8, "slot_U3988")
-    # Group 4: Bottom-left status box labels (0x02046010: U2890 Saving., 0x02046404: U050C Settings)
-    patch_mov(0x02045FF0, 3, max(3, ui_cells["U2890"]), "cap_U2890")
+    # Group 4: Bottom-left status box labels (0x02046000: redirect U2890 "Saving." -> U0A64 "Save" via 0x02047654,
+    # 0x02046404: U050C Settings).
+    patch_u32(0x02046000, 0xE59F0978, 0xEB000593, "save_box_label_U0A64")
     patch_mov(0x020463E4, 2, max(2, ui_cells["U050C"]), "cap_U050C")
     # Group 5: Card-change dialog (0x0204F0EC & duplicate 0x0204F694: U232C at slot 0x1C2, U0D1C at pool 0x0204F45C)
     c_u232c = max(8, ui_cells["U232C"])
@@ -412,11 +420,16 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
     for va in (0x02078158, 0x0207860C, 0x02079314, 0x02079C08, 0x0207B558):
         patch_mov(va, 0x38, 0x3A, f"wmap_area_slot_{va:#x}")
     patch_u16(0x0216CC04, 11, 15, "wmap_box_width")
+    # Pause Menu init (0x02046BA4) drew its 11x8 boxes via 0x020499EC without clearing SUB BG1 first, leaving
+    # the right 4 tiles of the widened 15-tile World Map box visible behind Pause Menu; call 0x02049604 (clear+draw).
+    patch_u32(0x02046BA4, 0xEB000B90, 0xEB000A96, "pause_clear_wmap_box")
     for va in (0x02078144, 0x02078194, 0x020785F8, 0x02078648, 0x02079300,
                0x02079350, 0x02079BCC, 0x02079C34, 0x0207B544, 0x0207B594):
         patch_mov_r2(va, 0x2C, 0x3C, f"wmap_box_x_{va:#x}")
 
-    # Group 13: Item struct table (0x02090C0C..0x0209101C, 26 records x 0x28 B, byte +2 = cell count).
+    # Group 13: Item struct table (0x02090C0C..0x0209101C, 26 records x 0x28 B, byte +2 = cell count)
+    # and Item Shop bottom-screen OBJ tile slots (keep all slots strictly < 85 below HUD OBJ tiles:
+    # 5-row list 0x3C -> 0x00 [slots 0..49], header 0x29 -> 0x34 [52..60], buy/sell detail 0x3C -> 0x3E [62..71]).
     item_ptrs = [struct.unpack_from("<I", orig_arm9, 0x9013C + i * 4)[0] for i in range(26)]
     for i in range(26):
         rec_off = 0x90C0C + i * 0x28
@@ -424,8 +437,28 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
         orig_c = orig_arm9[rec_off + 2]
         eid, _ = ui_raw_by_va[item_ptrs[idx]]
         nc = ui_cells[eid]
+        if nc > 10:
+            raise ValueError(f"item[{i}] ({eid}) needs {nc} cells > 10-cell shop row width")
         if nc != orig_c:
             put(rec_off + 2, bytes([nc]), f"item_cap_{i}_{eid}", expect=bytes([orig_c]))
+    patch_mov_reg(0x0204B194, 0, 0x3C, 0x00, "ishop_list_base1")
+    patch_mov_reg(0x0204B840, 1, 0x3C, 0x00, "ishop_list_base2")
+    patch_mov(0x0204C5D0, 0, 1, "ishop_label_center")
+    patch_mov(0x0204C5D8, 0x24, 0x31, "ishop_label_slot")
+    patch_mov_r2(0x0204C600, 0x14, 0x2C, "ishop_label_x")
+    patch_mov(0x0204B0F0, 0x29, 0x35, "ishop_hdr_slot1")
+    patch_mov(0x0204B1B8, 0x29, 0x35, "ishop_hdr_slot2")
+    patch_mov(0x0204BBCC, 0x29, 0x35, "ishop_hdr_slot3")
+    patch_mov(0x0204BB84, 0x3C, 0x3F, "ishop_detail_slot")
+    # Tighten Item Shop string-table caps (0x020D6868, 6 records x 8 B) to exact English cell counts so
+    # bottom-screen OAM sprites never exceed 128 and wrap into top-screen OAM[0..].
+    for i in range(6):
+        off_rec = 0xD6868 + i * 8
+        p_va, orig_cap = struct.unpack_from("<IH", orig_arm9, off_rec)
+        eid, _ = ui_raw_by_va[p_va]
+        nc = ui_cells[eid]
+        if nc != orig_cap:
+            put(off_rec + 4, struct.pack("<H", nc), f"ishop_tbl_cap_{i}_{eid}", expect=struct.pack("<H", orig_cap))
 
     # Group 14: Cafe rank-up memcpy (0x02006730) routines at 0x02072B90..0x02072D00 and 0x02075FA4..0x02076110.
     c_u16f4 = ui_cells["U16F4"]
@@ -496,12 +529,56 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
     patch_mov_reg(0x020509D8, 0, 2, c_preset, "deck_preset2_cap")
     patch_mov_reg(0x02050A70, 0, 2, c_preset, "deck_preset2_stride")
 
-    # Group 17: Clover Cafe "Cat's Eye" label (U0A7C, 5 cells) at 3 stack-selected draw sites + "Recipe" slot shift.
+    # Group 17: Clover Cafe "Cat's Eye" label (U0A7C, 5 cells) at 3 stack-selected draw sites + "Recipe" slot shift,
+    # and center the bottom-left Cafe/Cat's Eye label on the 11x8 box center (x=0x2A -> 0x2C).
     c_u0a7c = max(3, ui_cells["U0A7C"])
     patch_mov(0x020763D8, 3, c_u0a7c, "cafe_catseye_cap1")
+    patch_mov_r2(0x020763F8, 0x2A, 0x2C, "cafe_label_x1")
     patch_mov(0x0207688C, 3, c_u0a7c, "cafe_catseye_cap2")
+    patch_mov_r2(0x020768AC, 0x2A, 0x2C, "cafe_label_x2")
     patch_mov(0x020768C0, 0x6C, 0x6F, "cafe_recipe_slot")
     patch_mov(0x02077684, 3, c_u0a7c, "cafe_catseye_cap3")
+    patch_mov_r2(0x020776A4, 0x2A, 0x2C, "cafe_label_x3")
+    # Center wireless_menu bottom prompt ("Choose a menu item.", 19 chars = 113 px -> x=0x48 = 72)
+    patch_mov_reg(0x020276D8, 1, 0x34, 0x48, "wl_menu_prompt_x")
+
+    # Group 18: Universal exact-length UI centering & OAM sprite count in 0x020475CC (in-place 0x020475F8..0x0204765C
+    # + 0x020476D8 mov r1, r7).  Measures actual visible cell count r7 = min(r4, len(sl)), subtracts 6 px when the
+    # final cell ends with a trailing space (gid < codec.odd_cutoff), centers x on the exact English width instead of
+    # the caller's max_cells cap, and sets OAM count = r7 (eliminating wasted trailing OAM sprites in Gallery/Shop).
+    # Trailing 3 words at 0x02047654..0x0204765C also serve the `bl #0x02047654` helper loading U0A64 ("Save").
+    u0a64_va = extract.OVA + uimap[0x0A64]
+    center_hook = struct.pack(
+        "<26I",
+        0xE1A0000A,  # 020475F8: mov    r0, sl
+        0xE3A07000,  # 020475FC: mov    r7, #0
+        0xE1570004,  # 02047600: cmp    r7, r4
+        0xAA000005,  # 02047604: bge    0x02047620
+        0xE0D010F2,  # 02047608: ldrsh  r1, [r0], #2
+        0xE3510000,  # 0204760C: cmp    r1, #0
+        0xBA000002,  # 02047610: blt    0x02047620
+        0xE1A02001,  # 02047614: mov    r2, r1
+        0xE2877001,  # 02047618: add    r7, r7, #1
+        0xEAFFFFF7,  # 0204761C: b      0x02047600
+        0xE1DD14F0,  # 02047620: ldrsh  r1, [sp, #0x40]
+        0xE3110001,  # 02047624: tst    r1, #1
+        0x0A00000C,  # 02047628: beq    0x02047660
+        0xE3570000,  # 0204762C: cmp    r7, #0
+        0x0A00000A,  # 02047630: beq    0x02047660
+        0xE3A0000C,  # 02047634: mov    r0, #0xc
+        0xE1600087,  # 02047638: smulbb r0, r7, r0
+        0xE3520000 | codec.odd_cutoff,  # 0204763C: cmp r2, #odd_cutoff
+        0xB2400006,  # 02047640: sublt  r0, r0, #6
+        0xE04660C0,  # 02047644: sub    r6, r6, r0, asr #1
+        0xE1A06806,  # 02047648: lsl    r6, r6, #0x10
+        0xE1A06846,  # 0204764C: asr    r6, r6, #0x10
+        0xEA000002,  # 02047650: b      0x02047660
+        0xE59F0000,  # 02047654: ldr    r0, [pc, #0]  ; =u0a64_va ("Save")
+        0xE12FFF1E,  # 02047658: bx     lr
+        u0a64_va,    # 0204765C: .word  new_va(U0A64)
+    )
+    put(0x0475F8, center_hook, "ui_exact_center_hook")
+    patch_u32(0x020476D8, 0xE1A01004, 0xE1A01007, "ui_exact_oam_count")
 
     # Overlay table sizes (ramSize = word 2 at entry offset 8).
     ovt = bytearray(rom.arm9OverlayTable)
@@ -533,6 +610,7 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
         if len(raw) > 0x20:
             raise ValueError("wireless prompt too long for 32-byte slot (%d bytes): %s" % (len(raw), eid))
         put(off, raw + b"\x00" * (0x20 - len(raw)), f"wireless_{eid}")
+        string_rows.append(f"{eid}\t{va:08X}")
         if verbose:
             print(f"  wireless {eid}: {eff[eid]!r} -> {len(raw)-1} bytes")
 

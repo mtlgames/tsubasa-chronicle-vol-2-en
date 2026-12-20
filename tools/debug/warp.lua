@@ -43,9 +43,12 @@ local function fill_rich_state(opts)
     poke16(base + 2, 300)
     poke16(base + 4, 300)
   end
-  -- Give items/ingredients (0x02101C3C + 4..0x37) and unlock ALL Gallery items (0x02101C74..0x02101D65 == 1!)
-  for off = 4, 0x36, 2 do
-    poke16(0x02101C3C + off, 5)
+  -- Give all 26 items/ingredients (0x02101C40: 26 x (u8 item_id, u8 count), longest names first)
+  -- and unlock ALL Gallery items (0x02101C74..0x02101D65 == 1!)
+  local item_order = { 14, 8, 13, 15, 3, 7, 0, 4, 2, 5, 6, 1, 9, 12, 21, 23, 22, 10, 24, 11, 18, 19, 20, 25, 16, 17 }
+  for i = 1, #item_order do
+    poke(0x02101C40 + (i - 1) * 2, item_order[i])
+    poke(0x02101C40 + (i - 1) * 2 + 1, 5)
   end
   for i = 0, 0xF1 do
     poke(0x02101C74 + i, 1)
@@ -84,7 +87,7 @@ local SCENES = {
   mokona_fortune_result = { kind = "fortune", presses = {
     { 70, "a", 6 }, { 120, "a", 6 }, { 170, "t128,96", 6 }, { 230, "a", 6 },
     { 320, "a", 6 }, { 420, "a", 6 }, { 920, "t28,50", 6 }, { 980, "t206,175", 6 },
-    { 1500, "t128,96", 6 }, { 1650, "a", 6 }, { 1750, "a", 6 },
+    { 1700, "t104,48", 6 }, { 1820, "t212,182", 6 }, { 2050, "a", 6 }, { 2200, "a", 6 },
   } },
 
   -- Story chapters / World Maps (all 11 worlds in 0x0216D88C)
@@ -115,16 +118,17 @@ local SCENES = {
 
   -- Story Pause Menu & every submenu (world=2, stage=2 -> slot 6; list screens open an entry!)
   pause_menu         = { kind = "menu", world = 2, stage = 2, rich = true },
-  menu_items         = { kind = "menu", world = 2, stage = 2, sub = 2,  rich = true, presses = { { 60, "t96,48", 6 } } },
+  menu_items         = { kind = "menu", world = 2, stage = 2, rich = true,
+                         presses = { { 45, "t96,44", 6 }, { 85, "t224,44", 6 }, { 145, "t96,44", 6 } } },
   menu_gallery       = { kind = "menu", world = 2, stage = 2, gallery_root = true, rich = true, unlock_events = true },
   menu_gallery_char  = { kind = "menu", world = 2, stage = 2, gallery_root = true, rich = true, unlock_events = true,
-                         presses = { { 45, "t96,44", 6 }, { 85, "t220,44", 6 } } },
+                         presses = { { 45, "t96,44", 6 }, { 85, "t220,44", 6 }, { 145, "t96,44", 6 } } },
   menu_gallery_bgm   = { kind = "menu", world = 2, stage = 2, gallery_root = true, rich = true, unlock_events = true,
                          presses = { { 45, "t96,64", 6 }, { 85, "t220,64", 6 } } },
   menu_gallery_event = { kind = "menu", world = 2, stage = 2, gallery_root = true, rich = true, unlock_events = true,
-                         presses = { { 45, "t96,84", 6 }, { 85, "t220,84", 6 } } },
+                         presses = { { 45, "t96,84", 6 }, { 85, "t220,84", 6 }, { 145, "t96,44", 6 } } },
   menu_deck_edit     = { kind = "menu", world = 2, stage = 2, sub = 16, rich = true, fill_cards = true,
-                         presses = { { 80, "t56,76", 6 } } }, -- selects first card -> detail on top screen!
+                         presses = { { 90, "t64,44", 6 }, { 150, "t64,44", 6 } } }, -- selects first card -> detail on top screen!
   menu_card_album    = { kind = "menu", world = 2, stage = 2, sub = 21, rich = true, fill_cards = true,
                          presses = { { 80, "t24,32", 6 } } }, -- opens Syaoran card profile on top screen!
   menu_save          = { kind = "menu", world = 2, stage = 2, sub = 17, rich = true },
@@ -132,9 +136,10 @@ local SCENES = {
 
   -- Shops & Cafe (choice box appears at top of bottom screen -> tap choice button!)
   shop_items       = { kind = "event", bin_idx = 183, rich = true, mash_seq = { "a", "t128,22" }, mash_a_until = { 0x022CE00C, 0x58 },
-                       after_flag_presses = { { 50, "t128,72", 6 } } }, -- SHOP0.bin -> s17 (Item Shop -> Buy list)
+                       after_flag_presses = { { 50, "t128,144", 6 }, { 120, "t96,44", 6 } } }, -- SHOP0.bin -> s17 (Item Shop -> Buy list)
   shop_cards       = { kind = "event", bin_idx = 185, rich = true, mash_seq = { "a", "t128,22" }, mash_a_until = { 0x022CE07C, 0x60 } }, -- SHOP2.bin -> s18 (Card Shop)
-  cafe_menu        = { kind = "event", bin_idx = 172, rich = true, mash_seq = { "a", "t128,44" }, mash_a_until = { 0x022CEA1C, 0x50 } }, -- CAFFE1.bin -> おてつだい -> s2E (Cafe)
+  cafe_menu        = { kind = "event", bin_idx = 172, rich = true, mash_seq = { "a", "t128,44" }, mash_a_until = { 0x022CEA1C, 0x50 },
+                       after_flag_presses = { { 110, "a", 6 } } }, -- CAFFE1.bin -> おてつだい -> s2E (Cafe menu buttons)
   cafe_event       = { kind = "event", bin_idx = 376, rich = true, presses = { { 160, "a", 6 }, { 240, "a", 6 } } },                      -- CAFE_00.bin
 
   -- Battles & Defeat / Game Over

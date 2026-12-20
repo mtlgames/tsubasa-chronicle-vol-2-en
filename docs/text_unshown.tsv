@@ -1,0 +1,4 @@
+# Strings waived from live emulator text coverage (id<TAB>reason).
+# Only truly unreachable strings in single-console headless emulation are listed here.
+W020A02E8	Wireless local-multiplayer Card Trade prompt ("Trade this card?", ref 0x0202F3DC): requires two linked Nintendo DS consoles over local Wi-Fi; unreachable in single-instance headless DeSmuME.
+W020A0308	Wireless local-multiplayer Card Trade prompt ("Trade this card?", ref 0x0202F3E4): requires two linked Nintendo DS consoles over local Wi-Fi; unreachable in single-instance headless DeSmuME.

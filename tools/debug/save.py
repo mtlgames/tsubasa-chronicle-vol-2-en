@@ -111,9 +111,11 @@ def edit_save(buf: bytearray, args: argparse.Namespace) -> None:
     if args.unlock_cafe:
         for i in range(0x6C):
             buf[p + 0x620 + i] = 1
+    # Put longest item names first (14=Book of Rebirth: Scissors, 8=Treasure of Protection, 13=Rock, 15=Paper, 3=Crest of Protection)
+    item_order = [14, 8, 13, 15, 3, 7, 0, 4, 2, 5, 6, 1, 9, 12, 21, 23, 22, 10, 24, 11, 18, 19, 20, 25, 16, 17]
     if args.fill_items:
-        for off in range(0x7B4, 0x7E8, 2):
-            struct.pack_into("<H", buf, p + off, 99)
+        for idx, item_id in enumerate(item_order):
+            struct.pack_into("<BB", buf, p + 0x7B4 + idx * 2, item_id, 99)
     if args.fill_cards:
         # Stock cards: 128 x 8 B at +0x95C (u8 id, s8 attr, s16 atk, s16 def, u16 exp)
         for i in range(128):
@@ -123,8 +125,8 @@ def edit_save(buf: bytearray, args: argparse.Namespace) -> None:
         struct.pack_into("<I", buf, p + 0x7B0, 999999)
         for off in (0x78C, 0x798, 0x7A4):
             struct.pack_into("<hhh", buf, p + off, 99, 999, 999)
-        for off in range(0x7B4, 0x7E8, 2):
-            struct.pack_into("<H", buf, p + off, 99)
+        for idx, item_id in enumerate(item_order):
+            struct.pack_into("<BB", buf, p + 0x7B4 + idx * 2, item_id, 99)
         for i in range(0xF2):
             buf[p + 0x7E8 + i] = 1
         for i in range(0x6C):

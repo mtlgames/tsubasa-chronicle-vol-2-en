@@ -384,7 +384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも[color:3]黒網[color:0]がね[nl][nl][color:3]侑子[color:0]がただで差し入れするわけ[nl]ないって言って食べなかったの！[nl][nl]でもね、[wait:20][color:3]ファイ[color:0]が「[fx8]えいっ！[fx8]」[wait:10]って[nl]お口に入れちゃった！",
-   "en": "But [color:3]Kurogane[color:0] said there's no way[nl][nl][color:3]Yuko[color:0] would give a gift for free,[nl]so he refused to eat it![nl][nl]But you know, [wait:20][color:3]Fai[color:0] went[nl][fx8]\"Hup!\"[fx8][wait:10] and stuffed[nl][nl]it right into his mouth!"
+   "en": "But [color:3]Kurogane[color:0] said there's no way[nl][nl][color:3]Yuko[color:0] would give a gift for free,[nl]so he refused to eat it![nl][nl]Then [wait:20][color:3]Fai[color:0] went [fx8]\"Hup!\"[fx8][nl][wait:10]and popped it in his mouth!"
   },
   {
    "id": "D1148",
@@ -7272,7 +7272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あ、それより[color:3]黒様[color:0][nl][wait:10][color:3]織葉さん[color:0]、[wait:10]妙なこと言ってたよね",
-   "en": "Oh, more importantly, [color:3]Kuro-sama[color:0][nl][wait:10][color:3]Oriha-san[color:0], [wait:10]she said something odd."
+   "en": "Oh, more importantly, [color:3]Kuro-sama[color:0][nl][wait:10][color:3]Oriha-san[color:0][wait:10] said something odd."
   },
   {
    "id": "D2009",

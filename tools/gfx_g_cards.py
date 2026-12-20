@@ -50,8 +50,17 @@ def plate(t, s, word):
     body = lambda y: o[y, 44]  # noqa: E731  column 44 is bare plate on every row
     c.patch_fill(0, 40, 0, 8, lambda x, y: 0)  # above the plate's lower band: transparent
     c.patch_fill(0, 42, 8, 15, lambda x, y: o[0, 50] if y == 8 else body(y))  # row 8 = the plate's top highlight
-    # left-aligned at x=2 like 'Level'; Canvas.text centres, so give it the centre; may run a little onto the plate
-    c.text(word, 2 + ((len(word) - 1) * 6 + 5) // 2, 2, 1, outline=15, adv=6, clip=(0, 0, 46, 14))
+    # left-aligned at x=2 like 'Level' with proportional glyph spacing so 'Defense' leaves a clear gap before the stat value
+    import engfont
+    gl = engfont.glyphs()
+    ws = []
+    for ch in word:
+        rows = gl[ch]
+        cols = [col for col in range(5) if any(rows[gy] & (1 << (4 - col)) for gy in range(11))]
+        ws.append(cols[-1] - cols[0] + 1 if cols else 2)
+    wtot = sum(ws) + len(ws) - 1
+    x0 = 1 if wtot > 37 else 2
+    c.text(word, x0 + wtot // 2, 2, 1, outline=15, prop=True, clip=(0, 0, 42, 14))
     return c
 
 
@@ -489,6 +498,34 @@ def build_b08_tokusyu(stem):
     return "ancg\tbmp/%s.ancg\tgfx/out/g_cards/%s.ancg\t32\t8bpp 256x192 ability tutorial: Syaoran/Attack/Defense/Trigger/On Win/Ability" % (stem, stem)
 
 
+def build_ic08_11():
+    """bmp/ic08_11.ancg (64x64 4bpp map icon for Choan in Oto West District): replace 長庵 with CHOAN."""
+    stem = "ic08_11"
+    _n, _c, payload, pal, bpp, _a = gfx.ancg_parts("bmp/%s.ancg" % stem)
+    t = unpack(payload)
+    c = Canvas(t, [list(range(8 * r, 8 * r + 8)) for r in range(8)])
+    # Cream signboard interior: x=9..40, y=13..25; fill with warm cream (15) and edge shading (14) matching original
+    def bg(x, y):
+        if x <= 10 or x >= 38 or y == 25:
+            return 14
+        return 15
+    c.patch_fill(9, 40, 13, 26, bg)
+    # Draw crisp dark CHOAN (index 1) with subtle tan drop-shadow (index 11) centred on x=24, y=15
+    c.text("CHOAN", 24, 15, 1, shadow=11, adv=6, clip=(9, 13, 40, 26))
+    c.commit()
+    new = pack(t)
+    png = OUT / ("%s.png" % stem)
+    out = OUT / ("%s.ancg" % stem)
+    orig_im = gfx.render_tiles(payload, pal, bpp, 8)
+    new_im = gfx.render_tiles(new, pal, bpp, 8)
+    check_rects(orig_im, new_im, [(9, 13, 31, 13)], stem)
+    new_im.save(png)
+    subprocess.run([sys.executable, "-X", "utf8", str(HERE / "gfx.py"), "import-ancg", "bmp/%s.ancg" % stem,
+                    str(png), str(out), "--tiles-w", "8"], check=True, stdout=subprocess.DEVNULL)
+    preview(stem, orig_im, new_im)
+    return "ancg\tbmp/%s.ancg\tgfx/out/g_cards/%s.ancg\t8\t4bpp 64x64 Oto West District map icon: CHOAN (長庵)" % (stem, stem)
+
+
 def build_rest():
     rows = []
     for stem, (fn, note) in OBJ_ASSETS.items():
@@ -497,6 +534,7 @@ def build_rest():
         check_rects(s.orig, s.canvas, rects, stem)
         preview(stem, s.orig, s.canvas)
         rows.append("ancg\tbmp/%s.ancg\tgfx/out/g_cards/%s.ancg\t1\t%s; tile stream edited as 1-tile-wide raster" % (stem, stem, note))
+    rows.append(build_ic08_11())
     rows.append(build_deck())
     for stem in ("double01", "double02", "double03"):
         rows.append(build_double(stem))

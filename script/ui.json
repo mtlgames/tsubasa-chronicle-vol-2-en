@@ -5391,7 +5391,7 @@
    "box": "ui",
    "max": 38,
    "jp": "守りの秘宝",
-   "en": "Treasure of Protection"
+   "en": "Treasure of Defense"
   },
   {
    "id": "U14FC",
@@ -6343,7 +6343,7 @@
    "box": "ui",
    "max": 38,
    "jp": "転生の書パー",
-   "en": "Book of Rebirth: Paper"
+   "en": "Rebirth: Paper"
   },
   {
    "id": "U1B78",
@@ -6415,7 +6415,7 @@
    "box": "ui",
    "max": 38,
    "jp": "転生の書グー",
-   "en": "Book of Rebirth: Rock"
+   "en": "Rebirth: Rock"
   },
   {
    "id": "U1C08",
@@ -6799,7 +6799,7 @@
    "box": "ui",
    "max": 38,
    "jp": "転生の書チョキ",
-   "en": "Book of Rebirth: Scissors"
+   "en": "Rebirth: Scissors"
   },
   {
    "id": "U1F08",
@@ -7799,7 +7799,7 @@
    "box": "ui",
    "max": 38,
    "jp": "にゃんことワンコ１",
-   "en": "Kitty and Puppy 1"
+   "en": "Kitty and Doggy 1"
   },
   {
    "id": "U27F0",
@@ -7807,7 +7807,7 @@
    "box": "ui",
    "max": 38,
    "jp": "にゃんことワンコ２",
-   "en": "Kitty and Puppy 2"
+   "en": "Kitty and Doggy 2"
   },
   {
    "id": "U2804",
@@ -7815,7 +7815,7 @@
    "box": "ui",
    "max": 38,
    "jp": "にゃんことワンコ３",
-   "en": "Kitty and Puppy 3"
+   "en": "Kitty and Doggy 3"
   },
   {
    "id": "U2818",
@@ -8975,7 +8975,7 @@
    "box": "ui",
    "max": 38,
    "jp": "アイテムを選んでください",
-   "en": "Choose an item."
+   "en": "Pick an item."
   },
   {
    "id": "U3544",
@@ -9183,7 +9183,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のラッキーカードは[u2]",
-   "en": "Today's lucky card is[u2]"
+   "en": "Today's lucky card:[u2]"
   },
   {
    "id": "U381C",
@@ -9663,7 +9663,7 @@
    "box": "ui",
    "max": 38,
    "jp": "カードの属性を「パー」に変更する書。",
-   "en": "A book that changes a[u0]card's attribute to[u0]\"Paper\"."
+   "en": "A book that changes[u0]a card's attribute[u0]to \"Paper\"."
   },
   {
    "id": "U3FD4",
@@ -9671,7 +9671,7 @@
    "box": "ui",
    "max": 38,
    "jp": "カードの属性を「グー」に変更する書。",
-   "en": "A book that changes a[u0]card's attribute to[u0]\"Rock\"."
+   "en": "A book that changes[u0]a card's attribute[u0]to \"Rock\"."
   },
   {
    "id": "U3FFC",
@@ -9687,7 +9687,7 @@
    "box": "ui",
    "max": 38,
    "jp": "カードの属性を「チョキ」に変更する書。",
-   "en": "A book that changes a[u0]card's attribute to[u0]\"Scissors\"."
+   "en": "A book that changes[u0]a card's attribute[u0]to \"Scissors\"."
   },
   {
    "id": "U404C",
@@ -9695,7 +9695,7 @@
    "box": "ui",
    "max": 38,
    "jp": "なの！[u2]攻撃力と防御力が上がったよ！",
-   "en": "![u2]Attack and Defense went up!"
+   "en": "[u2]Attack and Defense went up!"
   },
   {
    "id": "U4074",
@@ -10039,7 +10039,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子のトッピング材料。最高のカカオを使用しているため香りがよい。",
-   "en": "Sweet topping. Made with[u0]top cacao, so it smells[u0]wonderful."
+   "en": "Sweet topping. Made[u0]with top cacao, so it[u0]smells wonderful."
   },
   {
    "id": "U4A10",
@@ -10127,7 +10127,7 @@
    "box": "ui",
    "max": 38,
    "jp": "お菓子のトッピング材料。牛乳の中に含まれている乳脂肪分を凝縮したもの。",
-   "en": "Sweet topping. The[u0]butterfat of milk,[u0]concentrated."
+   "en": "Sweet topping. Pure[u0]concentrated butterfat[u0]from milk."
   },
   {
    "id": "U4D24",

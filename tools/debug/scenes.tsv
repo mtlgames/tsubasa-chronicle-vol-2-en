@@ -8,7 +8,7 @@ story_select	0x022CD98A=0x03	850
 wireless_menu	0x022CE93C=0x88	800
 wireless_room	0x022CE93C=0x88	900
 mokona_fortune	0x022CE9AC=0x60	850
-mokona_fortune_result	0x022CE9AC=0x60	2450
+mokona_fortune_result	0x022CE9AC=0x60	3150
 
 # Story chapters / World Maps (all 11 worlds)
 ch1_outo_map	0x022CE788=0x06	850
@@ -38,26 +38,26 @@ gallery_event	0x022CE2AC=0xE0	1150
 
 # Story Pause Menu & every submenu
 pause_menu	0x022CD8A8=0x03	900
-menu_items	0x022CD8A8=0x03	1050
+menu_items	0x022CD8A8=0x03	1150
 menu_gallery	0x022CD8A8=0x03	1000
-menu_gallery_char	0x022CD8AA=0x0B	1100
+menu_gallery_char	0x022CD8AA=0x0B	1200
 menu_gallery_bgm	0x022CD8AA=0x0B	1050
-menu_gallery_event	0x022CD8AA=0x0B	1050
-menu_deck_edit	0x022CE31C=0x5C	1100
+menu_gallery_event	0x022CD8AA=0x0B	1200
+menu_deck_edit	0x022CE31C=0x5C	1200
 menu_card_album	0x022CEBDC=0xC8	1100
 menu_save	0x022CD8AA=0x11	1000
 menu_config	0x022CD8A8=0x03	1000
 
 # Shops & Cafe
-shop_items	0x022CE00C=0x58	1400
+shop_items	0x022CE00C=0x58	1650
 shop_cards	0x022CE07C=0x60	1350
-cafe_menu	0x022CEA1C=0x50	1500
+cafe_menu	0x022CEA1C=0x50	1720
 cafe_event	0x022CE2AC=0xE0	1150
 
 # Battles & Defeat / Game Over
 battle_normal	0x022CE0ED=0x11	1300
 battle_active	0x022CE0F8=0x03	1750
-battle_boss	0x022CE0ED=0x11	1300
+battle_boss	0x022CE0ED=0x11	1380
 battle_lose	0x022CE2AC=0xE0	1150
 
 # Ending Credits / Staff Roll

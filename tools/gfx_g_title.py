@@ -250,10 +250,10 @@ def build_credit():
     assert {white, black} <= set(s.pal[:16]), s.pal[:16]
     cv.paste(bg, (50, 0, 216, 14))
     cv.paste(old.crop((53, 0, 99, 14)), (53, 0))              # (c)CLAMP
-    thin_text(cv, "/Kodansha", 100, 2, white, black)           # 9 glyphs * 6 -> ends 154
-    cv.paste(old.crop((149, 0, 173, 14)), (156, 0))           # " /NHK"
-    thin_text(cv, "/", 181, 2, white, black)
-    cv.paste(old.crop((185, 0, 204, 14)), (187, 0))           # NEP
+    thin_text(cv, "/Kodansha/", 100, 2, white, black)          # 10 glyphs * 6 -> ends 160
+    cv.paste(old.crop((157, 0, 173, 14)), (160, 0))           # "NHK" (clean crop after original '/')
+    thin_text(cv, "/", 177, 2, white, black)
+    cv.paste(old.crop((185, 0, 204, 14)), (183, 0))           # NEP
     return s, [(50, 0, 166, 14)]
 
 

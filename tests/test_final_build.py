@@ -357,8 +357,17 @@ class FinalBuildTests(unittest.TestCase):
         for va in (0x02078158, 0x0207860C, 0x02079314, 0x02079C08, 0x0207B558):
             self.assertEqual(read_mov_r0_imm(va), 0x3A, f"world map area slot at {va:#x} != 0x3A")
         self.assertEqual(struct.unpack_from("<H", new_arm9, 0x16CC04)[0], 15)
+        self.assertEqual(struct.unpack_from("<I", new_arm9, 0x46BA4)[0], 0xEB000A96)
 
         # 7. Item struct table (0x02090C0C, 26 records) + Item descriptions (0x020901A4, no 0xFFFE, <=36 cells)
+        #    + Item Shop slot/OAM caps (0x020D6868, 6 records)
+        for i in range(6):
+            p_va, cap = struct.unpack_from("<IH", new_arm9, 0xD6868 + i * 8)
+            eid, cells = va_cells[p_va]
+            self.assertEqual(cap, cells, f"0x020D6868[{i}] ({eid}): cap {cap} != {cells}")
+        self.assertEqual(read_mov_r0_imm(0x0204B194), 0x00)
+        self.assertEqual(read_mov_r0_imm(0x0204C5D8), 0x31)
+        self.assertEqual(read_mov_r0_imm(0x0204B1B8), 0x35)
         for i in range(26):
             rec_off = 0x90C0C + i * 0x28
             idx = new_arm9[rec_off + 1]
@@ -366,6 +375,7 @@ class FinalBuildTests(unittest.TestCase):
             p_va = struct.unpack_from("<I", new_arm9, 0x9013C + idx * 4)[0]
             eid, cells = va_cells[p_va]
             self.assertLessEqual(cells, cap, f"item[{i}] ({eid}): {cells} > struct cap {cap}")
+            self.assertLessEqual(cells, 10, f"item[{i}] ({eid}): {cells} > 10-cell shop width")
             desc_va = struct.unpack_from("<I", new_arm9, 0x901A4 + i * 4)[0]
             desc_off = desc_va - extract.OVA
             pos = desc_off
@@ -524,6 +534,13 @@ class FinalBuildTests(unittest.TestCase):
         for va in (0x020763D8, 0x0207688C, 0x02077684):
             self.assertGreaterEqual(read_mov_r0_imm(va), c_cat, f"Cafe Cat's Eye cap at {va:#x} < {c_cat}")
         self.assertGreaterEqual(read_mov_r0_imm(0x020768C0), 0x69 + c_cat)
+
+        # 13. Universal exact-length centering & OAM count hook (0x020475F8..0x0204765C, 0x020476D8) + Save box U0A64
+        self.assertEqual(struct.unpack_from("<I", new_arm9, 0x0475F8)[0], 0xE1A0000A)  # mov r0, sl
+        self.assertEqual(struct.unpack_from("<I", new_arm9, 0x0476D8)[0], 0xE1A01007)  # mov r1, r7
+        self.assertEqual(struct.unpack_from("<I", new_arm9, 0x046000)[0], 0xEB000593)  # bl #0x02047654
+        u0a64_va = struct.unpack_from("<I", new_arm9, 0x04765C)[0]
+        self.assertEqual(va_cells[u0a64_va][0], "U0A64")
 
     def test_arm9_gfx_blocks_and_engfont_rules(self):
         """Every gfx/*.tsv arm9 block is written verbatim inside arm9.bin; engfont Rule 3/4 preserve words."""

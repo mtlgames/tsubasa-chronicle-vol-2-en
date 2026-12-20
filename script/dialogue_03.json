@@ -2600,7 +2600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（ちょっと離れると見失う[nl][wait:20][fx4]　[color:3]黒[fx4]網さん[color:0]とはぐれないように…）[nl][nl]（目隠しして歩いたときのように[nl][fx4]　気[fx4]配を感じるんだ…）[nl][nl]（見えなくても反応できるように）",
-   "en": "(If I fall behind, I'll lose[nl]him.[wait:20][fx4] Don't[fx4] lose [color:3]Kurogane-san[color:0]...)[nl][nl](Like when I walked blindfolded,[nl][fx4] sense[fx4] everything around me...)[nl][nl](So I can react even if I can't[nl]see...)"
+   "en": "(If I fall behind, I'll lose[nl]him.[wait:20][fx4] Don't[fx4] lose [color:3]Kurogane-san[color:0]...)[nl][nl](Like when I walked blindfolded,[nl][fx4] sense[fx4] everything around me...)[nl][nl](So I can react even[nl]without seeing...)"
   },
   {
    "id": "D2525",
@@ -7384,7 +7384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの男の子と[color:1]羽根[color:0]は[nl]消えてしまったけど[nl][nl][color:1]羽根[color:0]の力の一部は[nl][wait:10]まだわずかに残されているの",
-   "en": "That boy and the [color:1]feather[color:0] are[nl]gone, yet part of the [color:1]feather[color:0]'s[nl][nl]power [wait:10]still remains, just a bit."
+   "en": "That boy and the [color:1]feather[color:0][nl]have vanished, but...[nl][nl]Part of the [color:1]feather[color:0]'s power[nl][wait:10]still lingers, just a bit."
   },
   {
    "id": "D3123",

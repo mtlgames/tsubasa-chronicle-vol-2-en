@@ -110,13 +110,15 @@ def small_mask(line, y0):
     return pts, max(x - 1, 0)
 
 
-def small_lines(text):
-    """best split of text at one space (or none) minimising the widest line"""
-    cands = [[text]]
+def small_lines(text, max_w=PW - 4):
+    """Keep single line whenever compact 5-row caps fit inside max_w; otherwise split at one space minimising max width."""
+    if small_mask(text, 0)[1] <= max_w:
+        return [text]
+    cands = []
     for i, ch in enumerate(text):
         if ch == " ":
             cands.append([text[:i], text[i + 1:]])
-    return min(cands, key=lambda ls: max(small_mask(l, 0)[1] for l in ls))
+    return min(cands, key=lambda ls: max(small_mask(l, 0)[1] for l in ls)) if cands else [text]
 
 
 def draw_plate(text, width=PW, style="ab"):
@@ -125,8 +127,8 @@ def draw_plate(text, width=PW, style="ab"):
     pts, w = text_mask(text, 2 if style == "c" else 1)
     compact = w > width - 4
     if compact:  # compact face, one or two lines, each centred
-        lines = small_lines(text)
-        oy = 2 if len(lines) == 2 else 5
+        lines = small_lines(text, width - 4)
+        oy = 4 if len(lines) == 2 else 5
         ink = set()
         for n, l in enumerate(lines):
             lp, lw = small_mask(l, oy + n * 6)
@@ -134,7 +136,8 @@ def draw_plate(text, width=PW, style="ab"):
                 raise ValueError("%r too wide: %d px" % (text, lw))
             ink |= {(x + (width - lw) // 2, y) for x, y in lp}
     else:
-        ox, oy = (width - w) // 2, 3
+        ox = (width - w) // 2
+        oy = 4 if (style == "ab" and max(y for _, y in pts) <= 10) else 3
         ink = {(x + ox, y + oy) for x, y in pts}
     im = [[0] * width for _ in range(PH)]
     if style == "c" and compact:  # thin 3x5 face: bright ink + 1 px dark drop shadow reads better than an outline

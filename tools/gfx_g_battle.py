@@ -211,12 +211,17 @@ def redraw_start(im, text="Battle Start"):
         if idx(px[x, 9]) in (1, 4, 6, 8, 9, 11, 12, 14):
             put(px, x, 9, 3)
     for y in range(10, 26):
-        for x in range(12, 74):
+        x_end = 76 if y >= 13 else 74  # x=74..75 on y=13..25 clears the rightmost sliver of 始
+        for x in range(12, x_end):
             put(px, x, y, 3)
     for y in range(11, 26):  # also clear the バ tail that runs into the left cap
         for x in range(8, 12):
             put(px, x, y, 3)
-    for x in range(8, 74):
+    for y in range(18, 24):  # clear remaining yellow-green バ pixels at x=6..7 on left swirl edge
+        for x in range(6, 8):
+            if idx(px[x, y]) in (1, 4, 7, 9, 12):
+                put(px, x, y, 3)
+    for x in range(8, 76):
         put(px, x, 25, 2)
     for x in range(12, 74):  # restore clean dark border row 26 where bottom of 開始 intruded
         if idx(px[x, 26]) in (1, 3, 5):

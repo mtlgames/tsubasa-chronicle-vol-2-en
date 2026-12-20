@@ -30,6 +30,7 @@ Per D5 and D9 (`docs/decisions.md`): translate **all** graphics text (titles, me
 | `B08_HENSYU01.ancg`, `B08_HENSYU02.ancg` | `B08_HENSYU01/02.ancl` | 2D BG 8bpp (256x192) | Deck-edit tutorial banners (`バトル開始`, `デッキ編集`) | Deck-edit tutorial | verified (arm9 ref + redraw) |
 | `B08_HENSYU03.ancg`, `B08_HENSYU04.ancg`, `B08_HENSYU05.ancg`, `B08_HENSYU06.ancg` | `B08_HENSYU03..06.ancl` | 2D BG 8bpp (256x192) | Deck-edit tutorial screens (`持ち物`, `攻順`, `デッキ`, card names, `編集終了`) | Deck-edit tutorial | verified (arm9 ref + redraw) |
 | `B08_TOKUSYU01.ancg`, `B08_TOKUSYU02.ancg`, `B08_TOKUSYU03.ancg` | `B08_TOKUSYU01..03.ancl` | 2D BG 8bpp (256x192) | Ability tutorial screens (`小狼`, `攻撃力`, `防御力`, `発動条件`, `勝った時`, `特殊能力`, `攻撃力が手札のグー ×5アップ`) | Ability tutorial | verified (arm9 ref + redraw) |
+| `ic08_11.ancg` | `ic08_11.ancl` | 2D BG/OBJ 4bpp (64x64) | `長庵` (Choan shop sign on Oto West District map icon, alongside `CLOVER` and `SHOP`) | World Map (`ch3_west_map`) | verified (phase 8 tour + redraw) |
 
 ---
 

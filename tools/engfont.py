@@ -67,6 +67,9 @@ def ascii_glyphs():
         rows = [int(x, 16) for x in rest.split()]
         assert len(rows) == 11
         out[chr(code)] = rows
+    # Shinonome K12 '.' is a 1x1 pixel at y=7 whose drop-shadow reads like Japanese '、';
+    # use a crisp 2x2 baseline dot (rows 7-8, cols 1-2) matching '!' and '?' baseline.
+    out["."] = [0, 0, 0, 0, 0, 0, 0, 0x0C, 0x0C, 0, 0]
     assert all(chr(c) in out for c in range(0x20, 0x7F))
     return out
 

@@ -120,9 +120,11 @@ L.on_frame(function(n)
 
     if box_was_open then
       if st == 2 or st == 5 or st == 6 then
-        -- Waiting for player input (page break=2, clear=5, end-of-string=6)
+        -- Waiting for player input (page break=2, clear=5, end-of-string=6).
+        -- When taking screenshots, wait 22 frames so [fx8] 20-frame pop-in bounce settles cleanly.
+        local settle = NO_SHOT and 2 or 22
         wait_frames = wait_frames + 1
-        if wait_frames == 2 and not shot_this_wait then
+        if wait_frames == settle and not shot_this_wait then
           page = page + 1
           shot_this_wait = true
           if not NO_SHOT then
@@ -130,7 +132,7 @@ L.on_frame(function(n)
             L.shot(string.format("f%06d.png", cur_id * 10 + math.min(page, 9)))
           end
         end
-        if wait_frames >= 3 and n - last_a >= 8 then
+        if wait_frames >= settle + 1 and n - last_a >= 8 then
           L.press("a", 4)
           last_a = n
         end

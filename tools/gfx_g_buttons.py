@@ -334,18 +334,23 @@ def shop_button(word, pressed):
     return build
 
 
-def swirl_edit(t, word, m, tl):
-    """dark striped plate with a swirl at each end, 96x24 canvas; column 12 is bare face on every row"""
+def swirl_edit(t, word, m, tl, bg_ref=None):
+    """dark striped plate with a swirl at each end, 96x24 canvas; column 12 of New Game is bare face on every row"""
     c = wide(t, m, tl)
-    c.rows_fill(13, 85, 3, 20, 12)
+    ref = bg_ref if bg_ref is not None else c
+    c.patch_fill(13, 85, 3, 20, lambda x, y: int(ref.orig[y, 12]))
+    if bg_ref is not None:
+        # Clear つ pixels that leaked into x=11..12 on rows 7..13 of Continue
+        c.patch_fill(11, 13, 7, 14, lambda x, y: int(ref.orig[y, x]))
     # fake-bold turns 'm' and 'w' into blobs, so those words stay 1-px strokes with wide spacing
     c.text(word, 48, 7, 15, outline=1, adv=7, bold=not set("mw") & set(word), clip=(13, 3, 85, 20))
     return c
 
 
 def start_sheet(t):
-    return [hex_edit(t, "Back", 32, True),hex_edit(t, "Quit", 72),
-            swirl_edit(t, "New Game", 112, 144), swirl_edit(t, "Continue", 160, 192)]
+    ng = swirl_edit(t, "New Game", 112, 144)
+    return [hex_edit(t, "Back", 32, True), hex_edit(t, "Quit", 72),
+            ng, swirl_edit(t, "Continue", 160, 192, bg_ref=ng)]
 
 
 asset("start_sheet", 0x020CE97C, 0x1A00, note="size 0x1A00; Back/Quit/New Game/Continue; pieces at tiles 32, 72, 112+144, 160+192 (no OK button in this block)")(start_sheet)
