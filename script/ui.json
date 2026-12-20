@@ -3591,7 +3591,7 @@
    "box": "ui",
    "max": 38,
    "jp": "裏通り",
-   "en": "Back Street"
+   "en": "Back Streets"
   },
   {
    "id": "U0AAC",
@@ -4511,7 +4511,7 @@
    "box": "ui",
    "max": 38,
    "jp": "引いた時",
-   "en": "On Draw"
+   "en": "When Drawn"
   },
   {
    "id": "U0FD4",
@@ -5535,7 +5535,7 @@
    "box": "ui",
    "max": 38,
    "jp": "　西谷　亮",
-   "en": " Ryo Nishitani"
+   "en": " Akira Nishitani"
   },
   {
    "id": "U15D4",
@@ -6335,7 +6335,7 @@
    "box": "ui",
    "max": 38,
    "jp": "グージェイル",
-   "en": "Goujeil"
+   "en": "Gougere"
   },
   {
    "id": "U1B68",
@@ -7047,7 +7047,7 @@
    "box": "ui",
    "max": 38,
    "jp": "攻撃力が手札の",
-   "en": "Attack rises with cards in hand"
+   "en": "Attack up by hand's"
   },
   {
    "id": "U20F8",
@@ -7055,7 +7055,7 @@
    "box": "ui",
    "max": 38,
    "jp": "グー×５アップ",
-   "en": "Rock x5 Up"
+   "en": "Rock x5"
   },
   {
    "id": "U2108",
@@ -7063,7 +7063,7 @@
    "box": "ui",
    "max": 38,
    "jp": "パー×５アップ",
-   "en": "Paper x5 Up"
+   "en": "Paper x5"
   },
   {
    "id": "U2118",
@@ -7103,7 +7103,7 @@
    "box": "ui",
    "max": 38,
    "jp": "オレこんな所で",
-   "en": "I can't, not in a place like this..."
+   "en": "Not in a place like this..."
   },
   {
    "id": "U2168",
@@ -7311,7 +7311,7 @@
    "box": "ui",
    "max": 38,
    "jp": "レアチーズケーキ",
-   "en": "Rare Cheesecake"
+   "en": "No-Bake Cheesecake"
   },
   {
    "id": "U232C",

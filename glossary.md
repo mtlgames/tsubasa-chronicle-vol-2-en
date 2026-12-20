@@ -71,6 +71,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | エドニス国 | Edonis Country | | | Ednis |
 | 猫の目 | Cat's Eye | | Fai's cafe in Oto | |
 | 市役所 | City Hall | | | Town Hall |
+| 裏通り | Back Streets | | | Back Alley |
+| 駅前広場 | Station Plaza | | | Station Square |
+| 白詰草 | Clover | | Oriha's bar; JP reading クローバー (D1766) | White Clover |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -86,6 +89,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 黒わんわん | Kuro-wan-wan | | Fai's nickname for Kurogane | Kuro-wan-pup, Kuro-wanwan |
 | めきょ | Bweep! | | Mokona's eye-pop SFX | Mekyo |
 | 黒網 | Kurogane | | game typo for 黒鋼 | Kuroami |
+| 干渉者 | Interloper | | | Interferer |
+| 情報屋 | info broker | | | informant, information broker |
+| 白まんじゅう | White Bun | | | |
 | 星火 | Xing Huo | | official name | Seika |
 | 蒼氷 | Sohi | | Kurogane's sword (Del Rey) | Souhi |
 | 志勇草薙 | Kusanagi Shiyu | | Western order | Shiyuu |
@@ -93,4 +99,5 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 園 (yen glyph) | en | | currency in 千園 / 園（えん） | yen |
 
 ## Decisions from earlier batches
+- Nicknames (not lint-enforced): ちっこいわんこ / ちっこいにゃんこ = Little Puppy / Little Kitty; わんこ / にゃんこ = Doggy / Kitty (honorific as context allows). 気配 = presence. 対価 (Yuko's) = price. Oni ranks ハ / ロ = Rank Ha / Rank Ro, tiers Ha-5, Ho-1 (like I-1). お客さん said of Oni = visitor. 桜 the flower = sakura / cherry blossoms.
 - Name sweeps are applied with `tools/term_fix.py` (rules) + `batches.py fix`; add a rule when a term drifts.

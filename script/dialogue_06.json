@@ -1200,7 +1200,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うん、[color:3]織葉さん[color:0]っていって[nl][wait:20][color:6]白詰草[color:0]の歌い手さんだよー",
-   "en": "Yes, she's called [color:3]Oriha-san[color:0],[nl][wait:20]the singer at [color:6]White Clover[color:0]~"
+   "en": "Yes, she's called [color:3]Oriha-san[color:0],[nl][wait:20]the singer at [color:6]Clover[color:0]~"
   },
   {
    "id": "D5650",
@@ -1208,7 +1208,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]白詰草[color:0]に行けばいいんだろ",
-   "en": "We just go to [color:6]White Clover[color:0], right?"
+   "en": "We just go to [color:6]Clover[color:0], right?"
   },
   {
    "id": "D5651",
@@ -1336,7 +1336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx4]　　　　　　　白詰草[fx4][auto:45]",
-   "en": "[fx4]       White Clover[fx4][auto:45]"
+   "en": "[fx4]       Clover[fx4][auto:45]"
   },
   {
    "id": "D5667",

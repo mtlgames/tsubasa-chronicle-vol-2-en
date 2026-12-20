@@ -429,3 +429,13 @@ Minor review findings, deferred to one polish pass (translation.md). Tick each [
 - [ ] U1ED8 - 小悪魔のゼリー - `Imp Jelly` optional
 - [ ] U15B0 - 誉めてやる - `Consider yourself praised.` optional
 - [ ] U1160 - unverified staff/card names: Arika, Ryonfi (U17CC), Goujeil (U1B58), Bonde (U13E8)
+- [ ] U1958 - 江部智香: verify Tomoka vs Chika Ebe
+- [ ] U0EE4 - さんから fragment "-san, from": check assembled sentence in game
+- [ ] U1394 - にわたして fragment " to hand over": check assembled sentence in game
+- [ ] `U0DAC` - `鉄壁の証` (DEF +5 crest) - `Ironwall` is not a standard English word; split into two words. - `Proof of the Iron Wall`
+- [ ] `U0E00` - `守護の証` (DEF +3 crest) - `Guardianship` sounds like legal custody rather than RPG protection. - `Proof of the Guardian`
+- [ ] `U0FEC` - `必殺の証` (ATK +5 crest) - `Proof of Lethality` reads overly clinical for a fantasy RPG crest. - `Proof of Fatal Might`
+- [ ] `U15A4` - `弱ぇ弱ぇ！` (rough boast: "Weak! So weak!") - Adds profanity (`damn`) absent in the JP and slightly out of register for the game. - `Weak! Way too weak!`
+- [ ] `U11E4` - `ナンパ橋` (Hanshin Republic map location, Osaka "Pickup Bridge" joke) - Leaves Japanese slang `Nanpa` untranslated, losing the joke. - `Pickup Bridge`
+- [ ] `U1208` - `領主の城` (map location name) - Adds leading `The` (`The Lord's Castle`), unlike neighboring map labels (`Mayor's House`, `Kyle's Mansion`, `Hanshin Castle`). - `Lord's Castle`
+- [ ] `U2340` - `ムース・ショコラ` (French chocolate mousse) - Rendered `Mousse au Chocolat` here, whereas duplicate entry `U23E0` uses `Chocolate Mousse`; align across `ui.json`. - `Chocolate Mousse`

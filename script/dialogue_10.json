@@ -312,7 +312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふふ、こんにちは[nl][wait:20]今日は、そうね…[nl][nl][color:1]デラックスミルフィーユ[color:0]を[nl]お願いしようかしら",
-   "en": "Fufu, hello.[nl][wait:20]Today, let me see...[nl][nl]I think I'll have the[nl][color:1]Deluxe Mille-Feuille[color:0]."
+   "en": "Hehe, hello.[nl][wait:20]Today, let me see...[nl][nl]I think I'll have the[nl][color:1]Deluxe Mille-Feuille[color:0]."
   },
   {
    "id": "D9939",
@@ -376,7 +376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]あら…これはとてもおいしそうね[nl][wait:20]それじゃ、いただくわ",
-   "en": "[speed:03]Oh my... this looks so good.[nl][wait:20]Then I'll dig in."
+   "en": "[speed:03]Oh my... this looks lovely.[nl][wait:20]Well then, I'll have a taste."
   },
   {
    "id": "D9947",
@@ -400,7 +400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]…とてもおいしいわ[fx8][nl][nl]しっかり調理されていて…[nl][nl]あなたの心のこもった[nl]優しい味がするわ",
-   "en": "[speed:03][fx8]...Very tasty.[fx8][nl][nl]So well cooked...[nl][nl]I can taste the warmth and[nl]care from your heart."
+   "en": "[speed:03][fx8]...It's truly delicious.[fx8][nl][nl]So carefully prepared...[nl][nl]I can taste the warmth and[nl]care from your heart."
   },
   {
    "id": "D9950",
@@ -480,7 +480,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おいしそうね[nl][wait:20]それじゃ、いただくわ",
-   "en": "Looks tasty.[nl][wait:20]Then I'll dig in."
+   "en": "This looks lovely.[nl][wait:20]Well then, I'll have a taste."
   },
   {
    "id": "D9960",
@@ -504,7 +504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]そうね、いい味だわ[nl][nl]次もおいしいお菓子期待してるわね[nl][wait:20]それじゃ、ごちそうさま",
-   "en": "[speed:04]Mm, nice flavor.[nl][nl]I'll expect good sweets next time.[nl][wait:20]Well then, thanks for the meal."
+   "en": "[speed:04]Mm, nice flavor.[nl][nl]I look forward to more next time.[nl][wait:20]Well then, thanks for the meal."
   },
   {
    "id": "D9963",
@@ -568,7 +568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おいしそうね[nl][wait:20]それじゃ、いただくわ",
-   "en": "Looks tasty.[nl][wait:20]Then I'll dig in."
+   "en": "This looks lovely.[nl][wait:20]Well then, I'll have a taste."
   },
   {
    "id": "D9971",

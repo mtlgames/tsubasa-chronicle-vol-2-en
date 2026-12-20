@@ -776,7 +776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]あー！[fx8][nl][color:6]ニホン国[color:0]の飯が食べてー！",
-   "en": "[speed:03][fx8]Aah![fx8][nl][color:6]Nihon Country[color:0] food, I want it!"
+   "en": "[speed:03][fx8]Agh![fx8][nl]I want [color:6]Nihon Country[color:0] food!"
   },
   {
    "id": "D3397",
@@ -872,7 +872,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "たしか[color:6]西地区[color:0]でしたね[nl][wait:20][color:6]西地区[color:0]に行きましょう",
-   "en": "[color:6]West District[color:0] it is.[nl][wait:20]Let's head to [color:6]West District[color:0]."
+   "en": "It was the [color:6]West District[color:0], right?[nl][wait:20]Let's head to the [color:6]West District[color:0]."
   },
   {
    "id": "D3409",
@@ -952,7 +952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "たしか[color:6]西地区[color:0]でしたね[nl][wait:20][color:6]西地区[color:0]に行きましょう",
-   "en": "[color:6]West District[color:0] it is.[nl][wait:20]Let's go to [color:6]West District[color:0]."
+   "en": "It was the [color:6]West District[color:0], right?[nl][wait:20]Let's go to the [color:6]West District[color:0]."
   },
   {
    "id": "D3419",
@@ -1064,7 +1064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]しねぇーっての！[fx8]",
-   "en": "[speed:03][fx8]I said I won't![fx8]"
+   "en": "[speed:03][fx8]I'm not asking for one![fx8]"
   },
   {
    "id": "D3433",
@@ -1928,7 +1928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]白詰草[color:0]ってどこにあるんだっけ？",
-   "en": "[speed:04]Where was [color:6]White Clover[color:0] again?"
+   "en": "[speed:04]Where was [color:6]Clover[color:0] again?"
   },
   {
    "id": "D3541",
@@ -2072,7 +2072,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]白詰草[color:0]へ早く行くぞ",
-   "en": "[speed:04]Let's hurry to [color:6]White Clover[color:0]."
+   "en": "[speed:04]Let's hurry to [color:6]Clover[color:0]."
   },
   {
    "id": "D3559",
@@ -2104,7 +2104,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そんなことより[color:6]白詰草[color:0]に行くぞ",
-   "en": "Never mind that. Let's go to[nl][color:6]White Clover[color:0]."
+   "en": "Never mind that. Let's go to[nl][color:6]Clover[color:0]."
   },
   {
    "id": "D3563",
@@ -2128,7 +2128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]おい[nl][wait:20][color:6]白詰草[color:0]は、この地区じゃねぇだろ",
-   "en": "[speed:04]Hey. [wait:20][color:6]White Clover[color:0] isn't in[nl]this district."
+   "en": "[speed:04]Hey. [wait:20][color:6]Clover[color:0] isn't in[nl]this district."
   },
   {
    "id": "D3566",
@@ -2160,7 +2160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]早く[color:6]情報屋[color:0]へ行くぞ",
-   "en": "[speed:04]Hurry, let's go to the [color:6]informant[color:0]."
+   "en": "[speed:04]Hurry, let's go to the[nl][color:6]info broker[color:0]."
   },
   {
    "id": "D3570",
@@ -2184,7 +2184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋[color:0]へ行きましょう",
-   "en": "[speed:04]Let's go to the [color:6]informant[color:0]."
+   "en": "[speed:04]Let's go to the [color:6]info broker[color:0]."
   },
   {
    "id": "D3573",
@@ -2208,7 +2208,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋[color:0]は、この地区じゃないですね",
-   "en": "[speed:04]The [color:6]informant[color:0] isn't in this[nl]district."
+   "en": "[speed:04]The [color:6]info broker[color:0] isn't in this[nl]district."
   },
   {
    "id": "D3576",
@@ -2264,7 +2264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋[color:0]へ行きましょう",
-   "en": "[speed:04]Let's go to the [color:6]informant[color:0]."
+   "en": "[speed:04]Let's go to the [color:6]info broker[color:0]."
   },
   {
    "id": "D3583",
@@ -2344,7 +2344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]駅前広場[color:0]は、この地区だな",
-   "en": "[speed:04]The [color:6]Station Square[color:0] is in this[nl]district."
+   "en": "[speed:04]The [color:6]Station Plaza[color:0] is in this[nl]district."
   },
   {
    "id": "D3593",
@@ -2376,7 +2376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:6]駅前広場[color:0]へ行きましょう！",
-   "en": "[speed:03]Let's go to the [color:6]Station Square[color:0]!"
+   "en": "[speed:03]Let's go to the [color:6]Station Plaza[color:0]!"
   },
   {
    "id": "D3597",
@@ -2400,7 +2400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]今は[color:6]駅前広場[color:0]へ行かないとな",
-   "en": "[speed:04]We need to head to the[nl][color:6]Station Square[color:0] now."
+   "en": "[speed:04]We need to head to the[nl][color:6]Station Plaza[color:0] now."
   },
   {
    "id": "D3600",
@@ -2520,7 +2520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]駅前広場[color:0]は、[color:6]中央地区[color:0]だったな",
-   "en": "[speed:04]The [color:6]Station Square[color:0] was in[nl]the [color:6]Central District[color:0], right?"
+   "en": "[speed:04]The [color:6]Station Plaza[color:0] was in[nl]the [color:6]Central District[color:0], right?"
   },
   {
    "id": "D3615",
@@ -2544,7 +2544,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]駅前広場[color:0]で[color:1]試練[color:0]がありそうだな",
-   "en": "[speed:04]Looks like there's a [color:1]Trial[color:0] at[nl]the [color:6]Station Square[color:0]."
+   "en": "[speed:04]Looks like there's a [color:1]Trial[color:0] at[nl]the [color:6]Station Plaza[color:0]."
   },
   {
    "id": "D3618",
@@ -2856,7 +2856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ガキを待たしてるから出るか",
-   "en": "[speed:04]The kid's waiting, so let's[nl]get going."
+   "en": "[speed:04]The kid's waiting, so I'd[nl]better head out."
   },
   {
    "id": "D3657",
@@ -5696,7 +5696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うふふ[nl][wait:20]では、始めましょう",
-   "en": "Ufufu.[nl][wait:20]Then let's begin."
+   "en": "Hee hee.[nl][wait:20]Then let's begin."
   },
   {
    "id": "D4012",
@@ -5784,7 +5784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うふふ[nl][wait:20]また、いつでもいらして下さいね",
-   "en": "Ufufu.[nl][wait:20]Please come again anytime."
+   "en": "Hee hee.[nl][wait:20]Please come again anytime."
   },
   {
    "id": "D4023",
@@ -6656,7 +6656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おい、[wait:10][color:3]知…[color:0][auto:30]",
-   "en": "Hey,[wait:10] [color:3]Tom...[color:0][auto:30]"
+   "en": "Hey,[wait:10] [color:3]Tomo-[color:0]...[auto:30]"
   },
   {
    "id": "D4132",
@@ -6704,7 +6704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]お！[fx8][nl][wait:20][fx8]お前は！[fx8]",
-   "en": "[fx8]Oh![fx8][nl][wait:20][fx8]It's you![fx8]"
+   "en": "[fx8]Whoa![fx8][nl][wait:20][fx8]You're...![fx8]"
   },
   {
    "id": "D4138",
@@ -7056,7 +7056,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]大変なことが起こったんや！[nl][wait:20]このにいちゃんの…",
-   "en": "[speed:03]Something terrible happened![nl][wait:20]This bro's..."
+   "en": "[speed:03]Something terrible happened![nl][wait:20]This guy's..."
   },
   {
    "id": "D4182",
@@ -7112,7 +7112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]…というわけや[nl][nl]このにいちゃんの知り合いが[nl][wait:10]見たことない黒い影みたいな[color:1]巧断[color:0]に[nl][nl]連れて行かれてしもーてな…",
-   "en": "[speed:04]So here's the deal.[nl][nl]This bro's friend got taken[nl][wait:10]by a black shadowy [color:1]Kudan[color:0],[nl][nl]the kind we'd never seen,[nl]and hauled right off..."
+   "en": "[speed:04]So here's the deal.[nl][nl]This guy's friend got taken[nl][wait:10]by a black shadowy [color:1]Kudan[color:0],[nl][nl]the kind we'd never seen,[nl]and hauled right off..."
   },
   {
    "id": "D4189",
@@ -7136,7 +7136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "先ほど、何か邪悪な気配を[nl]感じはしたのですが…",
-   "en": "Just earlier, I did sense[nl]something evil in the air..."
+   "en": "Just earlier, I did sense[nl]an evil presence..."
   },
   {
    "id": "D4192",
@@ -7184,7 +7184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（あの時、[wait:10]俺は何も[nl]　気配を感じなかった）[nl][nl]（影の気配も、[wait:10][color:3]知世姫[color:0]の気配も…）[nl][nl]（…こいつらからも気配を感じねぇ）[nl]（もしかしてこれが…[nl][wait:20]　[color:1]試練[color:0]…なのか？）[nl][nl]（だが、[wait:10]これが本当に[nl]　起こっているとしたら…）[nl][nl]（[color:3]知世姫[color:0]は本当に[nl]　連れさられたことになる…）",
-   "en": "(Back then,[wait:10] I sensed[nl]no presence at all...)[nl][nl](Nor the shadow's presence,[nl][wait:10]nor [color:3]Princess Tomoyo[color:0]'s...)[nl][nl](I don't feel any presence[nl]from these two, either.)[nl][nl](Maybe this is...[nl][wait:20]the [color:1]Trial[color:0]...?)[nl][nl](But,[wait:10] if this is really[nl]happening...)[nl][nl]([color:3]Princess Tomoyo[color:0] really was[nl]taken away...)"
+   "en": "(Back then,[wait:10] I sensed[nl]no presence at all...)[nl][nl](Not the shadow's presence,[nl][wait:10]not [color:3]Princess Tomoyo[color:0]'s...)[nl][nl](I don't feel any presence[nl]from these two, either.)[nl][nl](Maybe this is...[nl][wait:20]the [color:1]Trial[color:0]...?)[nl][nl](But,[wait:10] if this is really[nl]happening...)[nl][nl]([color:3]Princess Tomoyo[color:0] really was[nl]taken away...)"
   },
   {
    "id": "D4198",
@@ -7208,7 +7208,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（考えててもしかたねぇ[nl][wait:20][fx4]　それより[fx4][color:3]知世姫[color:0]だ）",
-   "en": "(No use brooding over this.[nl][wait:20][fx4] Anyway[fx4], [color:3]Princess Tomoyo[color:0]!)"
+   "en": "(No use brooding over this.[nl][wait:20][fx4] First[fx4], [color:3]Princess Tomoyo[color:0]!)"
   },
   {
    "id": "D4201",
@@ -7536,7 +7536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "髪は黒くて長い[nl][wait:20]ちゅーがくせいっつー、[wait:10]子どもだ",
-   "en": "Long black hair.[nl][wait:20]A middle schooler,[wait:10] a kid."
+   "en": "Long black hair.[nl][wait:20]A \"middle schooler,\"[wait:10] a kid."
   },
   {
    "id": "D4242",
@@ -8696,7 +8696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……はぁ[nl][wait:20]わかったわかった[nl][nl]俺たちは今、人捜しをしてるんだよ",
-   "en": "...Sigh[nl][wait:20]Fine, fine.[nl][nl]We're looking for someone[nl]right now."
+   "en": "...Geez.[nl][wait:20]Fine, fine.[nl][nl]We're looking for someone[nl]right now."
   },
   {
    "id": "D4387",
@@ -8792,7 +8792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:005][speed:04][fx16]はぁ……[fx16]",
-   "en": "[close:005][speed:04][fx16]Sigh...[fx16]"
+   "en": "[close:005][speed:04][fx16]Geez...[fx16]"
   },
   {
    "id": "D4399",

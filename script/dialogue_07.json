@@ -2736,7 +2736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの[color:6]情報屋[color:0]が言ってたのは[nl][wait:10]こういうことか",
-   "en": "So this is what that[nl][color:6]informant[color:0] was saying,[wait:10] huh."
+   "en": "So this is what that[nl][color:6]info broker[color:0] was saying,[wait:10] huh."
   },
   {
    "id": "D6942",

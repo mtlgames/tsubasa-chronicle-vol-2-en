@@ -2496,7 +2496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ぜってぇー対価を[nl]要求するに決まってらぁ",
-   "en": "She's sure to demand[nl]payment, I bet."
+   "en": "Bet you anything she'll[nl]demand a price."
   },
   {
    "id": "D0312",
@@ -2536,7 +2536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いいわよ[nl][wait:20]ただし[color:4]特別なカード[color:0]以外ね[nl][nl]それと、対価をもらうわ",
-   "en": "Very well.[nl][wait:20]But not [color:4]special cards[color:0].[nl][nl]And I will take payment."
+   "en": "Very well.[nl][wait:20]But not [color:4]special cards[color:0].[nl][nl]And I will require a price."
   },
   {
    "id": "D0317",
@@ -2968,7 +2968,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そんなものなんだー",
-   "en": "Oh, is that how it works~"
+   "en": "Oh, so that's just how it is~"
   },
   {
    "id": "D0371",
@@ -2976,7 +2976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そんなものなんです",
-   "en": "That is how it works."
+   "en": "That's just how it is."
   },
   {
    "id": "D0372",
@@ -3040,7 +3040,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "昨晩倒された[color:1]鬼児[color:0]は[nl]「ハの五段階」ですから[nl][nl][wait:10][color:1]鬼児狩り[color:0]として[nl]やっていけると思いますが[nl][nl]職業としてお選びになりますか？",
-   "en": "The [color:1]Oni[color:0] you defeated last night[nl]was Grade Ha, fifth rank,[nl][nl][wait:10]so you should be able to[nl]make it as [color:1]Oni Hunters[color:0].[nl][nl]Will you take it as your job?"
+   "en": "The [color:1]Oni[color:0] you defeated last night[nl]was Rank Ha-5,[nl][nl][wait:10]so you should be able to[nl]make it as [color:1]Oni Hunters[color:0].[nl][nl]Will you take it as your job?"
   },
   {
    "id": "D0380",
@@ -4328,7 +4328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx4]　　　　　　裏通り[fx4][auto:45]",
-   "en": "[fx4]      Back Alley[fx4][auto:45]"
+   "en": "[fx4]      Back Streets[fx4][auto:45]"
   },
   {
    "id": "D0541",
@@ -4920,7 +4920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]妙な名前つけてくれやがったな！[fx8]",
-   "en": "[speed:03][fx8]You gave me a weird name![fx8]"
+   "en": "[speed:03][fx8]...stick me with such a[nl]ridiculous name![fx8]"
   },
   {
    "id": "D0615",
@@ -5328,7 +5328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児[color:0]の強さはイが最強で[nl][nl]ロ・ハ・ニ・ホ・ヘ・ト[nl]と下がっていくんです[nl][nl]それらをさらに五段階にわけていて…[nl]たとえばホの一段階だと[nl][wait:10]ホのランクで一番強い[color:1]鬼児[color:0]で[nl][nl]ホの五段階だと、[wait:10]ホのランクで[nl]一番弱い[color:1]鬼児[color:0]ってことになるんです",
-   "en": "[color:1]Oni[color:0] strength ranks from[nl]the top: class I is the strongest.[nl][nl]Then Ro, Ha, Ni, Ho, He, To,[nl]getting weaker in that order.[nl][nl]Each class is split into five more[nl]stages...[nl][nl]For example, a stage-one Ho is[nl][wait:10]the strongest [color:1]Oni[color:0] in Ho.[nl][nl]While [wait:10]a stage-five Ho is the[nl]weakest [color:1]Oni[color:0] in Ho."
+   "en": "[color:1]Oni[color:0] strength ranks from[nl]the top: Rank I is the strongest.[nl][nl]Then Ro, Ha, Ni, Ho, He, To,[nl]getting weaker in that order.[nl][nl]Each rank is split into five[nl]tiers...[nl][nl]For example, Ho-1 is[nl][wait:10]the strongest [color:1]Oni[color:0] in Rank Ho.[nl][nl]While [wait:10]Ho-5 is the[nl]weakest [color:1]Oni[color:0] in Rank Ho."
   },
   {
    "id": "D0666",
@@ -5352,7 +5352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ってことはー[nl][nl]昨日うちに来たハの五段階ってのは[nl][wait:10]中間よりちょい上くらいかなー？",
-   "en": "So that means...[nl][nl]the Ha stage five that came to[nl]our place yesterday is...[nl][nl][wait:10]a bit above average, maybe~?"
+   "en": "So that means...[nl][nl]the Ha-5 that came to[nl]our place yesterday is...[nl][nl][wait:10]a bit above average, maybe~?"
   },
   {
    "id": "D0669",
@@ -5360,7 +5360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そりゃ妙だな[nl][nl]家に潜入できるのは[nl]ロの段階以上だぜ",
-   "en": "That's weird.[nl][nl]Only class Ro or higher can[nl]sneak into a house."
+   "en": "That's weird.[nl][nl]Only Rank Ro or higher can[nl]sneak into a house."
   },
   {
    "id": "D0670",
@@ -5832,7 +5832,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それでも「やる」って決めたことは[nl]「やる」んでしょう[nl][nl]彼は……",
-   "en": "Even so, once he says he'll[nl]do it, he does it...[nl][nl]...That's how he is..."
+   "en": "Even so, he'll still do what[nl]he decides to do...[nl][nl]...That's how he is..."
   },
   {
    "id": "D0729",
@@ -5880,7 +5880,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あららー[nl][wait:20]またまたお客さんかなー？[nl][nl]でも、今度はいっぱいだねー",
-   "en": "[speed:04]Oh my~[nl][wait:20]More customers, I wonder~?[nl][nl]But there are so many this time~"
+   "en": "[speed:04]Oh my~[nl][wait:20]More visitors, I wonder~?[nl][nl]But there are so many this time~"
   },
   {
    "id": "D0735",
@@ -5984,7 +5984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうだな",
-   "en": "Sounds good."
+   "en": "Yeah."
   },
   {
    "id": "D0748",
@@ -6064,7 +6064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼くんたち[color:0]なら[nl][color:6]市役所[color:0]に行ったよー[nl][nl]昨夜、[wait:10]近くにまた[color:1]鬼児[color:0]が出てねぇ[nl][wait:20]それやっつけたから報奨金もらいにー",
-   "en": "[color:3]Syaoran-kun[color:0] and the others went[nl]to [color:6]City Hall[color:0]~[nl][nl]Last night [wait:10]another [color:1]Oni[color:0][nl]showed up nearby...[nl][nl][wait:20]They went to collect the[nl]reward for it~"
+   "en": "[color:3]Syaoran-kun[color:0] and the others went[nl]to [color:6]City Hall[color:0]~[nl][nl]Last night [wait:10]more [color:1]Oni[color:0][nl]showed up nearby...[nl][nl][wait:20]They went to collect the[nl]reward for them~"
   },
   {
    "id": "D0758",
@@ -6136,7 +6136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "……さすがだなぁ",
-   "en": "...You really get it~"
+   "en": "...You see right through him."
   },
   {
    "id": "D0767",
@@ -6488,7 +6488,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そのたぐいのことは[nl][color:6]情報屋[color:0]におたずね下さい",
-   "en": "For that sort of thing, please[nl]ask the [color:6]information broker[color:0]."
+   "en": "For that sort of thing, please[nl]ask the [color:6]info broker[color:0]."
   },
   {
    "id": "D0811",
@@ -6504,7 +6504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]わからないことがあったら[nl]ここに来りゃいいんじゃないのかよ",
-   "en": "[speed:04]If you don't get something,[nl]shouldn't you just come here?"
+   "en": "[speed:04]Didn't you just say to come here[nl]if we didn't understand something?"
   },
   {
    "id": "D0813",
@@ -6528,7 +6528,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、[wait:10]その[color:6]情報屋[color:0]というのは[nl]どこにあるんでしょうか？",
-   "en": "Then, [wait:10]where can we find this[nl][color:6]information broker[color:0]?"
+   "en": "Then, [wait:10]where can we find this[nl][color:6]info broker[color:0]?"
   },
   {
    "id": "D0816",
@@ -6576,7 +6576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]で…[nl][wait:20]今度は[color:6]情報屋[color:0]探しかよ",
-   "en": "[speed:04]So...[nl][wait:20]now we're off to find[nl][nl]an [color:6]information broker[color:0], huh?"
+   "en": "[speed:04]So...[nl][wait:20]now we're off to find[nl][nl]an [color:6]info broker[color:0], huh?"
   },
   {
    "id": "D0822",
@@ -7304,7 +7304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]情報屋[color:0]よ",
-   "en": "I'm the [color:6]information broker[color:0]."
+   "en": "I'm the [color:6]info broker[color:0]."
   },
   {
    "id": "D0913",
@@ -7344,7 +7344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]私が[color:6]情報屋[color:0]の[color:3]絵里衣（えりい）[color:0]",
-   "en": "[speed:04]I'm the [color:6]information broker[color:0][nl]known as [color:3]Erii[color:0]!"
+   "en": "[speed:04]I'm the [color:6]info broker[color:0][nl]known as [color:3]Erii[color:0]!"
   },
   {
    "id": "D0918",
@@ -7456,7 +7456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ま、[wait:10]この二人は[nl]ハの五段階を倒してるんだから[nl][nl]それなりの実力の持ち主[nl]ってことだけど",
-   "en": "Well, [wait:10]these two did beat a Ha[nl]stage five,[nl][nl]so I guess they're pretty skilled[nl]after all."
+   "en": "Well, [wait:10]these two did beat a Ha-5,[nl][nl]so I guess they're pretty skilled[nl]after all."
   },
   {
    "id": "D0932",
@@ -7472,7 +7472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そりゃあ[color:6]情報屋[color:0]ですからね",
-   "en": "Well, that's my job as an[nl][color:6]information broker[color:0], after all."
+   "en": "Well, that's my job as an[nl][color:6]info broker[color:0], after all."
   },
   {
    "id": "D0934",
@@ -7648,7 +7648,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋[color:0]だもの",
-   "en": "[speed:04]I'm an [color:6]information broker[color:0],[nl]after all!"
+   "en": "[speed:04]I'm an [color:6]info broker[color:0],[nl]after all!"
   },
   {
    "id": "D0956",
@@ -7736,7 +7736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…飛び石ってのはあれか[nl][nl][color:6]情報屋[color:0]は石の途中で[nl]落ちたって言ってたが[nl][nl]別に変わったことはなさそうだぞ",
-   "en": "...Those are the stepping stones,[nl]huh.[nl][nl]The [color:6]information broker[color:0] said[nl]someone fell halfway across...[nl][nl]But nothing looks strange here."
+   "en": "...Those are the stepping stones,[nl]huh.[nl][nl]The [color:6]info broker[color:0] said[nl]someone fell halfway across...[nl][nl]But nothing looks strange here."
   },
   {
    "id": "D0967",
@@ -8096,7 +8096,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[color:3]モコナ[color:0][nl][wait:20]どこにも移動してないよ",
-   "en": "But [color:3]Mokona[color:0][nl][wait:20]hasn't moved anywhere at all."
+   "en": "But [color:3]Mokona[color:0][nl][wait:20]didn't jump worlds at all!"
   },
   {
    "id": "D1012",
@@ -8280,7 +8280,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]桜ヶ池[color:0]で起きている事故のことを[nl][color:6]情報屋[color:0]に聞いて、調べていたんです[nl][nl]そしたら池に落ちてしまって[nl][wait:20]それで…",
-   "en": "We asked the [color:6]information broker[color:0][nl]about the accidents at [color:6]Sakura Pond[color:0][nl][nl]and were investigating them.[nl][nl]Then someone fell into the pond,[nl][wait:20]and so..."
+   "en": "We asked the [color:6]info broker[color:0][nl]about the accidents at [color:6]Sakura Pond[color:0][nl][nl]and were investigating them.[nl][nl]Then he fell into the pond,[nl][wait:20]and so..."
   },
   {
    "id": "D1035",
@@ -8360,7 +8360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…つか[nl][nl][speed:03]なんでもっと早く言わねぇんだよ！",
-   "en": "...I mean,[nl][nl][speed:03]why didn't you say so sooner?!"
+   "en": "...Hold on,[nl][nl][speed:03]why didn't you say so sooner?!"
   },
   {
    "id": "D1045",
@@ -8608,7 +8608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あれか、[wait:20][fx8]じゃねーだろ！[fx8]",
-   "en": "That thing,[wait:20][fx8] don't give me that![fx8]"
+   "en": "Don't \"oh, that thing\"[wait:20][fx8] me![fx8]"
   },
   {
    "id": "D1076",
@@ -8632,7 +8632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの時、[color:3]小狼くん[color:0]と[color:3]モコナ[color:0]は[nl]桜の花の話をしてたんだよねー",
-   "en": "Back then, [color:3]Syaoran-kun[color:0] and[color:3] Mokona[color:0][nl]talked about cherry blossoms~"
+   "en": "Back then, [color:3]Syaoran-kun[color:0] and[color:3] Mokona[color:0][nl]were talking about sakura flowers~"
   },
   {
    "id": "D1079",
@@ -8704,7 +8704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋[color:0]から[color:6]桜ヶ池[color:0]で[nl]事故が多発していると聞いて[nl][nl]行ってみたんです",
-   "en": "[speed:04]The [color:6]information broker[color:0] told us[nl]of many accidents at [color:6]Sakura Pond[color:0],[nl][nl]so we went to look."
+   "en": "[speed:04]The [color:6]info broker[color:0] told us[nl]of many accidents at [color:6]Sakura Pond[color:0],[nl][nl]so we went to look."
   },
   {
    "id": "D1088",

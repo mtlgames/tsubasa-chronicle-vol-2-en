@@ -64,7 +64,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あと一つ[nl][color:6]情報屋[color:0]から聞いたんですが…",
-   "en": "One more thing[nl][nl]we heard from the [color:6]information[nl]broker[color:0]..."
+   "en": "One more thing[nl][nl]we heard from the [color:6]info broker[color:0]..."
   },
   {
    "id": "D1108",
@@ -408,7 +408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx4]　　　　　　　裏通り[fx4][auto:45]",
-   "en": "[fx4]       Back Alley[fx4][auto:45]"
+   "en": "[fx4]      Back Streets[fx4][auto:45]"
   },
   {
    "id": "D1151",
@@ -432,7 +432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:3]白まんじゅう[color:0]みてぇなこと[nl]言ってねえで、[wait:10]だまって歩け",
-   "en": "[speed:03]Stop talking like a[nl][color:3]white steamed bun[color:0],[wait:10] and walk!"
+   "en": "[speed:03]Quit talking like [color:3]White Bun[color:0][nl][wait:10]and shut up and walk."
   },
   {
    "id": "D1154",
@@ -536,7 +536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの[color:6]情報屋[color:0]が言ってたのは[nl][wait:10]こういうことか",
-   "en": "So that's what the [color:6]information[nl]broker[color:0] meant,[wait:10] huh."
+   "en": "So that's what the [color:6]info[nl]broker[color:0] meant,[wait:10] huh."
   },
   {
    "id": "D1167",
@@ -584,7 +584,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:02]まだてめぇの[nl]いい加減な呼び名のほうがマシだ！",
-   "en": "[speed:02]Still, your half-baked[nl]nickname is better than that!"
+   "en": "[speed:02]Even your half-baked[nl]nicknames are better than that!"
   },
   {
    "id": "D1173",
@@ -744,7 +744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺ァ、[wait:10]倒そうとして[nl]向かってくるやつは[wait:20]やる[nl][nl]生涯、[wait:10]守ると決めたものを[nl]奪おうとするやつも[wait:20]やる[nl][nl]今までどれほど倒してきたかも[nl]覚えてねぇからな[nl][nl]キレイ事なんざ言う気もねぇ",
-   "en": "Me, [wait:10]anyone who comes at me[nl]to take me down,[wait:20] I'll take down.[nl][nl]And [wait:10]anyone who tries to steal[nl]what I've sworn to protect...[wait:20][nl][nl]I'll take them down too.[nl][nl]And I don't even remember how[nl]many I've taken down so far.[nl][nl]I don't intend to spout pretty[nl]words either."
+   "en": "Me, [wait:10]anyone who comes at me[nl]to kill me,[wait:20] I put down.[nl][nl]Anyone [wait:10]who tries to steal what[nl]I've sworn to protect...[wait:20] same.[nl][nl]I've cut down too many to even[nl]remember.[nl][nl]I'm not gonna dress it up[nl]with pretty ideals."
   },
   {
    "id": "D1193",
@@ -1112,7 +1112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "俺の攻撃を次々よくかわせるな[nl][nl]けど",
-   "en": "You sure dodge my attacks one[nl]after another...[nl][nl]However--"
+   "en": "You sure dodge my attacks one[nl]after another...[nl][nl]But--"
   },
   {
    "id": "D1239",
@@ -1424,7 +1424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]よろしくな[nl][wait:20][color:3]ちっこいわんこ[color:0]",
-   "en": "[speed:03]Take care,[nl][wait:20][color:3]Little Puppy[color:0]."
+   "en": "[speed:03]Nice to meet ya,[nl][wait:20][color:3]Little Puppy[color:0]."
   },
   {
    "id": "D1278",
@@ -2568,7 +2568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[wait:10]きっとできるはずだよ[nl][wait:20][color:3]小狼くん[color:0]は[nl][nl]自分から「生きる」人だから……",
-   "en": "But [wait:10]I'm sure you can do it,[nl][wait:20][color:3]Syaoran-kun[color:0].[nl][nl]Because you're someone who[nl]'lives' on your own will..."
+   "en": "But [wait:10]I'm sure you can do it,[nl][wait:20][color:3]Syaoran-kun[color:0].[nl][nl]Because you're someone who[nl]chooses to \"live\"..."
   },
   {
    "id": "D1421",
@@ -2792,7 +2792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]情報屋[color:0]で聞いてみようと思っています[nl]それと、[wait:10]また変わった事件が[nl]ないかどうかも",
-   "en": "I plan to ask the [color:6]information[nl]broker[color:0] about it.[nl][nl]Also, [wait:10]whether any strange[nl]incidents happened again."
+   "en": "I plan to ask the [color:6]info broker[color:0][nl]about it.[nl][nl]Also, [wait:10]whether any strange[nl]incidents happened again."
   },
   {
    "id": "D1449",
@@ -2992,7 +2992,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]情報屋[color:0]だな[nl][wait:20]行くぞ",
-   "en": "[color:6]The information broker[color:0], huh.[nl][wait:20]Let's go."
+   "en": "[color:6]The info broker[color:0], huh.[nl][wait:20]Let's go."
   },
   {
    "id": "D1474",
@@ -3160,7 +3160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ここに行って、[wait:10][color:6]情報屋[color:0]の[color:3]絵里衣[color:0]に[nl]紹介されたって言えば[nl][nl]目撃者に会わせてくれるわ",
-   "en": "Go here and say you were[wait:10] sent[nl]by the [color:6]information broker[color:0],[nl][nl][color:3]Erii[color:0], and they'll let you[nl]meet the witness."
+   "en": "Go here and say you were[wait:10] sent[nl]by the [color:6]info broker[color:0],[nl][nl][color:3]Erii[color:0], and they'll let you[nl]meet the witness."
   },
   {
    "id": "D1495",
@@ -3208,7 +3208,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、[wait:10]情報料千園いただくわ",
-   "en": "Well then, [wait:10]that'll be 1,000 yen[nl]for the information."
+   "en": "Well then, [wait:10]that'll be 1,000 en[nl]for the information."
   },
   {
    "id": "D1501",
@@ -4016,7 +4016,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "たとえば己自身……",
-   "en": "For example, yourself..."
+   "en": "Like yourself..."
   },
   {
    "id": "D1602",
@@ -4032,7 +4032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "たとえば守るべきもの……",
-   "en": "For example, those you[nl]should protect..."
+   "en": "Like the ones you're[nl]meant to protect..."
   },
   {
    "id": "D1604",
@@ -4176,7 +4176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "たしかにお前は[nl][wait:10]右の反応が遅れがちだ[nl][nl]だが反面[nl][wait:10]気配だけを察知して動くせいで[nl][nl]時々だが左よりも速く反応できる[nl][wait:20]しかし左は視覚に頼りすぎている",
-   "en": "Sure, [wait:10]your right side tends[nl]to react late.[nl][nl]Thing is, since you move on[nl]instinct alone,[wait:10][nl][nl]sometimes it's faster than[nl]your left.[nl][nl][wait:20]Your left relies on your eyes[nl]too much."
+   "en": "Sure, [wait:10]your right side tends[nl]to react late.[nl][nl]Thing is, since you move by[nl]sensing presences alone,[wait:10][nl][nl]sometimes it's faster than[nl]your left.[nl][nl][wait:20]Your left relies on your eyes[nl]too much."
   },
   {
    "id": "D1622",
@@ -4360,7 +4360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]裏通り[color:0]のお店で見かけてねぇ[nl][wait:10]ふんぱつして買っちゃったんだー",
-   "en": "[speed:04]I saw it at a shop in the[color:6] back[nl]alley[color:0],[wait:10] and splurged on it~"
+   "en": "[speed:04]I saw it at a shop in the[color:6] Back[nl]Streets[color:0],[wait:10] and splurged on it~"
   },
   {
    "id": "D1645",
@@ -5064,7 +5064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼[color:0]、[wait:10]いっぱいケガしてる！",
-   "en": "[color:3]Syaoran[color:0], [wait:10]you're covered in cuts!"
+   "en": "[color:3]Syaoran[color:0], [wait:10]you're all banged up!"
   },
   {
    "id": "D1733",
@@ -5328,7 +5328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]情報屋[color:0]も詳しくわかってねぇらしいが会ったやつがいるんだとよ",
-   "en": "The [color:6]information broker[color:0] doesn't[nl]know much, but someone met it."
+   "en": "The [color:6]info broker[color:0] doesn't[nl]know much, but someone met it."
   },
   {
    "id": "D1766",
@@ -5352,7 +5352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]情報屋[color:0]に紹介されたっていや[nl]紹介してくれるそうだ",
-   "en": "If you mention the [color:6]information[nl]broker[color:0], they'll introduce you."
+   "en": "If you mention the [color:6]info broker[color:0],[nl]they'll introduce you."
   },
   {
    "id": "D1769",
@@ -6616,7 +6616,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃあ、[color:6]白詰草[color:0]へ行こー",
-   "en": "Then let's go to [color:6]White Clover[color:0]~"
+   "en": "Then let's go to [color:6]Clover[color:0]~"
   },
   {
    "id": "D1927",
@@ -6680,7 +6680,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋[color:0]の[color:3]絵里衣さん[color:0]の紹介で[nl]来たんですけどー",
-   "en": "[speed:04]We were sent here by the[nl][color:6]informant[color:0], [color:3]Erii-san[color:0]~"
+   "en": "[speed:04]We were sent here by the[nl][color:6]info broker[color:0], [color:3]Erii-san[color:0]~"
   },
   {
    "id": "D1935",
@@ -6880,7 +6880,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なんてこと言ったら[nl][wait:10]このあいだみたいに[nl][nl]また嫌われちゃうねぇ",
-   "en": "If I say stuff like that,[nl][wait:10]just like the other day,[nl][nl]I'd get hated again, huh."
+   "en": "If I say stuff like that,[nl][wait:10]you'll hate me all over again,[nl][nl]just like the other day~"
   },
   {
    "id": "D1960",
@@ -7952,7 +7952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]めきょっ！[fx8]",
-   "en": "[speed:03][fx8]Mekyo![fx8]"
+   "en": "[speed:03][fx8]Bweep![fx8]"
   },
   {
    "id": "D2094",
@@ -8000,7 +8000,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05][color:3]ちっこいにゃんこさん[color:0]？",
-   "en": "[speed:05][color:3]Tiny Kitty-san[color:0]?"
+   "en": "[speed:05][color:3]Little Kitty-san[color:0]?"
   },
   {
    "id": "D2100",
@@ -8040,7 +8040,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]待ってってば！[nl][wait:20][color:3]ちっこいにゃんこさ〜ん[color:0][fx8]",
-   "en": "[speed:03][fx8]Wait for me![nl][wait:20][color:3]Tiny Kitty-saaan[color:0]![fx8]"
+   "en": "[speed:03][fx8]Wait for me![nl][wait:20][color:3]Little Kitty-saaan[color:0]![fx8]"
   },
   {
    "id": "D2105",
@@ -8128,7 +8128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:3]ちっこいわんこ[color:0]に広場の桜を[nl]見せてやろうと思ったんだ",
-   "en": "[speed:04]I thought I'd show [color:3]Tiny Puppy[color:0][nl]the cherry tree in the plaza."
+   "en": "[speed:04]I thought I'd show [color:3]Little Puppy[color:0][nl]the cherry tree in the plaza."
   },
   {
    "id": "D2116",
@@ -8496,7 +8496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]モコナ[color:0]ね[nl][nl][wait:10][fx8]めきょ！[fx8][nl][wait:20]ってなる夢見たの！",
-   "en": "[color:3]Mokona[color:0] had a dream[nl][nl][wait:10][fx8]Mekyo![fx8][nl][wait:20]like that!"
+   "en": "[color:3]Mokona[color:0] dreamed it went[nl][nl][wait:10][fx8]Bweep![fx8][nl][wait:20]just like that!"
   },
   {
    "id": "D2162",
@@ -8520,7 +8520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]みなさん、大変です！[nl][wait:20][color:3]ちっこいにゃんこさん[color:0]が！",
-   "en": "[speed:03]Everyone, it's terrible![nl][wait:20][color:3]Tiny Kitty-san[color:0] is...!"
+   "en": "[speed:03]Everyone, it's terrible![nl][wait:20][color:3]Little Kitty-san[color:0] is...!"
   },
   {
    "id": "D2165",
@@ -8552,7 +8552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "私が遊びにきたら[nl][nl][color:3]ちっこいにゃんこさん[color:0]が[nl]出て行くのを見つけて[nl][nl]なんだか、[wait:10]いつもとちがうから[nl]心配で後を追ったんです[nl][nl]そしたら、[color:3]ちっこいわんこさん[color:0]と[nl][color:3]龍王[color:0]がいて…",
-   "en": "When I came to visit,[nl][nl]I saw [color:3]Tiny Kitty-san[color:0] heading[nl]out,[nl][nl]and something seemed off,[wait:10] so I[nl]followed her out of worry.[nl][nl]Then I found [color:3]Tiny Puppy-san[color:0] and[nl][color:3]Ryuoh[color:0] there..."
+   "en": "When I came to visit,[nl][nl]I saw [color:3]Little Kitty-san[color:0] heading[nl]out,[nl][nl]and something seemed off,[wait:10] so I[nl]followed her out of worry.[nl][nl]Then I found [color:3]Little Puppy-san[color:0] and[nl][color:3]Ryuoh[color:0] there..."
   },
   {
    "id": "D2169",
@@ -8568,7 +8568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][nl]広場の桜を見に行く[nl]途中だったみたいです[nl][nl]それで、[wait:10]二人に会った時[nl][wait:10]広場の近くに[color:1]鬼児[color:0]が出て[nl][nl]二人は[color:1]鬼児[color:0]のところへ行きました[nl][nl]私は[color:3]ちっこいわんこさん[color:0]に[nl][color:3]ちっこいにゃんこさん[color:0]を[nl][nl]頼むって言われて…",
-   "en": "Yes.[nl][nl]They were on their way to see[nl]the cherry blossoms in the plaza.[nl][nl]Then, [wait:10]when I met them,[nl][wait:10]an [color:1]Oni[color:0] appeared near the plaza,[nl][nl]and the two went after the [color:1]Oni[color:0].[nl][nl]Then [color:3]Tiny Puppy-san[color:0] asked me[nl]to look after [color:3]Tiny Kitty-san[color:0],[nl][nl]that's what he told me..."
+   "en": "Yes.[nl][nl]They were on their way to see[nl]the cherry blossoms in the plaza.[nl][nl]Then, [wait:10]when I met them,[nl][wait:10]an [color:1]Oni[color:0] appeared near the plaza,[nl][nl]and the two went after the [color:1]Oni[color:0].[nl][nl]Then [color:3]Little Puppy-san[color:0] asked me[nl]to look after [color:3]Little Kitty-san[color:0],[nl][nl]that's what he told me..."
   },
   {
    "id": "D2171",
@@ -8592,7 +8592,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "オレたちも捜しに[nl]行こうとしてたんだ[nl][nl][color:3]ちっこいにゃんこちゃん[color:0]のこと[nl]ホント連れてきてくれてありがとね",
-   "en": "We were just about to go[nl]looking for her ourselves.[nl][nl]Really, thank you for bringing[nl][color:3]Tiny Kitty-chan[color:0] here safely~"
+   "en": "We were just about to go[nl]looking for her ourselves.[nl][nl]Really, thank you for bringing[nl][color:3]Little Kitty-chan[color:0] here safely~"
   },
   {
    "id": "D2174",
@@ -8624,7 +8624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8][color:3]ちっこいにゃんこさん[color:0]！[fx8]",
-   "en": "[speed:03][fx8][color:3]Tiny Kitty-san[color:0]![fx8]"
+   "en": "[speed:03][fx8][color:3]Little Kitty-san[color:0]![fx8]"
   },
   {
    "id": "D2178",
@@ -8712,7 +8712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]新種の鬼児[color:0]に……[wait:20]会った……！",
-   "en": "The [color:1]new Oni[color:0]...[wait:20] I met it...!"
+   "en": "We ran into...[wait:20][nl]the [color:1]new Oni[color:0]...!!"
   },
   {
    "id": "D2189",
@@ -8728,7 +8728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]いや、[wait:10]すごい数の[color:1]鬼児[color:0]を従えてて[nl][wait:10]そのまま逃げてきた[nl][nl]けど、[wait:10]戦わなくてもわかる……",
-   "en": "[speed:04]No, [wait:10]it had so many [color:1]Oni[color:0] with it[nl][wait:10]that I just ran.[nl][nl][wait:10]Even without fighting, I know..."
+   "en": "[speed:04]No, [wait:10]it had so many [color:1]Oni[color:0] with it[nl][wait:10]that we just ran.[nl][nl]But [wait:10]even without fighting,[nl]I know..."
   },
   {
    "id": "D2191",

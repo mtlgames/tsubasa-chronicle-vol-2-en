@@ -144,7 +144,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "どうしちゃったのかしら？[nl][wait:20][color:3]ちっこいわんこさん[color:0]",
-   "en": "What's wrong with him, I wonder?[nl][wait:20][color:3]Tiny Puppy-san[color:0]."
+   "en": "What's wrong with him, I wonder?[nl][wait:20][color:3]Little Puppy-san[color:0]."
   },
   {
    "id": "D2218",
@@ -1184,7 +1184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]情報屋[color:0]に行って[nl]他に事件がないか聞いてきます",
-   "en": "I'll go to the [color:6]informant[color:0] and ask[nl]if there are other incidents."
+   "en": "I'll go to the [color:6]info broker[color:0] and ask[nl]if there are other incidents."
   },
   {
    "id": "D2348",
@@ -1368,7 +1368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いつか少しでも[nl][wait:10]辛いことを分けてもらえるように…",
-   "en": "So someday, even a little,[nl][wait:10]I can share in your pain..."
+   "en": "So someday, even a little,[nl][wait:10]I can share in their pain..."
   },
   {
    "id": "D2371",
@@ -2120,7 +2120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でしたら、[color:6]情報屋[color:0]に…",
-   "en": "Then you should ask[nl]the [color:6]informant[color:0]..."
+   "en": "Then you should ask[nl]the [color:6]info broker[color:0]..."
   },
   {
    "id": "D2465",
@@ -2176,7 +2176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "紹介された[color:6]情報屋[color:0]だって言ってたぞ[nl][wait:20]たしかに新種が現れたってな",
-   "en": "The [color:6]informant[color:0] we were sent to[nl][wait:20]did say a new type showed up."
+   "en": "The [color:6]info broker[color:0] we were sent to[nl][wait:20]did say a new type showed up."
   },
   {
    "id": "D2472",
@@ -3800,7 +3800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]めきょっ！[fx8]",
-   "en": "[fx8]Crack![fx8]"
+   "en": "[fx8]Bweep![fx8]"
   },
   {
    "id": "D2675",
@@ -3896,7 +3896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]きゃ―――ッ！！[fx8][auto:60]",
-   "en": "[speed:03][fx8]Kyaaaah!![fx8][auto:60]"
+   "en": "[speed:03][fx8]Aaaah!![fx8][auto:60]"
   },
   {
    "id": "D2687",
@@ -5520,7 +5520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]あいつがあそこにいて[nl][wait:10]小僧がもどってない……[nl][nl]後は俺の勝手だ",
-   "en": "[speed:05]That guy is there,[nl][wait:10]and the kid hasn't come back...[nl][nl]The rest is my own business."
+   "en": "[speed:05]That guy is there,[nl][wait:10]and the kid hasn't come back...[nl][nl]So now I'll do as I please."
   },
   {
    "id": "D2890",
@@ -5568,7 +5568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:1]干渉者[color:0]がどんな方法で[nl]仮想現実を実体化させているのか[nl][nl]早くそれを突き止めないと[nl][wait:10]このパークだけでなく[nl][nl][color:6]エドニス国[color:0]全体が危険です",
-   "en": "[speed:04]If we don't quickly figure out[nl]how the [color:1]Interferer[color:0] is making[nl][nl]virtual reality real,[nl][wait:10]not just this park, but all of[nl][nl][color:6]Edonis Country[color:0] is in danger."
+   "en": "[speed:04]If we don't quickly figure out[nl]how the [color:1]Interloper[color:0] is making[nl][nl]virtual reality real,[nl][wait:10]not just this park, but all of[nl][nl][color:6]Edonis Country[color:0] is in danger."
   },
   {
    "id": "D2896",
@@ -5760,7 +5760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8][color:3]ちっこいわんこ[color:0]！[fx8]",
-   "en": "[fx8][color:3]Little doggy[color:0]![fx8]"
+   "en": "[fx8][color:3]Little Puppy[color:0]![fx8]"
   },
   {
    "id": "D2920",
@@ -5784,7 +5784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8][color:3]ちっこいにゃんこさん[color:0]！[fx8]",
-   "en": "[speed:03][fx8][color:3]Little kitty[color:0]![fx8]"
+   "en": "[speed:03][fx8][color:3]Little Kitty-san[color:0]![fx8]"
   },
   {
    "id": "D2923",
@@ -5872,7 +5872,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児[color:0]を消去するためには[nl][wait:10][color:1]干渉者[color:0]の持つ力を止めねばなりません",
-   "en": "To erase the [color:1]Oni[color:0],[nl][nl][wait:10]we must stop the power of the[nl][color:1]Interferer[color:0]."
+   "en": "To erase the [color:1]Oni[color:0],[nl][nl][wait:10]we must stop the power of the[nl][color:1]Interloper[color:0]."
   },
   {
    "id": "D2934",
@@ -5976,7 +5976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "みなさん……[nl][wait:20]ありがとうございます",
-   "en": "Everyone...[nl][wait:20]Thank you so much."
+   "en": "Everyone...[nl][wait:20]You have my gratitude."
   },
   {
    "id": "D2947",
@@ -6000,7 +6000,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "敬語",
-   "en": "Your polite speech."
+   "en": "Drop the formal talk."
   },
   {
    "id": "D2950",
@@ -6312,7 +6312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:3]わんこ[color:0]が手に入れようとしてるのってアレか…！",
-   "en": "[speed:03]Is that what [color:3]doggy[color:0] is after...!?"
+   "en": "[speed:03]Is that what [color:3]Doggy[color:0] is after...!?"
   },
   {
    "id": "D2989",
@@ -6608,7 +6608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]待ってろ、[color:3]わんこ[color:0]！",
-   "en": "[speed:03]Wait for me,[color:3] doggy[color:0]!"
+   "en": "[speed:03]Wait for me,[color:3] Doggy[color:0]!"
   },
   {
    "id": "D3026",
@@ -7768,7 +7768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "炎の剣、[wait:10]振り下ろして来い",
-   "en": "Flame sword,[wait:10] bring it down!"
+   "en": "That flame sword--[wait:10]bring it down!"
   },
   {
    "id": "D3171",
@@ -7824,7 +7824,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]わんこさん[color:0]…",
-   "en": "[color:3]Doggy[color:0]..."
+   "en": "[color:3]Doggy-san[color:0]..."
   },
   {
    "id": "D3178",
@@ -8056,7 +8056,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "私と[color:3]にゃんこさん[color:0]が[nl]お友だちになったことも",
-   "en": "That [color:3]kitty[color:0] and I became[nl]friends,"
+   "en": "That [color:3]Kitty-san[color:0] and I became[nl]friends,"
   },
   {
    "id": "D3207",
@@ -8072,7 +8072,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]俺と[color:3]わんこ[color:0]の約束も",
-   "en": "[speed:05]And my promise with [color:3]doggy[color:0]."
+   "en": "[speed:05]And my promise with [color:3]Doggy[color:0]."
   },
   {
    "id": "D3209",
@@ -8168,7 +8168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:080][speed:03][color:3]ちっこいにゃんこさん[color:0]！",
-   "en": "[close:080][speed:03][color:3]Little kitty[color:0]!"
+   "en": "[close:080][speed:03][color:3]Little Kitty-san[color:0]!"
   },
   {
    "id": "D3221",
@@ -8776,7 +8776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋さん[color:0]に行かなくていいの？",
-   "en": "[speed:04]Don't we need to visit the[nl][color:6]info broker[color:0]?"
+   "en": "[speed:04]Don't we need to visit the[nl][color:6]info broker-san[color:0]?"
   },
   {
    "id": "D3297",
