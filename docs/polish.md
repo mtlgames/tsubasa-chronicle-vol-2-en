@@ -1,0 +1,99 @@
+# Polish pass
+
+Minor review findings, deferred to one polish pass (translation.md). Tick each [x] when fixed or 'waived: reason'.
+
+- [ ] D0005 - Uses single quotes `'...'` instead of double quotes `"..."` for JP `「」` per glossary punctuation map; "told Sakura-chan about it" also slightly shifts the antecedent to "unsolved mysteries". Suggest: `[color:3]Princess Emeraude[color:0] told[nl][color:3]Sakura-chan[color:0],[nl][nl]"Someone is always watching."[nl][nl]What could that[nl][wait:20]mean, I wonder~`
+- [ ] D0008 - Clunky calque ("the watcher and the teller"). Suggest: `Ain't it the same guy?[nl][wait:20]The one watching and tipping him off.`
+- [ ] D0011 - Uses single quotes `'...'` instead of double quotes `"..."` for JP `「」`. Suggest: `"Someone" is...`
+- [ ] D0015 - "is rather fun" is too casual for Fei Wong's weighty, menacing register. Suggest: `[speed:05]How much I can interfere is[nl]limited. It's frustrating, yet[nl][nl]to think it's all for the power[nl]I'll gain has its pleasures.`
+- [ ] D0041 - Literal calque of `覚えてろよ` ("Remember this--!"). Suggest: `[speed:03][fx8]You--![fx8][nl][nl][fx8][fx1:00]You'll pay for this--![fx1:00][fx8]`
+- [ ] D0045 - Missing space after `?` before `[wait:20][color:3]Fai[color:0]` and missing terminal punctuation (similar missing spaces beside inline `[wait:..]` in `D0027`, `D0028`, `D0040`, `D0067`, `D0398`). Suggest: `What will you do now,[wait:20] [color:3]Fai[color:0]?`
+- [ ] D0069 - "Go on, then." repeats "then" immediately after `D0068` ("Well then."). Suggest: `Go now.`
+- [ ] D0071 - "We arrived~!" is slightly stiff for Mokona. Suggest: `[speed:04][fx8]We're here~![fx8]`
+- [ ] D0096 - Mid-sentence exclamation mark (`[fx8]Touch![fx8] the Confirm button.`) reads awkwardly. Suggest: `just [fx8]touch[fx8] the Confirm button!`
+- [ ] D0121 - Unnatural definite article `the City Hall` (repeats in `D0271`, `D0350`, `D0369`, `D0436`). Suggest: `[speed:03][fx8]Oh, that won't do![fx8][nl][wait:20][fx8]I must take you to[nl][color:6]City Hall[color:0]![fx8]`
+- [ ] D0139 - Fai is trying to write their names, so "can't read" narrows `字わかんない` unnecessarily. Suggest: `Ahaha.[nl][wait:10]I,[wait:10] I don't know this[nl]country's letters at all~`
+- [ ] D0158 - "Don't call me like a dog!" is slightly clunky. Suggest: `[speed:03][fx8]Don't call me like I'm a dog![fx8]`
+- [ ] D0301 - Uncontracted "does not" sounds slightly formal for Mokona. Suggest: `"Ability Focus" doesn't raise[nl]attack or defense much, but[nl][nl]it can use powerful[nl][color:4]Special Abilities[color:0]!`
+- [ ] D0359 - Romaji scream `Kyaa~` instead of a natural English equivalent. Suggest: `[fx8]Eeek~[fx8][auto:20]`
+- [ ] D0369 - Ending a declarative statement with `?` makes the deadpan clerk sound unsure. Suggest: `Naturally, [color:6]City Hall[color:0] tracks[nl]the [color:1]Oni[color:0]'s movements.`
+- [ ] D0380 - "Is that more... than other jobs...?" reads awkwardly when trailing off into `D0381`. Suggest: `Compared to other jobs, is it...`
+- [ ] D0384 - Casual `info` clashes with the clerk's formal register (also in `D0407`), and `Oni Hunters` as a singular job title reads slightly awkwardly. Suggest: `Then [color:1]Oni Hunter[color:0] would be[nl]a perfect fit.[nl][nl]You can hear underworld[nl]information from fellow hunters,[nl][nl]and some places only[nl][color:1]Oni Hunters[color:0] may enter.[nl][nl]However,[wait:30] it is very dangerous.`
+- [ ] D0395 - Replying to Syaoran's "Thank you" (`D0394`); "That's okay~" sounds like a response to an apology. Suggest: `You're welcome~`
+- [ ] D0408 - Punctuation typo `!,` (`[fx16]Yay![fx16],[wait:20]`). Suggest: `[fx16]Whoa~[fx16][wait:20] Perfect~`
+- [ ] D0440 - Spelling typo `Bye-beee~`. Suggest: `Bye-byeee~`
+- [ ] D0452 - `[wait:20]` is placed awkwardly mid-phrase (`wear it[wait:20] at all~`) instead of between the two clauses; "interesting" fits `おもしろい` better than "funny". Suggest: `[color:3]Kuro-run[color:0]'s outfit is[wait:10] pretty[nl]interesting~[wait:20] I have no idea[nl]how to wear it at all~`
+- [ ] D0453 - Reversed demonstrative: Kurogane is referring to the hakama he is wearing (`こりゃ` = "This is"), not someone else's ("That's"). Suggest: `This is a hakama.`
+- [ ] D0466 - `As expected` is a JP calque and `waitresses` is plural while Fai is admiring Sakura alone. Suggest: `Just as I thought, [wait:10]a cafe[nl]needs a waitress, huh~`
+- [ ] D0478 - Slightly stiff for Kurogane, and `bring` doesn't fit an item sent through Mokona. Suggest: `Like that witch'd ever[nl]send a treat for free.`
+- [ ] D0501 - `medicine fee` reads slightly calqued (like `treatment fees` in `D0502`). Suggest: `But what the medicine cost...`
+- [ ] D0502 - `treatment fees` is stiff compared to `medical bills`. Suggest: `This isn't about medical bills.[nl]I'm worried about my son's injury.`
+- [ ] D0515 - `it doesn't work out` feels flat for young Syaoran's frustration. Suggest: `Earlier, [wait:10]Father[color:0] worried about me[nl]and I said "I'm sorry,"[nl][nl]and he looked troubled.[nl][nl][speed:05]I don't want to trouble him...[nl][wait:30]...I just can't get it right.`
+- [ ] D0544 - Repeats `And` right after `D0543` (`And?`), and `my and the kid's job` is clunky. Suggest: `[speed:03]Why the hell are you here?[nl][nl]Hunting [color:1]Oni[color:0] is a job[nl][wait:10]for me and the kid.`
+- [ ] D0545 - Drops `なにより` ("most of all") and Fai's playful `~`. Suggest: `[speed:04]The shop's right nearby, and[nl][wait:10]most of all I wanted to see[nl][nl][color:3]Kuro-sama[color:0] in action~`
+- [ ] D0614 - Continuing `D0613` (`How dare you...`), `You gave me a weird name!` breaks the sentence and softens Kurogane's anger. Suggest: `[speed:03][fx8]...stick me with a stupid[nl]name like that![fx8]`
+- [ ] D0645 - `Kyaa~!` is romaji rather than a natural English exclamation (`docs/style-reference.md`). Suggest: `[fx8]Eek~![fx8]`
+- [ ] D0651 - `With pleasure!!` is too formal for upbeat 14-year-old Yuzuriha. Suggest: `[fx8]I'd love to!![fx8]`
+- [ ] D0658 - Reads neutral rather than childish Mokona voice. Suggest: `Whipped cream makes it[nl][wait:10]even yummier!`
+- [ ] D0665 - Final sentence starts with `While` as a fragment, and `stage-one Ho`/`stage-five Ho` flips the `Ha stage five` order used in `D0666`–`D0668` and `D0931`. Suggest: `[color:1]Oni[color:0] strength ranks from[nl]the top: class I is the strongest.[nl][nl]Then Ro, Ha, Ni, Ho, He, To,[nl]getting weaker in that order.[nl][nl]Each class is split into five more[nl]stages...[nl][nl]For example, a Ho stage one is[nl][wait:10]the strongest [color:1]Oni[color:0] in Ho,[nl][nl]and [wait:10]a Ho stage five is the[nl]weakest [color:1]Oni[color:0] in Ho.`
+- [ ] D0674 - `a bit much to ask for something back` sounds overly apologetic for Fai's light tease. Suggest: `It's on the house today~[nl][nl][wait:20]Though if it's not too cheeky[nl]to ask a favor in return...`
+- [ ] D0675 - `hear more from you` sounds like a pen pal rather than asking them to share local info. Suggest: `Please come again and[nl]tell us more about this place~`
+- [ ] D0768 - `You're not doing nothing.` is clunky double-negative phrasing. Suggest: `It's not like you can't do[nl]anything.[nl][nl][wait:30]Just smile for him![nl][nl]Your smile, [color:3]Sakura-chan[color:0],[nl][wait:10]is [color:3]Syaoran-kun[color:0]'s treat!`
+- [ ] D0812 - Blunts Kurogane's sarcastic callback to the clerk's `D0806` offer. Suggest: `[speed:04]Didn't you just say to come[nl]here if we had questions?!`
+- [ ] D0855 - `buy them as often as you can` sounds compulsive; JP advises shopping regularly. Suggest: `First, to make sweets you[nl]need ingredients.[nl][nl]Ingredients are sold at the [color:6]shop[color:0],[nl]so drop by regularly to stock up.`
+- [ ] D0889 - `Have a safe trip~` sounds too grand for walking to another district in town. Suggest: `Okay~[nl][wait:20]See you later~`
+- [ ] D0917 - Added `!` and `known as` make cool, composed Erii sound overly dramatic. Suggest: `[speed:04]I'm [color:3]Erii[color:0], the [color:6]information broker[color:0].`
+- [ ] D0943 - Omits `それっきり…` ("and never come back / that's the last anyone sees of them"). Suggest: `There are stepping stones in[nl]the pond, you see.[nl][nl]Halfway across, you suddenly[nl]fall in, and that's it...[nl][nl]So hardly anyone crosses[nl]those stones anymore.`
+- [ ] D0956 - Stiff calque `"Yes, I've received it properly."`. Suggest: `Thanks, [wait:10]all paid in full.[nl][nl]Ah, [wait:20]one more thing.[nl][nl]Lately, [wait:10]this country seems[nl]to be unstable,[nl][nl]so it's best to visit [color:6]City Hall[color:0][nl]often, okay?`
+- [ ] D0970 - `", it seems."` is too polite/stiff for Kurogane's gruff voice. Suggest: `...What now?[nl][wait:20]Doesn't look like there's a[nl][color:1]feather[color:0] here.`
+- [ ] D0976 - `"Please go ahead."` misses the protective nuance of `お願いします` here. Suggest: `...Understood.[nl][wait:20]Please be careful.`
+- [ ] D1011 - `"hasn't moved anywhere"` sounds like standing still rather than dimensional travel. Suggest: `But [color:3]Mokona[color:0][nl][wait:20]didn't warp us anywhere!`
+- [ ] D1034 - `"someone fell into the pond"` is oddly vague when Kurogane is right there. Suggest: `We asked the [color:6]information broker[color:0][nl]about the [color:6]Sakura Pond[color:0] accidents[nl]and were investigating them.[nl][nl]Then he fell into the pond,[nl][wait:20]and so...`
+- [ ] D1060 - Spelling typo `bastaard`. Suggest: `[speed:03][fx8]Youuu bastard!!![fx8]`
+- [ ] D1075 - Slightly clunky word order `"That thing, don't give me that!"`. Suggest: `Don't give me[wait:20][fx8] "that thing"![fx8]`
+- [ ] D1078 - Progressive `"were talking"` fits better than `"talked"`, and leading space sits inside `[color:3] Mokona`. Suggest: `Back then, [color:3]Syaoran-kun[color:0] and[nl][color:3]Mokona[color:0] were talking about[nl]cherry blossoms~`
+- [ ] D1081 - Missing stutter hyphen (`Fa,` -> `Fa-`). Suggest: `[color:3]Fa[color:0]-[wait:20][color:3]Fai-san[color:0]...`
+- [ ] D1097 - `[color:6]` wraps `To the ` instead of only `Hanshin Republic`. Suggest: `To the [color:6]Hanshin Republic[color:0]...?`
+- [ ] D1108 - Drops `動向がおかしく` ("acting strange") and ends with awkward `,...`. Suggest: `Lately, [color:1]Oni[color:0] have been acting[nl]strange, [wait:10]showing up away from[nl]their usual spots...`
+- [ ] D1120 - `"Have a good trip~"` is awkward for an errand in town. Suggest: `See you later~`
+- [ ] D1140 - Missing stutter hyphen (`Fa,` -> `Fa-`) and clunky split clause. Suggest: `While [color:3]Fa[color:0]-[wait:10][color:3]Fai-san[color:0] is away,[nl][wait:10]let's work hard at the[nl][wait:10]shop, okay!`
+- [ ] D1153 - Drops `だまって` ("shut up") and `"a white steamed bun"` obscures that Kurogane means Mokona. Suggest: `[speed:03]Stop talking like that[nl][color:3]white steamed bun[color:0],[wait:10] shut up[nl]and walk!`
+- [ ] D1172 - `"Still,"` is a calque of `まだ`; should be `"Even your dumb nicknames..."` (plural matching D1174). Suggest: `[speed:02]Even your half-baked[nl]nicknames are better than that!`
+- [ ] D1186 - `"As expected of"` is a stiff calque for Fai's breezy voice. Suggest: `Way to go, [color:3]Kuro-sama~[color:0]!`
+- [ ] D1192 - Repeats `"take down"` four times and omits `生涯` ("for life"), dulling the punch of his speech. Suggest: `Me, [wait:10]anyone who comes at me[nl]to kill me,[wait:20] I'll cut down.[nl][nl]Anyone [wait:10]who tries to steal what[nl]I've sworn my life to guard...[wait:20][nl][nl]I'll cut them down too.[nl][nl]I've lost count of how many[nl]I've felled so far.[nl][nl]I'm not gonna spout pretty[nl]words either.`
+- [ ] D1223 - `"Fai-san and them"` is too rough/colloquial for Sakura's gentle voice. Suggest: `Ah, [wait:10]now that you mention it...[nl][wait:10][color:3]Fai-san[color:0] and [color:3]Kurogane-san[color:0][nl]are late...`
+- [ ] D1238 - `"However--"` is too formal for Ryuoh's brash register. Suggest: `You sure dodge my attacks one[nl]after another...[nl][nl]But--`
+- [ ] D1281 - Drops `stage` (`Ro four`), inconsistent with `Ro stage four` in D1320/D1329. Suggest: `But [wait:10][color:3]Kusanagi[color:0]'s crew went[nl]above that and beat a Ro[nl]stage four.`
+- [ ] D1296 - `"Is that no good?"` is a literal calque; sounds stiff for Yuzuriha. Suggest: `Can we?`
+- [ ] D1320 - `", huh."` is too casual for Soma's refined polite speech. Suggest: `[speed:03]It's a Ro stage four.`
+- [ ] D1347 - Missing `?` on a direct question (`Where's your weapon!`). Suggest: `[color:1]Oni[color:0] above "Ro" can't[nl]be beaten barehanded![nl][nl]Where's your weapon?!`
+- [ ] D1371 - `"He's still weak..., Syaoran..."` keeps awkward Japanese right-dislocation word order. Suggest: `...You're still weak against[nl]attacks from the right,[wait:30] [color:3]Syaoran[color:0]...`
+- [ ] D1420 - Unidiomatic "on your own will" and single quotes `'lives'` instead of double quotes for `「」`. Suggest: `But [wait:10]I'm sure you can do it,[nl][wait:20][color:3]Syaoran-kun[color:0].[nl][nl]Because you're someone who[nl]chooses to "live" on your own...`
+- [ ] D1430 - "and the others" feels odd for a pair of two (Kurogane and Syaoran); same in D1880 (`ファイたち` for Fai and Kurogane). Suggest: `[speed:04]Where did [color:3]Kuro-pon[color:0] and[nl][wait:10]Syaoran go?`
+- [ ] D1431 - Fai's playful nickname variants (`黒わんこ` here and D1458; `黒わんたー` in D1809) are flattened to plain `Kuro-wan`. Suggest: Consider keeping distinct playful variants (or confirm standardizing all to `Kuro-wan`).
+- [ ] D1437 - "deliver it" sounds overly formal when they just walked out the door. Suggest: `Did you forget to give it to them?`
+- [ ] D1445 - Stiff calque "Go safely, okay~". Suggest: `[speed:04]Be careful out there~`
+- [ ] D1448 - Fragmented calque "Also, whether any strange incidents happened again." Suggest: `I plan to ask the [color:6]information[nl]broker[color:0] about it.[nl][nl]And [wait:10]I'll ask if any other[nl]strange incidents happened.`
+- [ ] D1471 - "Have a good trip~!" is a calque when they are just heading into town (same in D1887). Suggest: `[speed:03]See you later~!`
+- [ ] D1498 - Awkward opener `"Choan" is a shop here.`, plus 4 lines without a `[nl][nl]` break on page 2. Suggest: `There's a shop called [color:6]"Choan"[color:0].[nl][nl]On the map, it's in the[color:6] west[nl]district[color:0].[nl][nl][wait:20]It's an old house, so you[nl]should find it easily.[nl][nl]...Anything else?`
+- [ ] D1509 - Stiff "aren't enough opposition" and "you all" for a pair (only Syaoran and Kurogane are present). Suggest: `These two just aren't any[nl]challenge.[nl][nl]Would you two mind being[nl]my opponents?`
+- [ ] D1513 - `Hoh~` with tilde feels too playful for Kurogane. Suggest: `[fx16]Heh.[fx16][nl][wait:20]Interesting.`
+- [ ] D1514 - Romaji laugh `Fufu`. Suggest: `Hehe, so you're up for it?[nl][nl]Then let's begin.`
+- [ ] D1517 - Stiff calque "What skill, as expected." Suggest: `[speed:04]Ahh, I lost.[nl][wait:20]You really are skilled.`
+- [ ] D1526 - "help me out then" calques `よろしくね` and obscures that she wants another card battle. Suggest: `I'll ask for a rematch sometime,[nl]so be ready.`
+- [ ] D1553 - Missing "else" in "mistook him for someone." Suggest: `Sorry...[nl][wait:10]We mistook him for someone else.`
+- [ ] D1554 - Calque "this Sanyun". Suggest: `Hmm.[nl][nl]Then [wait:10]you may test your[nl]skill against [color:3]Sanyun[color:0] here.`
+- [ ] D1601 - "For example," sounds textbook-like for Kurogane's grave warning (same in D1603). Suggest: `Like yourself...`
+- [ ] D1610 - "Here I go!" sounds odd when Kurogane is throwing stones at Syaoran. Suggest: `Here it comes!`
+- [ ] D1655 - "good girl!" sounds patronizing from Mokona. Suggest: `[color:3]Sakura[color:0], [wait:10]way to go!`
+- [ ] D1657 - `Hmm~` is pondering; tasting delicious food should be `Mmm~`. Suggest: `[fx16]Mmm~[fx16], [wait:30][fx8]delicious![fx8]`
+- [ ] D1667 - "gathering odd things" sounds like physical objects rather than stories. Suggest: `Yes, [wait:10]I'm also collecting[nl]stories about odd events[nl][nl]or mysterious incidents[nl][wait:10]in this country.[nl][nl]Do you know of any?`
+- [ ] D1670 - Dislocated name with period (`Sakura-chan. She's...`) reads like direct address; same comma-dislocation in D1673 and D1741. Suggest: `I see, [wait:10][color:3]Sakura-chan[color:0]'s[nl][wait:10]started doing her part~`
+- [ ] D1689 - "black tea" is a mild calque in a Western-style cafe. Suggest: `Here's your tea.`
+- [ ] D1711 - Calque "Where are you going from now on?". Suggest: `Why are you here?[nl][wait:20]Where are you headed next?`
+- [ ] D1732 - "covered in cuts!" implies blade wounds when Syaoran was hit by thrown stones. Suggest: `[color:3]Syaoran[color:0], [wait:10]you're all bruised up!`
+- [ ] D1734 - "meet Oni" is too casual for `出くわした`. Suggest: `[speed:04]Did you run into [color:1]Oni[color:0][nl]again?`
+- [ ] D1753 - Ambiguous "He opened his eyes" after "Two Oni Hunters", repetitive "they say.", and `[color:1]Oni[nl][nl]Hunter[color:0]` split across a page break. Suggest: `Last night, at the [color:6]Cherry[nl]Blossom Path[color:0],[nl][nl]an [color:1]Oni Hunter[color:0] vanished.[nl][nl]Two [color:1]Oni Hunters[color:0] were walking[nl]the [color:6]Cherry Blossom Path[color:0][nl][nl]when a strong wind blew.[nl][nl]When one opened his eyes,[nl]he was all alone, apparently.`
+- [ ] D1827 - "asked me to tell you" narrows the request to Kurogane, whereas D1853 shows Fai asked both of them. Suggest: `[speed:04][color:3]Fai-san[color:0] asked us to pick up[nl]flour on the way back...`
+- [ ] D1853 - Calque "bring it properly~". Suggest: `Right.[nl][wait:20]All that's left is the flour.[nl][nl]I wonder if [color:3]the puppies[color:0] will[nl]actually remember to buy it~`
+- [ ] D1885 - `二人とも` addresses Sakura and Mokona ("you two") rather than "we're both". Suggest: `Well then, you two, we're off.`

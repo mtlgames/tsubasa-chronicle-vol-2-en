@@ -160,7 +160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:170][fx8]モコナ・モドキ・も・ドッキ[wait:03]ドキ[fx8][nl][wait:30][fx16]ぷう！[fx16]",
-   "en": "[close:170][fx8]Mokona Modoki, mo-dokki[wait:03]dokki![fx8][nl][wait:30][fx16]Pu![fx16]"
+   "en": "[close:170][fx8]Mokona's heart goes thump-[wait:03]thump![fx8][nl][wait:30][fx16]Pu![fx16]"
   },
   {
    "id": "D0020",
@@ -288,7 +288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:1]サクラの羽根[color:0]は絶対取りもどす",
-   "en": "[speed:04]I will get [color:1]Sakura's feather[color:0][nl]back, no matter what."
+   "en": "[speed:04]I will get [color:1]Sakura's feathers[color:0][nl]back, no matter what."
   },
   {
    "id": "D0036",
@@ -344,7 +344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]ぜってー[color:6]ニホン国[color:0]に帰る！[fx8]",
-   "en": "[fx8]I swear I'm getting back[nl]to [color:6]Nihon[color:0]![fx8]"
+   "en": "[fx8]I swear I'm getting back[nl]to [color:6]Nihon Country[color:0]![fx8]"
   },
   {
    "id": "D0043",
@@ -352,7 +352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]眠っちゃったの、[wait:20]王様？",
-   "en": "[speed:04]Did you fall asleep,[wait:20] my King?"
+   "en": "[speed:04]Did the King[wait:20] fall asleep?"
   },
   {
    "id": "D0044",
@@ -488,7 +488,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "その子の飛び散った記憶を[nl]集めるためにいろんな世界に行きたい",
-   "en": "I want to travel many worlds to[nl]gather her scattered memories."
+   "en": "To gather that girl's scattered[nl]memories, you seek many worlds."
   },
   {
    "id": "D0061",
@@ -496,7 +496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この異世界から元の世界に行きたい",
-   "en": "I want to get from this other[nl]world back to my own."
+   "en": "You want to get from this other[nl]world back to your own."
   },
   {
    "id": "D0062",
@@ -504,7 +504,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "元の世界へもどりたくないから[nl]他の世界へ行きたい",
-   "en": "I don't want to go home, so[nl]I want to go to another world."
+   "en": "You don't want to go home, so[nl]you want to go to another world."
   },
   {
    "id": "D0063",
@@ -520,7 +520,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この子は[color:3]モコナ＝モドキ[color:0][nl][wait:20]あなたたちを異世界に導くものよ",
-   "en": "This is [color:3]Mokona[color:0] Modoki.[nl][wait:20]It will guide you to other worlds."
+   "en": "This is [color:3]Mokona Modoki[color:0].[nl][wait:20]It will guide you to other worlds."
   },
   {
    "id": "D0065",
@@ -760,7 +760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "自分の[color:4]カード[color:0]からジャンケンで出す[nl][color:4]カード[color:0]を１枚選んでタッチすると",
-   "en": "Pick one of your [color:4]cards[color:0] as the[nl][color:4]card[color:0] for RPS and touch it, then..."
+   "en": "Pick a [color:4]card[color:0] to play from[nl]your [color:4]cards[color:0] and touch it..."
   },
   {
    "id": "D0095",
@@ -1344,7 +1344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]すぐやる課[color:0]ですから",
-   "en": "We are the [color:3]Do-It-Now Desk[color:0], see?"
+   "en": "We are the [color:3]Do-It-Now[nl]Section[color:0], after all."
   },
   {
    "id": "D0168",
@@ -1608,7 +1608,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "１回のジャンケンで[nl]２枚の[color:4]カード[color:0]を使うことです",
-   "en": "It means using two [color:4]cards[color:0][nl]in a single round of RPS."
+   "en": "It means using two [color:4]cards[color:0] in one[nl]round of rock-paper-scissors."
   },
   {
    "id": "D0201",
@@ -2352,7 +2352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "下の欄に書いてある特別な効果を[nl]発揮する強力な[color:4]カード[color:0]だよ",
-   "en": "it shows the special effect in[nl]the lower field.[nl][nl]They are powerful [color:4]cards[color:0]!"
+   "en": "it triggers the special effect in[nl]the lower field.[nl][nl]They are powerful [color:4]cards[color:0]!"
   },
   {
    "id": "D0294",
@@ -2720,7 +2720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]消えた！[fx8]",
-   "en": "[speed:03][fx8]He's gone![fx8]"
+   "en": "[speed:03][fx8]It vanished![fx8]"
   },
   {
    "id": "D0340",
@@ -2992,7 +2992,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児[color:0]はこの国に現れる敵…[nl][wait:20]倒すべきものです[nl][nl]彼らは主に夜現れますが[nl][wait:10]まれに陽が高いうちにも出現します[nl][nl]強さは月の満ち欠けの[nl]影響を受けます[nl][nl]月が満ちるほど強く[nl][wait:10]新月に近いほど弱まります",
-   "en": "[color:1]Oni[color:0] are enemies that appear[nl]in this country...[wait:20]foes to defeat.[nl][nl]They mainly appear at night,[nl]but[wait:10] rarely in full daylight.[nl][nl]Their strength is affected by[nl]the phases of the moon.[nl][nl]Stronger when the moon is full,[nl][wait:10]weaker near the new moon."
+   "en": "[color:1]Oni[color:0] are enemies that appear[nl]in this country...[wait:20]foes to defeat.[nl][nl]They mainly appear at night, but[nl][wait:10]occasionally even in daylight.[nl][nl]Their strength is affected by[nl]the phases of the moon.[nl][nl]Stronger when the moon is full,[nl][wait:10]weaker near the new moon."
   },
   {
    "id": "D0374",
@@ -3112,7 +3112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]モコナ[color:0]、[wait:10]なっとくー！",
-   "en": "[color:3]Mokona[color:0],[wait:10] understood~!"
+   "en": "[color:3]Mokona[color:0] gets it[wait:10] now~!"
   },
   {
    "id": "D0389",
@@ -3152,7 +3152,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]モコナ[color:0]、[wait:10]応援してる",
-   "en": "[color:3]Mokona[color:0],[wait:10] I'll cheer for you."
+   "en": "[color:3]Mokona[color:0] will[wait:10] cheer for you!"
   },
   {
    "id": "D0394",
@@ -3176,7 +3176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ってなるとー[nl][nl][wait:10][color:3]黒わん[color:0]を外したら[nl]怒っちゃうでしょー",
-   "en": "Then again~[nl][nl][wait:10]if we leave out[nl][color:3]Kuro-wan[color:0], he'll get mad~"
+   "en": "So that means~[nl][nl][wait:10]if we leave out[nl][color:3]Kuro-wan[color:0], he'll get mad~"
   },
   {
    "id": "D0397",
@@ -3360,7 +3360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "桜の形でかわい〜",
-   "en": "It's a cherry blossom shape![nl]So cute~"
+   "en": "It's shaped like a sakura![nl]So cute~"
   },
   {
    "id": "D0420",
@@ -3600,7 +3600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "見てみてー[nl][wait:10][color:3]モコナ[color:0]ね、[wait:10]エプロンなのー",
-   "en": "Look, look~[nl][wait:10][color:3]Mokona[color:0],[wait:10] an apron~"
+   "en": "Look, look~[nl][wait:10][color:3]Mokona[color:0] got[wait:10] an apron~"
   },
   {
    "id": "D0450",
@@ -3960,7 +3960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わたしね、[wait:10][color:3]小狼くん[color:0]に[nl]「ありがとう」って言ってもらうと[nl][nl]とってもうれしいの",
-   "en": "You know, [wait:10]when [color:3]Syaoran-kun[color:0][nl]says \"thank you\" to me,[nl][nl]it makes me so happy."
+   "en": "You know, [wait:10][color:3]Syaoran-kun[color:0], when[nl]you say \"thank you\" to me,[nl][nl]it makes me so happy."
   },
   {
    "id": "D0495",
@@ -4224,7 +4224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…すみません[nl][wait:20]いただきます",
-   "en": "...Sorry.[nl][wait:20]Thanks for the food."
+   "en": "...Sorry.[nl][wait:20]Thanks for the tea."
   },
   {
    "id": "D0528",
@@ -4336,7 +4336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ここいら辺りか[nl][wait:10][color:1]鬼児[color:0]ってのが出る場所は…？",
-   "en": "[speed:04]Around here, huh.[nl][nl][wait:10]So where do these[nl][color:1]Oni[color:0] show up...?"
+   "en": "[speed:04]So it's around here[nl][wait:10]that these [color:1]Oni[color:0] show up...?"
   },
   {
    "id": "D0542",
@@ -4400,7 +4400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]鬼児狩り[color:0]を選んだのは[nl][wait:10]姫の[color:1]羽根[color:0]を探すためです",
-   "en": "I chose [color:1]Oni hunting[color:0][nl][wait:10]to find the princess's [color:1]feather[color:0]."
+   "en": "I chose to be an [color:1]Oni Hunter[color:0][nl][wait:10]to find the princess's [color:1]feather[color:0]."
   },
   {
    "id": "D0550",
@@ -4632,7 +4632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…おれの気持ちは変わりません",
-   "en": "...My feelings won't change."
+   "en": "...My resolve won't change."
   },
   {
    "id": "D0579",
@@ -4792,7 +4792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:070][speed:03][color:3]志勇草蕪（しゆうくさなぎ）[color:0]だ",
-   "en": "[close:070][speed:03][color:3]Shiyu Kusanagi[color:0]."
+   "en": "[close:070][speed:03][color:3]Kusanagi Shiyu[color:0]."
   },
   {
    "id": "D0599",
@@ -4824,7 +4824,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "コイツが買ってきたんだ",
-   "en": "This kid bought it for me."
+   "en": "This guy bought it for me."
   },
   {
    "id": "D0603",
@@ -4856,7 +4856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ひょっとして……[nl][nl]あなたたちって[nl]新しく[color:1]鬼児狩り[color:0]に登録した…[nl][nl][fx8]あの！[fx8]",
-   "en": "Could you be...[nl][nl]the ones who just signed on[nl]as [color:1]Oni Hunters[color:0]...?[nl][nl][fx8]Um![fx8]"
+   "en": "Could you be...[nl][nl]the newly registered[nl][color:1]Oni Hunters[color:0]--[nl][nl][fx8]the famous...![fx8]"
   },
   {
    "id": "D0607",
@@ -4864,7 +4864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの？",
-   "en": "Um?"
+   "en": "Famous...?"
   },
   {
    "id": "D0608",
@@ -4936,7 +4936,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]てっめー！[nl][wait:10]待てー！！[fx8]",
-   "en": "[fx8]You brat![nl][wait:10]Come back here!![fx8]"
+   "en": "[fx8]You bastard![nl][wait:10]Get back here!![fx8]"
   },
   {
    "id": "D0617",
@@ -5304,7 +5304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "着いた夜、[wait:10]いきなり[color:1]鬼児[color:0]に襲われて[nl]大変だったよー",
-   "en": "The night we arrived,[wait:10] a[nl][color:1]Oni[color:0] attacked us.[nl][nl]It was awful~"
+   "en": "The night we arrived,[wait:10] an[nl][color:1]Oni[color:0] attacked us.[nl][nl]It was awful~"
   },
   {
    "id": "D0663",
@@ -5616,7 +5616,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼くん[color:0]が[nl]わたしが失った記憶を集めるために[nl][nl]いっしょに旅してるって[nl]教えてくれた時",
-   "en": "When [color:3]Syaoran-kun[color:0] told me[nl]he was traveling with me to[nl][nl]gather the memories I lost..."
+   "en": "When you told me, [color:3]Syaoran-kun[color:0],[nl]that you're traveling with me[nl][nl]to gather my lost memories..."
   },
   {
    "id": "D0702",
@@ -5632,7 +5632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "知らない人じゃないよね……[nl][nl]だってわたしの[color:1]羽根[color:0]を探すために[nl][wait:20]危ない目にあって、ケガをして[nl][nl]こんなに遅くまで[nl]がんばってくれていて……",
-   "en": "He's not a stranger, is he...[nl][nl]After all, to find my [color:1]feather[color:0],[nl][wait:20]he's faced danger, gotten hurt,[nl][nl]and he works so hard[nl]until this late..."
+   "en": "You're not a stranger, are you...[nl][nl]After all, to find my [color:1]feather[color:0],[nl][wait:20]you've faced danger, gotten hurt,[nl][nl]and worked so hard[nl]until this late..."
   },
   {
    "id": "D0704",
@@ -5664,7 +5664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]わたしと[color:3]小狼くん[color:0]って[nl][wait:10]初めて会ったのって、いつなの？[nl][nl]もしかして[nl]小さい頃から知ってて……！",
-   "en": "[speed:04]When did [color:3]Syaoran-kun[color:0] and I[nl][wait:10]first meet?[nl][nl]Maybe we've known[nl]each other since we were small...!"
+   "en": "[speed:04]When did you and I[nl][wait:10]first meet, [color:3]Syaoran-kun[color:0]?[nl][nl]Maybe we've known each other[nl]since we were little...!"
   },
   {
    "id": "D0708",
@@ -5768,7 +5768,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "対価っていうのは[nl][wait:10]そんなに甘くないってことだよ",
-   "en": "That's what a price is:[nl][wait:10]it isn't that sweet."
+   "en": "It means a price[nl][wait:10]isn't that forgiving."
   },
   {
    "id": "D0721",
@@ -5816,7 +5816,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]小狼くん[color:0]と自分の関係に[nl]疑問を持っても[nl][nl]差し出した対価はもどらない",
-   "en": "Even if she has doubts about[nl]her bond with [color:3]Syaoran-kun[color:0],[nl][nl]the price he paid won't come back."
+   "en": "Even if she questions her[nl]past with [color:3]Syaoran-kun[color:0],[nl][nl]the price he paid won't come back."
   },
   {
    "id": "D0727",
@@ -5848,7 +5848,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:06]……いつか…[nl][wait:10]…[color:1]羽根[color:0]が全部もどったら……[nl][nl][color:3]小狼くん[color:0]のことも…[nl]…思い出せるよね……[nl][nl]きっと………",
-   "en": "[speed:06]...Someday..., when[nl][wait:10]all the [color:1]feathers[color:0] are back...[nl][nl]I'll be able to remember[nl][color:3]Syaoran-kun[color:0], too... right?[nl][nl]I'm sure..."
+   "en": "[speed:06]...Someday...[nl][wait:10]when all the [color:1]feathers[color:0] are back...[nl][nl]I'll be able to remember you[nl]too, [color:3]Syaoran-kun[color:0]... right?[nl][nl]I'm sure..."
   },
   {
    "id": "D0731",
@@ -6336,7 +6336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あのヘラい魔術師だろ……[nl][wait:20]ったく[nl][nl]朝っぱらから[nl]あんな甘いモン食わせやがって…",
-   "en": "Must be that flimsy mage...[nl][wait:20]Honestly.[nl][nl]Making me eat something[nl]so sweet first thing!"
+   "en": "Must be that smirking mage...[nl][wait:20]Tch.[nl][nl]Making me eat something[nl]so sweet first thing..."
   },
   {
    "id": "D0792",
@@ -6392,7 +6392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]んなわけねぇだろ！[fx8]",
-   "en": "[speed:03][fx8]Like hell I was![fx8]"
+   "en": "[speed:03][fx8]Like hell I am![fx8]"
   },
   {
    "id": "D0799",
@@ -6656,7 +6656,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx16]ぷぅ〜！[fx16]",
-   "en": "[speed:04][fx16]Hmph~![fx16]"
+   "en": "[speed:04][fx16]Pu~![fx16]"
   },
   {
    "id": "D0832",
@@ -6776,7 +6776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "次はレシピの研究を説明するよ[nl][nl]これは[color:3]サクラちゃん[color:0]が[nl]自分で新しいお菓子を作るお仕事だよ",
-   "en": "Next, let me explain recipe[nl]research.[nl][nl]This is the job where [color:3]Sakura-chan[color:0][nl]makes new sweets on her own."
+   "en": "Next, let me explain recipe[nl]research.[nl][nl]This is where you invent new[nl]sweets on your own, [color:3]Sakura-chan[color:0]."
   },
   {
    "id": "D0847",
@@ -6872,7 +6872,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、基本的なお菓子の作り方を説明するね",
-   "en": "Now, let me explain how to[nl]make basic sweets."
+   "en": "Now, let me explain the basics[nl]of making sweets."
   },
   {
    "id": "D0859",
@@ -7456,7 +7456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ま、[wait:10]この二人は[nl]ハの五段階を倒してるんだから[nl][nl]それなりの実力の持ち主[nl]ってことだけど",
-   "en": "Well, [wait:10]those two did beat a Ha[nl]stage five,[nl][nl]so I guess they're pretty skilled[nl]after all."
+   "en": "Well, [wait:10]these two did beat a Ha[nl]stage five,[nl][nl]so I guess they're pretty skilled[nl]after all."
   },
   {
    "id": "D0932",
@@ -7632,7 +7632,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ、[wait:10]情報料として[nl]千園いただくわ",
-   "en": "Well then, [wait:10]I'll take 1,000 yen[nl]as the information fee."
+   "en": "Well then, [wait:10]I'll take 1,000 en[nl]as the information fee."
   },
   {
    "id": "D0954",
@@ -8192,7 +8192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…そういやぁ、最後に[nl][wait:20]すべての[color:1]試練[color:0]を達成すると[nl][nl][color:1]「俺たちの探しているモノ」[color:0]が[nl]手に入るって言われたな…",
-   "en": "...Oh yeah, at the end[nl][wait:20]it said clearing all the [color:1]Trials[color:0],[nl][nl]we'd get [color:1]\"the thing we want\"[color:0]..."
+   "en": "...Oh yeah, at the end[nl][wait:20]it said if we clear all [color:1]Trials[color:0],[nl][nl]we'd get [color:1]\"what we're looking[nl]for\"[color:0]..."
   },
   {
    "id": "D1024",
@@ -8232,7 +8232,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][color:3]すぐやる課[color:0]に聞いてみよう〜！",
-   "en": "[speed:03]Let's ask the [color:3]Quick Action[nl]Desk[color:0]~!"
+   "en": "[speed:03]Let's ask the [color:3]Do-It-Now[nl]Section[color:0]~!"
   },
   {
    "id": "D1029",
@@ -8408,7 +8408,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おい！[nl][wait:20]聞いてねぇって言ってるぜ",
-   "en": "Hey![nl][wait:20]I'm saying we never heard it!"
+   "en": "Hey![nl][wait:20]They say they never heard that!"
   },
   {
    "id": "D1051",
@@ -8456,7 +8456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]何がお茶目だ！[fx8][nl][wait:20][fx8]あいつ、ぶった切ってやる！[fx8]",
-   "en": "[speed:03][fx8]What's so cute about that?![fx8][nl][wait:20][fx8]I'm gonna chop him in half![fx8]"
+   "en": "[speed:03][fx8]Mischief-maker, my foot![fx8][nl][wait:20][fx8]I'm gonna chop him in half![fx8]"
   },
   {
    "id": "D1057",
@@ -8496,7 +8496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][fx16]わ〜[fx16][nl][wait:20][color:3]おっきいワンコ[color:0]が急に襲ってきた〜",
-   "en": "[speed:04][fx16]Wah~[fx16][nl][wait:20][color:3]Big Puppy[color:0] suddenly[nl][nl]attacked us~"
+   "en": "[speed:04][fx16]Wah~[fx16][nl][wait:20][color:3]Big Puppy[color:0] suddenly[nl][nl]attacked me~"
   },
   {
    "id": "D1062",
@@ -8568,7 +8568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]てめぇ、[color:1]試練[color:0]ってのはなんだ？",
-   "en": "[speed:03]You, [color:1]what's this Trial thing[color:0]?"
+   "en": "[speed:03]Hey, what's this [color:1]Trial[color:0] thing?"
   },
   {
    "id": "D1071",

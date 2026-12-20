@@ -24,7 +24,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | サクラ | Sakura | | kind heroine | Sakura-hime except when 姫 used |
 | 黒鋼 | Kurogane | | gruff warrior | Kurogane-san when absent in JP |
 | ファイ | Fai | | playful mage; Fai D. Flowright in formal/full name | Fay, Fye |
-| モコナ | Mokona | | cute mascot | Mokona Modoki |
+| モコナ | Mokona | | cute mascot; "Mokona Modoki" only where JP says モコナ＝モドキ (full-name intro) | |
 | 知世 | Tomoyo | | Princess Tomoyo when 姫 used | Tomoyo-hime unless 姫 |
 | 雪兎 | Yukito | | gentle schoolteacher/priest | Yukitou |
 | 桃矢 | Touya | | older brother | Touya-kun unless 君 |
@@ -81,6 +81,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 密偵 | Secret Agent | | plural Secret Agents; 密偵衆 too | Secret Scout, Spy Corps |
 | 羽根 | feather | | Sakura's memory feathers | |
 | 吸血鬼 | vampire | | | |
+| 蒼氷 | Sohi | | Kurogane's sword (Del Rey) | Souhi |
+| 志勇草薙 | Kusanagi Shiyu | | Western order | Shiyuu |
+| すぐやる課 | Do-It-Now Section | | City Hall section | Quick Action Desk |
+| 園 (yen glyph) | en | | currency in 千園 / 園（えん） | yen |
 
 ## Decisions from earlier batches
 - Name sweeps are applied with `tools/term_fix.py` (rules) + `batches.py fix`; add a rule when a term drifts.

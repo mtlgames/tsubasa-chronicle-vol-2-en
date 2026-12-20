@@ -1,1 +1,3 @@
 arm9	0x021077A4	gfx/out/g_battle/d.bin	8	size 0x1400; four 64x40 plates (blank, blank pressed, OK, OK pressed); the two OK plates redrawn
+arm9	0x02109124	gfx/out/g_battle/banners_b.bin	8	size 0x3B80; 1D banners: Battle Start + Extra/Normal Rules + Deck Edit (2 variants each); tiles 332+ are star ornaments, no text
+arm9	0x02108BA4	gfx/out/g_battle/banners_c.bin	8	size 0x580; Battle Start banner (survey said アビリティ発動; the block is バトル開始)

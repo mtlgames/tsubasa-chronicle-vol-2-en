@@ -208,7 +208,10 @@ def redraw_start(im, text="Battle Start"):
     for y in range(11, 26):
         for x in range(12, 74):
             put(px, x, y, 3)
-    for x in range(12, 74):
+    for y in range(13, 26):  # also clear the バ tail that runs into the left cap
+        for x in range(8, 12):
+            put(px, x, y, 3)
+    for x in range(8, 74):
         put(px, x, 25, 2)
     pts, w = text_mask(text, bold=False, gap=1, space=2)
     assert w + 2 <= 62, w
