@@ -1,0 +1,4 @@
+# Cold boot to past the touch-to-start screen (Mokona + lever, touch-driven)
+900 -
+6 t128,96
+600 -
