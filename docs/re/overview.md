@@ -51,11 +51,15 @@
   - `ov9_02` (`fid 2`): `0x00F60` bytes — dialogue `msg 9900..9979`
 
 ## Free Space (**verified**)
-- **ROM cart free space:** `0x038564BF..0x04000000` = **8,035,137 bytes (~7.66 MiB)** of `0xFF` padding inside the 64 MiB cart image. Expanding NitroFS files or overlays fits comfortably with zero cart expansion needed.
+- **ROM cart free space:** `0x038564BF..0x04000000` = **8,035,137 bytes (~7.66 MiB)** of `0x00` padding inside the 64 MiB cart image (verified: every byte in the tail is `0x00`; all inter-file alignment gaps are also `0x00`). Expanding NitroFS files or overlays fits comfortably with zero cart expansion needed.
 - **Main RAM free space for hooks / expanded overlays:**
   - The main arena start literal (`SDK_MAIN_ARENA_LO`) is at `0x02005814` = **`0x02329C80`** (immediately past the largest overlay `ov9_01`, which ends at `0x02329C80`).
   - Per `platform-nds.md`, resident hooks (e.g. VWF or debug warp code) should be added as a new autoload block at/above `0x02329C80` while raising the arena-lo literal at `0x02005814` (and if any text overlay grows past `0x104A0` bytes, raise `0x02005814` above the new max overlay end too). Verify RAM headroom with a write watch if raising substantially.
 
-## Identity Rebuild Note (for Phase 3) (**verified**)
-- `rom.save()` via `ndspy` matches FNT (`0x242E00`), FAT (`0x251200`), ARM7 (`0x21B600`), and OV9 (`0x187A00`) offsets exactly, with only 4 differing header bytes: `0x080..0x081` (`0x38564BF` vs `0x3856600`, a `+0x141` byte shift in file layout/alignment padding inside the NitroFS data region) and `0x15E..0x15F` (header CRC16).
-- In Phase 3, inspect the FAT file-offset alignment/gaps in the original ROM vs `ndspy`'s default `0x200` alignment so the identity rebuild preserves exact file offsets and produces a byte-identical 64 MiB ROM.
+## Identity Rebuild (**verified** — Phase 3)
+- `tools/ndsrom.py` repacks the dump byte-identically (`tools/identity_check.py` -> `identity: ok`, SHA-1 `6a91a8a374d7b7d52670ff9c253b7e7f91b61afd`). ndspy's own `rom.save()` differs because:
+  - alignment padding between sections and files (and the cart tail) is `0x00` in the dump, while ndspy pads with `0xFF`;
+  - two zero-length files (`battle_lose.atex` fid 309, `battle_win.atex` fid 311) sit at the next file's offset (`0x735A00`, `0x735E00`); ndspy drops them from `sortedFileIds` (shared offset) and appends them at the ROM end;
+  - header `0x80` is the used ROM size `0x38564BF` (end of the last file), not an RSA-signature offset; `0x1000` is zero (no signature);
+  - header CRC16 (`0x15E`) is computed after the logo CRC16 (`0x15C`).
+- `build.py` loads the dump through `ndspy` (ARM9, overlays, FNT/FAT, all NitroFS files incl. `SWF_DATA.R00` and `bmp/*.ancg`) and repacks with `tools/ndsrom.py`; `tests/test_identity_build.py` asserts the rebuild is byte-identical.

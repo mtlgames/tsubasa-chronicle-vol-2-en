@@ -23,8 +23,8 @@
     {
       "phase": 3,
       "name": "Identity build",
-      "check": "<identity test command>",
-      "passes": false
+      "check": "python -X utf8 tools/identity_check.py",
+      "passes": true
     },
     {
       "phase": 4,
