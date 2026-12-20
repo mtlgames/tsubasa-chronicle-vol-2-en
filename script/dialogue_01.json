@@ -1272,7 +1272,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]人を犬みてぇに呼ぶなッ！[fx8]",
-   "en": "[speed:03][fx8]Don't call me like a dog![fx8]"
+   "en": "[speed:03][fx8]Quit calling me like I'm a dog![fx8]"
   },
   {
    "id": "D0159",
@@ -2080,7 +2080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]お前は、だらけすぎだッ！[fx8]",
-   "en": "[speed:03][fx8]You're way too relaxed![fx8]"
+   "en": "[speed:03][fx8]You slack off way too much![fx8]"
   },
   {
    "id": "D0260",
@@ -2744,7 +2744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "かわいい女の子が出迎えてくれたり[nl][wait:10]キレイな家を世話してくれたり[nl][nl]親切な国だと思ってたけど[nl]けっこうアブナイ系なのかなぁ",
-   "en": "A cute girl welcomed us[nl][wait:10]and found us a nice house.[nl][nl]I thought it was a kind country,[nl]but maybe it's pretty dangerous~"
+   "en": "Cute girls welcomed us,[nl][wait:10]and we got a nice house.[nl][nl]I thought it was a kind country,[nl]but maybe it's pretty dangerous~"
   },
   {
    "id": "D0343",
@@ -3416,7 +3416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうなんだ〜[nl][nl]帰ったら[color:3]サクラ[color:0]に[nl]知らせてあげようね",
-   "en": "I see~[nl][nl]When we get back, let's[nl]tell [color:3]Sakura[color:0] about it."
+   "en": "Oh, really~[nl][nl]When we get back, let's[nl]tell [color:3]Sakura[color:0] about it!"
   },
   {
    "id": "D0427",
@@ -4128,7 +4128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さっき、[wait:10]父さん[color:0]が心配してくれて[nl]「すみません」って言ったら[nl][nl]こまった顔になってました[nl][nl][speed:05]こまらせたくないのに…[nl][wait:30]…うまくいかない",
-   "en": "Earlier, [wait:10]Father[color:0] worried about me[nl]and I said \"I'm sorry,\"[nl][nl]and he looked upset.[nl][nl][speed:05]I don't want to trouble him...[nl][wait:30]...but I can't get it right."
+   "en": "Earlier, [wait:10]Father[color:0] worried about me[nl]and I said \"I'm sorry,\"[nl][nl]and he looked troubled.[nl][nl][speed:05]I don't want to trouble him...[nl][wait:30]...but I can't get it right."
   },
   {
    "id": "D0516",
@@ -5128,7 +5128,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なるほどー[nl][wait:20]そうだったのかー",
-   "en": "I see~[nl][wait:20]So that's how it was~"
+   "en": "Ooh~[nl][wait:20]So that's how it was~"
   },
   {
    "id": "D0641",
@@ -6360,7 +6360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おはようございます[nl][wait:20]昨夜もご活躍でしたね",
-   "en": "Good morning.[nl][wait:20]You were busy last night too."
+   "en": "Good morning.[nl][wait:20]You did quite well last night too."
   },
   {
    "id": "D0795",
@@ -6368,7 +6368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]モコナ[color:0]も大活躍だったのー",
-   "en": "[color:3]Mokona[color:0] was a big help too~"
+   "en": "[color:3]Mokona[color:0] did super well too~"
   },
   {
    "id": "D0796",
@@ -6416,7 +6416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "昨夜の報奨金は[nl]こちらに入れておきます[nl][nl]正式な登録も終わりましたので[nl][wait:10]今後は自動でこの札に入金されます",
-   "en": "I'll put last night's reward[nl]onto this card.[nl][nl]Your registration is all done,[nl][wait:10]so from now on rewards will go[nl][nl]onto this card automatically."
+   "en": "I will credit last night's reward[nl]to this card.[nl][nl]Your registration is complete,[nl][wait:10]so rewards will be credited to[nl][nl]this card automatically."
   },
   {
    "id": "D0802",
@@ -6424,7 +6424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "これからは毎回おこしにならなくても大丈夫ですよ",
-   "en": "You won't need to come here[nl]every time from now on."
+   "en": "You will not need to visit us[nl]each time from now on."
   },
   {
    "id": "D0803",
@@ -6456,7 +6456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わからないことがありましたら[nl][wait:10]いつでもおいで下さいね",
-   "en": "If there's anything you don't[nl][wait:10]understand, please come anytime."
+   "en": "If there is anything you do not[nl][wait:10]understand, please visit anytime."
   },
   {
    "id": "D0807",
@@ -6568,7 +6568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]わ、[wait:10]わかりました[nl][wait:20]ありがとうございました！",
-   "en": "[speed:03]G-[wait:10]got it![nl][wait:20]Thank you very much!"
+   "en": "[speed:03]U-[wait:10]understood![nl][wait:20]Thank you very much!"
   },
   {
    "id": "D0821",
@@ -7224,7 +7224,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]……ふん[nl][wait:20]おもしれぇ",
-   "en": "[speed:04]...Hmph.[nl][wait:20]Interesting."
+   "en": "[speed:04]...Hmph.[nl][wait:20]This'll be fun."
   },
   {
    "id": "D0903",
@@ -8696,7 +8696,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]え？なになに？[nl][wait:10]どういう状況でー？",
-   "en": "[speed:03]Huh? What, what?[nl][wait:10]What was the situation~?"
+   "en": "[speed:03]Huh? What, what?[nl][wait:10]How'd that happen~?"
   },
   {
    "id": "D1087",

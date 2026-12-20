@@ -1168,7 +1168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やっぱり、[wait:10]カフェには[nl]ウエイトレスさんだねー",
-   "en": "As I thought,[wait:10] a cafe needs[nl]a waitress~"
+   "en": "Knew it,[wait:10] a cafe really needs[nl]a waitress~"
   },
   {
    "id": "D6746",
@@ -1336,7 +1336,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8]てめえ、[wait:10]何しやがるッ！[fx8]",
-   "en": "[fx8]Why you,[wait:10] what are you doing![fx8]"
+   "en": "[fx8]You bastard,[wait:10][nl]what the hell're you doing!?[fx8]"
   },
   {
    "id": "D6767",
@@ -1360,7 +1360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]侑子[color:0]に言おうーっと",
-   "en": "I'll tell [color:3]Yuko[color:0]~"
+   "en": "Mokona's gonna tell [color:3]Yuko[color:0]~"
   },
   {
    "id": "D6770",
@@ -1456,7 +1456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "治療費の話をしてるんじゃありません[nl]僕は息子の[nl]ケガの心配をしてるんです",
-   "en": "I'm not talking about the fee.[nl]I'm worried about my son's wound."
+   "en": "I'm not talking about the cost.[nl]I'm worried my son got hurt."
   },
   {
    "id": "D6782",
@@ -1792,7 +1792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ひょっとして……[nl][nl]あなたたちって[nl]新しく[color:1]鬼児狩り[color:0]に登録した…[nl][nl][fx8]あの！[fx8]",
-   "en": "Wait...[nl][nl]Are you the new[color:1] Oni Hunters[color:0][nl]who just registered...?[nl][nl][fx8]Um![fx8]"
+   "en": "Wait...[nl][nl]Are you those new [color:1]Oni Hunters[color:0][nl]who just registered...[nl][nl][fx8]the--![fx8]"
   },
   {
    "id": "D6824",
@@ -1800,7 +1800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あの？",
-   "en": "Um?"
+   "en": "The...?"
   },
   {
    "id": "D6825",
@@ -1856,7 +1856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]妙な名前つけてくれやがったな！[fx8]",
-   "en": "[speed:03][fx8]Giving me such a weird name![fx8]"
+   "en": "[speed:03][fx8]stick me with such a weird name![fx8]"
   },
   {
    "id": "D6832",
@@ -1976,7 +1976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]よくも妙な名前つけて[nl]くれやがったな！[fx8]",
-   "en": "[speed:03][fx8]Giving me such a weird[nl]name, of all things![fx8]"
+   "en": "[speed:03][fx8]How dare you stick me with[nl]such a weird name![fx8]"
   },
   {
    "id": "D6847",
@@ -2496,7 +2496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "二階だよー[nl][wait:20][color:3]侑子[color:0]とお話しするのー",
-   "en": "Upstairs~[nl][wait:20]I'm going to talk with [color:3]Yuko[color:0]~"
+   "en": "Upstairs~[nl][wait:20]Mokona's gonna talk to [color:3]Yuko[color:0]~"
   },
   {
    "id": "D6912",
@@ -2896,7 +2896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さすが[color:3]黒様ー[color:0]♪",
-   "en": "As expected of [color:3]Kuro-sama[color:0]~"
+   "en": "That's our [color:3]Kuro-sama[color:0]~"
   },
   {
    "id": "D6962",
