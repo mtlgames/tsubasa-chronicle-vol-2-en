@@ -3,27 +3,84 @@
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: kept, hyphenated (Sakura-hime, Syaoran-kun). Name order: Western.
+- Honorifics: kept, hyphenated (`Sakura-chan`, `Syaoran-kun`, `-san`, `-sama`, `-sensei`). Name order: Western.
 - Romanisation source: official English (Del Rey manga / Funimation anime: Syaoran, Kurogane, Fai, Mokona), else earlier fan patch, else Hepburn without macrons.
 - Credits: English.
-- Register / flavour: <set in phase 6>. Sound effects: <set in phase 6>.
-- Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
+- Register / flavour: conversational, character-voiced English; keep each speaker's register and quirks (see `docs/style-reference.md`). Sound effects: natural English readings, not romaji.
+- Abbreviations: full names and terms everywhere; prefer engine work over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, 〜 -> ~ (ASCII only).
+- Plain printable ASCII only; no curly quotes, Unicode ellipsis or full-width punctuation in English.
+- Keep every non-newline control token in order; line breaks use `[nl]`/`[u0]`/`[u2]` and must keep each line within its width limit (see briefs).
+- `[ph*]` placeholders stay in place; they draw as `?`.
+- Keep honorifics hyphenated after Western-order names (`Sakura-chan`, `Kurogane-san`).
+- Voice notes: see `docs/style-reference.md`.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 小狼 | Syaoran | | earnest swordsman protagonist | Syaoron, Shaoran |
+| サクラ | Sakura | | kind heroine | Sakura-hime except when 姫 used |
+| 黒鋼 | Kurogane | | gruff warrior | Kurogane-san when absent in JP |
+| ファイ | Fai | | playful mage; Fai D. Flowright in formal/full name | Fay, Fye |
+| モコナ | Mokona | | cute mascot | Mokona Modoki |
+| 知世 | Tomoyo | | Princess Tomoyo when 姫 used | Tomoyo-hime unless 姫 |
+| 雪兎 | Yukito | | gentle schoolteacher/priest | Yukitou |
+| 桃矢 | Touya | | older brother | Touya-kun unless 君 |
+| 藤隆 | Fujitaka | | father/archaeologist | Fujitaka-san unless さん |
+| 侑子 | Yuko | | witch of dimensions | Yuuko, Yūko |
+| 飛王 | Fei Wong | | antagonist, Fei Wong Reed in full | Feiwong |
+| クロウ | Clow | | Clow Reed | Klow |
+| 猫依護刃 | Yuzuriha Nekoi | | Yuzuriha Nekoi; Western order | Nekoi Yuzuriha |
+| 犬鬼 | Inuki | | Yuzuriha's dog spirit | Inukai |
+| エメロード | Emeraude | | Princess Emeraude when 姫 used | Emeroid |
+| 星史郎 | Seishiro | | vampire-hunting rival | Seishirou |
+| 正義 | Masayoshi | | Masayoshi Saito; Masayoshi-kun | Seigi |
+| 空汰 | Sorata | | Hanshin Republic | Souta |
+| 嵐 | Arashi | | | |
+| 蘇摩 | Soma | | Nihon Country ninja | Souma |
+| チュニャン | Chunyan | | Koryo-type world girl; Chunyan-chan | Chunhyang, Chun Hyang |
+| カイル | Kyle | | Kyle-sensei | |
+| カルディナ | Caldina | | | Cardina |
+| キィシム | Kiishimu | | | Kiishim |
+| グロサム | Grosam | | | |
+| サンユン | Sanyun | | | |
+| タンバル | Tambal | | | |
+| プリメーラ | Primera | | | |
+| ブルガル | Burgal | | | |
+| 次元の魔女 | Dimension Witch | | Yuko's title | Witch of Dimensions, Dimensional Witch |
+| 黒りん | Kuro-rin | | Fai's nickname for Kurogane | |
+| 黒たん | Kuro-tan | | Fai's nickname for Kurogane | |
+| 黒様 | Kuro-sama | | Fai's nickname for Kurogane | |
+| 黒わん | Kuro-wan | | Fai's nickname for Kurogane | Kuro-pup, Kuro-woof |
+| 黒ぽん | Kuro-pon | | | |
+| 龍王 | Ryuoh | | official Del Rey | Ryuo, Ryuou |
+| すもも | Sumomo | | | |
+| 織葉 | Oriha | | | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 桜都国 | Oto Country | | official Del Rey | Outo |
+| 阪神共和国 | Hanshin Republic | | | |
+| ハンシン | Hanshin | | | |
+| ジェイド国 | Jade Country | | | |
+| クロウ国 | Clow Country | | | |
+| ナユタヤ国 | Nayutaya Country | | | Land of Nayutaya |
+| エドニス国 | Edonis Country | | | Ednis |
+| 猫の目 | Cat's Eye | | Fai's cafe in Oto | |
+| 市役所 | City Hall | | | Town Hall |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 鬼児 | Oni | | creatures of Oto Country; plural Oni | demon, Demon Beast |
+| 鬼児狩り | Oni Hunter | | | demon hunter |
+| 巧断 | Kudan | | Hanshin spirit companions | Choudan |
+| 密偵 | Secret Agent | | plural Secret Agents; 密偵衆 too | Secret Scout, Spy Corps |
+| 羽根 | feather | | Sakura's memory feathers | |
+| 吸血鬼 | vampire | | | |
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+- Name sweeps are applied with `tools/term_fix.py` (rules) + `batches.py fix`; add a rule when a term drifts.

@@ -5,14 +5,18 @@
   {
    "id": "W020A02E8",
    "ptr": "0x020A02E8",
+   "box": "wireless",
+   "max": 30,
    "jp": "このカードでトレードしますか？",
-   "en": ""
+   "en": "Trade this card?"
   },
   {
    "id": "W020A0308",
    "ptr": "0x020A0308",
+   "box": "wireless",
+   "max": 30,
    "jp": "このカードでトレードしますか？",
-   "en": ""
+   "en": "Trade this card?"
   }
  ]
 }

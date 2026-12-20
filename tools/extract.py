@@ -293,6 +293,8 @@ def extract_docs(rom_path=ROM_PATH, table_path=TBL_PATH):
         by_overlay[name].append({
             "id": f"D{mid:04d}",
             "ptr": f"0x{p:08X}",
+            "box": "dialogue",
+            "max": 34,
             "jp": jp,
             "en": "",
         })
@@ -318,6 +320,8 @@ def extract_docs(rom_path=ROM_PATH, table_path=TBL_PATH):
         entry = {
             "id": f"U{off:04X}",
             "ptr": f"0x{OVA + off:08X}",
+            "box": "ui",
+            "max": 38,
             "jp": jp,
             "en": "",
         }
@@ -353,6 +357,8 @@ def extract_docs(rom_path=ROM_PATH, table_path=TBL_PATH):
         wireless_entries.append({
             "id": eid,
             "ptr": f"0x{va:08X}",
+            "box": "wireless",
+            "max": 30,
             "jp": jp,
             "en": "",
         })

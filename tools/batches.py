@@ -28,6 +28,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -35,18 +36,18 @@ ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
-MAX_ENTRIES = 150
+MAX_ENTRIES = 400
 STUB = 6  # a multi-line entry's last line shorter than this is an orphaned word
 JAPANESE = re.compile(r"[぀-ヿ一-鿿]")
 BLANK = " 　"
 
 # ---- ADAPTER: this game's text format ----
 TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
-FREE = {"[n]"}  # layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
-VARIABLE = r"\[var[^\]]*\]"  # a number the game draws: "1st" comes out as "1th"
-PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
-HONORIFICS = {}  # per the glossary ruling, e.g. {"先生": "-sensei", "さん": "-san"}; empty if honorifics are dropped
-NEWLINE = "\\n"  # how the script writes a line break inside en, e.g. "[nl]"
+FREE = {"[nl]", "[u0]", "[u2]"}  # layout newline tokens: English may add/move/remove to wrap lines
+VARIABLE = r"\[(?:var|ui|call)[^\]]*\]"  # codes the engine fills at runtime
+PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # no printf strings in this game
+HONORIFICS = {"さん": "-san", "ちゃん": "-chan", "君": "-kun", "様": "-sama", "先生": "-sensei"}
+NEWLINE = "\\n"  # literal backslash-n is rare; script line breaks are [nl] / [u0] / [u2] tokens
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
@@ -132,8 +133,9 @@ def limit_label(entry):
 
 
 def lines(en):
-    """The English as the box shows it, one string per line."""
-    return TOKEN.sub("", en.replace(NEWLINE, "\n")).split("\n")
+    """The English as the box shows it, one string per line (our newline tokens split lines)."""
+    s = re.sub(r"\[(?:nl|u0|u2)\]", "\n", en)
+    return TOKEN.sub("", s.replace(NEWLINE, "\n")).split("\n")
 
 
 def width(line, entry):

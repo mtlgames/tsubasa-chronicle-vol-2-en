@@ -44,11 +44,19 @@ def build(out=OUT):
     return out
 
 
+def build_final(out=OUT):
+    """Build the translated English ROM (script/*.json en + digraph font + wireless prompts)."""
+    check_dump()
+    import final_build
+    return final_build.build_final(out)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--identity", action="store_true", help="no-edit identity repack (phase 3 test)")
     args = ap.parse_args(argv)
-    out = build(args.out)
+    out = build(args.out) if args.identity else build_final(args.out)
     print("built", out.relative_to(ROOT) if out.is_relative_to(ROOT) else out)
     return 0
 

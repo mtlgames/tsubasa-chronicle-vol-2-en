@@ -127,7 +127,10 @@ def collect_pairs(texts):
     pairs = set()
     for text in texts:
         for is_tok, val in split_tokens(text):
-            if not is_tok:
+            if is_tok:
+                if val in PLACEHOLDERS:
+                    pairs.update(plain_pairs("?"))
+            else:
                 pairs.update(plain_pairs(val))
     return pairs
 
@@ -164,9 +167,8 @@ class Codec:
 
     def font_table(self):
         table = bytearray(FONT_BYTES)
-        for i, pair in enumerate(self.pairs):
-            bm = pair_bitmap(*pair)
-            table[i * GLYPH_SIZE:(i + 1) * GLYPH_SIZE] = bm
+        for pair, code in self.codes.items():
+            table[code * GLYPH_SIZE:(code + 1) * GLYPH_SIZE] = pair_bitmap(*pair)
         return bytes(table)
 
 
