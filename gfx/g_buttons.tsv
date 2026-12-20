@@ -1,0 +1,25 @@
+arm9	0x02096700	gfx/out/g_buttons/wl_ok.bin	8	size 0x500; OK
+arm9	0x02096C00	gfx/out/g_buttons/wl_quit.bin	8	size 0x500; Quit
+arm9	0x02097100	gfx/out/g_buttons/wl_back.bin	8	size 0x500; Back
+arm9	0x02099DB0	gfx/out/g_buttons/wl_end.bin	8	size 0x500; End
+arm9	0x0209B1F8	gfx/out/g_buttons/wl_receive.bin	8	size 0x500; Receive
+arm9	0x0209CA80	gfx/out/g_buttons/wl_continue.bin	8	size 0x500; Continue
+arm9	0x02097600	gfx/out/g_buttons/wh_create.bin	8	size 0x600; Create Room; 96x24 canvas = tiles 0-23 (8 wide) + tiles 32-43 (4 wide)
+arm9	0x02097C00	gfx/out/g_buttons/wh_find.bin	8	size 0x600; Find Room; 96x24 canvas = tiles 0-23 (8 wide) + tiles 32-43 (4 wide)
+arm9	0x0209A2B0	gfx/out/g_buttons/wh_trade.bin	8	size 0x600; Card Trade; 96x24 canvas = tiles 0-23 (8 wide) + tiles 32-43 (4 wide)
+arm9	0x0209A8B0	gfx/out/g_buttons/wh_link.bin	8	size 0x600; Link Battle; 96x24 canvas = tiles 0-23 (8 wide) + tiles 32-43 (4 wide)
+arm9	0x020CE97C	gfx/out/g_buttons/start_sheet.bin	8	size 0x1A00; Back/Quit/New Game/Continue; pieces at tiles 32, 72, 112+144, 160+192 (no OK button in this block)
+arm9	0x0209EFE8	gfx/out/g_buttons/wl_reselect.bin	8	size 0x500; Reselect
+arm9	0x020B2FDC	gfx/out/g_buttons/ok_n.bin	8	size 0x500 each (3 identical copies); OK normal
+arm9	0x020E3578	gfx/out/g_buttons/ok_n.bin	8	size 0x500 each (3 identical copies); OK normal
+arm9	0x021725B0	gfx/out/g_buttons/ok_n.bin	8	size 0x500 each (3 identical copies); OK normal
+arm9	0x020B34DC	gfx/out/g_buttons/ok_p.bin	8	size 0x500 each (3 identical copies); OK pressed
+arm9	0x020E3A78	gfx/out/g_buttons/ok_p.bin	8	size 0x500 each (3 identical copies); OK pressed
+arm9	0x02172AB0	gfx/out/g_buttons/ok_p.bin	8	size 0x500 each (3 identical copies); OK pressed
+arm9	0x020A0D8C	gfx/out/g_buttons/hx_quit_n.bin	8	size 0x500; Quit normal
+arm9	0x020A1C8C	gfx/out/g_buttons/hx_quit_p.bin	8	size 0x500; Quit pressed
+arm9	0x020A128C	gfx/out/g_buttons/hx_end_n.bin	8	size 0x500; End normal
+arm9	0x020A178C	gfx/out/g_buttons/hx_end_p.bin	8	size 0x500; End pressed
+arm9	0x020AEF28	gfx/out/g_buttons/dk_back_n.bin	8	size 0x600; Back normal; 88x24 canvas = tiles 0-23 (8 wide) + tiles 32-43 (4 wide)
+arm9	0x020AF528	gfx/out/g_buttons/dk_back_p.bin	8	size 0x600; Back pressed; 88x24 canvas = tiles 0-23 (8 wide) + tiles 32-43 (4 wide)
+arm9	0x020CE37C	gfx/out/g_buttons/notice.bin	8	size 0x600; Notice!; word is tiles 16-39 (8 wide), tiles 0-15 leaves untouched

@@ -16,6 +16,7 @@ tools/*/
 *.nds
 *.iso
 *.bin
+!gfx/out/**/*.bin
 *.cue
 *.sav
 *.srm

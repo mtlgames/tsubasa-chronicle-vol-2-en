@@ -145,9 +145,17 @@ def width(line, entry):
 
 def width_problems(entry, en):
     """Over the box's real limit; add lines per page here when boxes have a page limit."""
+    out = []
     if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+        out.append(f"over the {entry['max']} limit")
+    if entry.get("box") == "dialogue":
+        # the box shows 2 lines and does not scroll: a 3rd line before [nl][nl] draws under the frame (D0139 shot)
+        # choice rows ([flag6]..) are drawn by the choice menu, so lines from the first [flag on don't count
+        for page in re.sub(r"(\[nl\])+$", "", en.split("[flag")[0]).split("[nl][nl]"):  # [nl]s before [flag6] only separate
+            if page.count("[nl]") + 1 > 2:
+                out.append("3+ lines on one page (max 2; [nl][nl] starts a page)")
+                break
+    return out
 
 
 def story(synopsis):
@@ -467,14 +475,14 @@ def pairs(names, out, lang2=None):
                 text.append("   ...")
             e, k = entries[n], keys[n]
             text.append(f"{'>>' if k in want else '  '} {k} | {e['jp']}")
-            text.append(f"   {new.get(k, e.get('en', ''))}")
+            text.append(f"   {e.get('en') or new.get(k, '')}")  # merged script wins: later fixes live there
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
     text.append(f"## END - {len(want)} entries")  # reviewers stop after one Read pass; this tells them they did
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
     # the English each reviewed line had, so `fix --since` won't put a fix over a line edited after the review
-    shown = {k: new.get(k, entries_by_key.get(k, "")) for k in want}
+    shown = {k: entries_by_key.get(k) or new.get(k, "") for k in want}
     (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in sorted(shown.items())),
                                                    encoding="utf-8", newline="\n")
     print(f"{len(want)} entries to {out}")

@@ -1456,7 +1456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "治療費の話をしてるんじゃありません[nl]僕は息子の[nl]ケガの心配をしてるんです",
-   "en": "I'm not talking about the fee.[nl]I'm worried about my son's[nl]injury."
+   "en": "I'm not talking about the fee.[nl]I'm worried about my son's wound."
   },
   {
    "id": "D6782",
@@ -2136,7 +2136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]ファイさん[color:0]に教えてもらっていれたの[nl]チョコレートっていうのを[nl]温めた飲み物なんですって",
-   "en": "[color:3]Fai-san[color:0] taught me how to make it.[nl]It's a warm drink[nl]called chocolate, he says."
+   "en": "[color:3]Fai-san[color:0] taught me how to make it.[nl][nl]It's a warm drink called[nl]chocolate, he says."
   },
   {
    "id": "D6867",
@@ -3920,7 +3920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "…[color:6]桜都国[color:0]の[color:1]鬼児[color:0]はね[nl][nl][color:1]鬼児狩り[color:0]がまちがって[nl]一般市民を傷つけてしまわないように[nl]みな異形なの",
-   "en": "...The [color:6]Oto Country[color:0]'s [color:1]Oni[color:0],[nl][nl]so [color:1]Oni Hunters[color:0] don't[nl]accidentally hurt civilians,[nl]are all monstrous in form."
+   "en": "...[color:6]Oto Country[color:0]'s [color:1]Oni[color:0][nl]are all monstrous in form,[nl][nl]so [color:1]Oni Hunters[color:0] don't[nl]accidentally hurt civilians."
   },
   {
    "id": "D7090",

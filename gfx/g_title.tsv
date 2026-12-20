@@ -1,0 +1,4 @@
+ancg	bmp/title_credit00.ancg	gfx/out/g_title/title_credit00.ancg	1	(c)CLAMP/Kodansha /NHK/NEP; line 2 (c)ARIKA already English; tile stream edited as 1-tile-wide raster
+ancg	bmp/sys_modeselect0.ancg	gfx/out/g_title/sys_modeselect0.ancg	1	Story Mode; tile stream edited as 1-tile-wide raster
+ancg	bmp/sys_modeselect1.ancg	gfx/out/g_title/sys_modeselect1.ancg	1	Wireless Mode; tile stream edited as 1-tile-wide raster
+ancg	bmp/sys_modeselect2.ancg	gfx/out/g_title/sys_modeselect2.ancg	1	Story Mode, green selected state; tile stream edited as 1-tile-wide raster

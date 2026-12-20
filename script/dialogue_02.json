@@ -464,7 +464,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]……そのままじっとしてろ[nl][wait:30][speed:03][fx8]今すぐあの世へ送ってやる[fx8]",
-   "en": "[speed:04]...Stay right there.[nl][wait:30][speed:03][fx8]I'll send you to the next[nl]world right now![fx8]"
+   "en": "[speed:04]...Stay right there.[nl][wait:30][speed:03][fx8]I'll send you to your grave now![fx8]"
   },
   {
    "id": "D1158",
@@ -976,7 +976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（わたしが笑うと[nl][wait:10][fx4]　[color:3]小[fx4]狼くん[color:0]も笑顔を見せてくれる…）[nl]（…[color:3]小狼くん[color:0]が笑うと[nl][wait:10][fx4]　わ[fx4]たしも楽しくなる……）",
-   "en": "(When I smile,[nl][wait:10][fx4] [color:3]Sya[fx4]oran-kun[color:0] smiles back at me...)[nl](...when [color:3]Syaoran-kun[color:0] smiles,[nl][wait:10][fx4] I[fx4] feel brighter too...)"
+   "en": "(When I smile,[nl][wait:10][fx4] [color:3]Sya[fx4]oran-kun[color:0] smiles back at me...)[nl][nl](...when [color:3]Syaoran-kun[color:0] smiles,[nl][wait:10][fx4] I[fx4] feel brighter too...)"
   },
   {
    "id": "D1222",
@@ -1320,7 +1320,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お前強いな！[nl][wait:20][speed:04]けど右側の反応がちょっと遅い[nl][nl]どうかしたのか？",
-   "en": "You're strong![nl][wait:20][speed:04]But your right side's a bit slow[nl]to react.[nl][nl]What's wrong?"
+   "en": "You're strong![nl][nl][wait:20][speed:04]But your right side's a bit slow[nl]to react. What's wrong?"
   },
   {
    "id": "D1265",
@@ -1664,7 +1664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]龍王[color:0][nl][wait:20]強さをもとめて戦うのも良いですが[nl][nl]状況を見極めて[nl][wait:10]無用な敵をさけるのも[nl][nl]またひとつの強さですよ",
-   "en": "[color:3]Ryuoh[color:0],[nl][wait:20]fighting to seek strength is[nl]all well and good,[nl][nl]but sizing up the situation[nl]and avoiding needless foes,[wait:10][nl][nl]that's another kind of strength,[nl]you know."
+   "en": "[color:3]Ryuoh[color:0], [wait:20]fighting to seek[nl]strength is all well and good,[nl][nl]but sizing up the situation[nl]and avoiding needless foes,[wait:10][nl][nl]that's another kind of strength,[nl]you know."
   },
   {
    "id": "D1308",
@@ -2136,7 +2136,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]実力とは関係ないよ[nl][wait:20]あの[color:1]鬼児[color:0]、[wait:10]ヘンだったもん",
-   "en": "[speed:04]It's not about skill.[nl][wait:20]That [color:1]Oni[color:0] was[nl]weird,[wait:10] after all."
+   "en": "[speed:04]It's not about skill.[nl][wait:20]That [color:1]Oni[color:0] was weird,[wait:10] after all."
   },
   {
    "id": "D1367",
@@ -2344,7 +2344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うん、[wait:10]平気だよー[nl][wait:20]なんだか突然[color:1]鬼児[color:0]が現れてー[nl][nl]しかも戦っても再生して[nl]キリがなかったんだよねー",
-   "en": "Yeah, [wait:10]I'm fine~[nl][wait:20]An [color:1]Oni[color:0] suddenly[nl]showed up,[nl][nl]and no matter how much we[nl]fought, it kept coming back~"
+   "en": "Yeah, [wait:10]I'm fine~[nl][wait:20]An [color:1]Oni[color:0] suddenly showed up,[nl][nl]and no matter how much we[nl]fought, it kept coming back~"
   },
   {
    "id": "D1393",
@@ -2472,7 +2472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ここでは、[wait:10]ある段階以上の[color:1]鬼児[color:0]は[nl]武器でないと倒せないそうです",
-   "en": "Here, [wait:10]I hear you can't beat[nl]an [color:1]Oni[color:0] above a certain[nl]stage without a weapon."
+   "en": "Here, [wait:10]they say [color:1]Oni[color:0] past a certain[nl]stage can't be beaten unarmed."
   },
   {
    "id": "D1409",
@@ -3192,7 +3192,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]「長庵」[color:0]という店があるわ[nl][nl]地図で言うと[color:6]西の地区[color:0][nl][wait:20]古い家だから、すぐわかるはずよ[nl][nl]…他には何かある？",
-   "en": "[color:6]\"Choan\"[color:0] is a shop here.[nl][nl]On the map, it's in the[color:6] west[nl]district[color:0].[nl][wait:20]It's an old house, so you[nl]should find it easily.[nl][nl]...Anything else?"
+   "en": "[color:6]\"Choan\"[color:0] is a shop here.[nl][nl]On the map, it's in the[color:6] west[nl]district[color:0].[nl][nl][wait:20]It's an old house, so you[nl]should find it easily.[nl][nl]...Anything else?"
   },
   {
    "id": "D1499",
@@ -3304,7 +3304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ただでとは言わないわよ[nl][wait:20]私に勝ったら何かあげるわ",
-   "en": "I won't make you do it for free.[nl][wait:20]If you beat me, I'll give[nl]you something."
+   "en": "I won't make you do it for free.[nl][nl][wait:20]If you beat me, I'll give[nl]you something."
   },
   {
    "id": "D1513",
@@ -3432,7 +3432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]「桜並木の事件」[color:0]と[color:1]「新種の鬼児」[color:0]…",
-   "en": "[color:1]\"The Cherry Blossom Path[nl]Incident\"[color:0] and[color:1] \"the new kind[nl]of Oni\"[color:0]..."
+   "en": "[color:1]\"The Cherry Blossom Path Incident\"[color:0][nl]and[color:1] \"the new kind of Oni\"[color:0]..."
   },
   {
    "id": "D1529",
@@ -3472,7 +3472,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "まずは武器だ[nl][wait:20]素手じゃ倒せないとわかった以上[nl][nl]お前が武器を使えるように[nl]なることが最優先だろ",
-   "en": "First, weapons.[nl][wait:20]Now that we know you can't[nl]beat them barehanded,[nl][nl]getting you able to use a[nl]weapon comes first."
+   "en": "First, weapons.[nl][wait:20]You can't beat 'em barehanded,[nl][nl]so getting you able to use a[nl]weapon comes first."
   },
   {
    "id": "D1534",
@@ -3776,7 +3776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ふぉふぉふぉ……[nl][wait:20]この商売長いでな[nl][nl]剣の名は[color:1]「蒼氷」[nl]（そうひ）[color:0]という",
-   "en": "Foofoofoo...[nl][wait:20]I've been in this trade a[nl]long time, you see.[nl][nl]This blade is called[color:1] \"Souhi\"[color:0]."
+   "en": "Foofoofoo... [wait:20]I've been in[nl]this trade a long time, you see.[nl][nl]This blade is called[color:1] \"Souhi\"[color:0]."
   },
   {
    "id": "D1572",
@@ -3952,7 +3952,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]でも……[nl][wait:20]おれは刀剣には詳しくありませんが[nl][nl]これがすごい剣だってことは[nl]わかります",
-   "en": "[speed:04]But...[nl][wait:20]I don't know much about[nl]swords,[nl][nl]but I can tell this is an[nl]amazing blade."
+   "en": "[speed:04]But...[nl][wait:20]I don't know much about swords,[nl][nl]but I can tell this is an[nl]amazing blade."
   },
   {
    "id": "D1594",
@@ -4064,7 +4064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "さて、[wait:10]始めるか[nl][wait:20]そいつを抜くためにすべきことを",
-   "en": "Now, [wait:10]let's begin.[nl][wait:20]What you need to do to[nl]draw that sword."
+   "en": "Now, [wait:10]let's begin--[wait:20]what you[nl]need to do to draw that sword."
   },
   {
    "id": "D1608",
@@ -4176,7 +4176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "たしかにお前は[nl][wait:10]右の反応が遅れがちだ[nl][nl]だが反面[nl][wait:10]気配だけを察知して動くせいで[nl][nl]時々だが左よりも速く反応できる[nl][wait:20]しかし左は視覚に頼りすぎている",
-   "en": "It's true that you[nl][wait:10]tend to react late on the right.[nl][nl]But on the other hand, since[nl]you act only by sensing the[nl][nl]presence,[wait:10] sometimes you can[nl]react faster than the left.[nl][wait:20]However, the left uses[nl]sight too much."
+   "en": "It's true that you[nl][wait:10]tend to react late on the right.[nl][nl]But on the other hand, since you[nl]act only by sensing presence,[wait:10][nl][nl]sometimes you can react faster[nl]than the left.[nl][nl][wait:20]However, the left uses[nl]sight too much."
   },
   {
    "id": "D1622",
@@ -4384,7 +4384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]でも、[wait:10]こういうのが置いてあると[nl][wait:10]お店の雰囲気が良くなるでしょー？",
-   "en": "[speed:04]But [wait:10]having something like this[nl]around [wait:10]makes the shop feel[nl]nicer, right~?"
+   "en": "[speed:04]But [wait:10]having something like this[nl]around [wait:10]livens up the shop, right~?"
   },
   {
    "id": "D1648",
@@ -4440,7 +4440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]サクラちゃん[color:0][nl][wait:10]いつもよりがんばってるみたいだねー",
-   "en": "[color:3]Sakura-chan[color:0][nl][wait:10]seems to be working harder[nl]than usual today~"
+   "en": "[color:3]Sakura-chan[color:0] [wait:10]seems to be[nl]working harder than usual today~"
   },
   {
    "id": "D1655",
@@ -4664,7 +4664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい[nl][wait:10][color:3]ファイさん[color:0]も気をつけて下さい",
-   "en": "Okay.[nl][wait:10]Please take care too,[nl][color:3]Fai-san[color:0]."
+   "en": "Okay.[nl][wait:10]Please take care too, [color:3]Fai-san[color:0]."
   },
   {
    "id": "D1683",
@@ -4784,7 +4784,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いいピアノね[nl][wait:20]飾りにしておくのはもったいないわ",
-   "en": "What a nice piano.[nl][wait:20]It's a shame to leave it[nl]just as decoration."
+   "en": "What a nice piano.[nl][wait:20]It's wasted as mere decoration."
   },
   {
    "id": "D1698",
@@ -4896,7 +4896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "なぜここにいるの？[nl][wait:20]これからどこへ行こうとしているの？",
-   "en": "Why are you here?[nl][wait:20]Where are you going from[nl]now on?"
+   "en": "Why are you here?[nl][wait:20]Where are you going from now on?"
   },
   {
    "id": "D1712",
@@ -5264,7 +5264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ガキはそんなことしてる場合じゃねぇ[wait:20]早く剣を使えるようにならねぇとな",
-   "en": "The kid's got no time for that.[nl][wait:20]He needs to learn to use a[nl]sword, fast."
+   "en": "The kid's got no time for that.[nl][wait:20]He needs to learn the sword, fast."
   },
   {
    "id": "D1758",
@@ -5416,7 +5416,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だから、ついでに見てこようよ[nl][wait:20][color:1]試練[color:0]ならオレがいないとだめでしょー",
-   "en": "So let's check it out while we're[nl]at it.[wait:20] A [color:1]Trial[color:0] needs me[nl]there, right~?"
+   "en": "So let's check it out while we're[nl]at it.[nl][nl][wait:20]A [color:1]Trial[color:0] needs me there, right~?"
   },
   {
    "id": "D1777",
@@ -5552,7 +5552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "大丈夫だよ[nl][wait:20][color:1]鬼児[color:0]は[color:1]鬼児狩り[color:0]しか襲わないから",
-   "en": "It's okay.[nl][wait:20][color:1]Oni[color:0] only attack[nl][color:1]Oni Hunters[color:0]."
+   "en": "It's okay.[nl][wait:20][color:1]Oni[color:0] only attack [color:1]Oni Hunters[color:0]."
   },
   {
    "id": "D1794",
@@ -5592,7 +5592,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]さてさて[nl][wait:10][color:3]ワンココンビ[color:0]の今日の予定は？",
-   "en": "[speed:04]So then,[nl][wait:10]what's on today's schedule[nl]for the [color:3]puppy duo[color:0]?"
+   "en": "[speed:04]So then, [wait:10]what's on the[nl][color:3]puppy duo[color:0]'s schedule today?"
   },
   {
    "id": "D1799",
@@ -5736,7 +5736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そいつで目隠しをして[nl][wait:10]そのまま店まで帰ってこい",
-   "en": "Blindfold yourself with it[nl][wait:10]and come back to the shop[nl]just like that."
+   "en": "Blindfold yourself with it[nl][wait:10]and return to the shop that way."
   },
   {
    "id": "D1817",
@@ -5792,7 +5792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "今まで素手で戦ってきたんだ[nl][wait:20]まず、[wait:10]剣を持つってことに慣れろ",
-   "en": "You've fought barehanded[nl]until now.[wait:20] First, [wait:10]get used[nl]to holding a sword."
+   "en": "You've fought barehanded till now.[nl][wait:20]First, [wait:10]get used to a sword."
   },
   {
    "id": "D1824",
@@ -5872,7 +5872,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うん、[wait:10]大丈夫[nl][wait:20][color:3]サクラちゃん[color:0]こそ重くない？",
-   "en": "Yeah, [wait:10]I'm fine.[nl][wait:20][color:3]Sakura-chan[color:0], isn't it[nl]heavy for you?"
+   "en": "Yeah, [wait:10]I'm fine.[nl][nl][wait:20][color:3]Sakura-chan[color:0], isn't it[nl]heavy for you?"
   },
   {
    "id": "D1834",
@@ -7640,7 +7640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]もうちょっとで[nl]あいつにやられるとこだったんだぞ！[nl]何でこんなことしてたんだ！？",
-   "en": "[speed:03]You almost got yourself[nl]killed by that thing![nl]Why were you doing that!?"
+   "en": "[speed:03]You almost got yourself[nl]killed by that thing![nl][nl]Why were you doing that!?"
   },
   {
    "id": "D2055",

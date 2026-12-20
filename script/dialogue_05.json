@@ -352,7 +352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わからん…[nl][wait:20]せやけど、これだけ聞きまわって[nl][nl]黒い影の[color:1]巧断[color:0]が[nl]誰の[color:1]巧断[color:0]かわからんのはおかしい[nl][nl]たまに外国から来るやつもおるけど[nl]最近来たのは[color:3]黒網[color:0]ぐらいやしな",
-   "en": "I don't know...[nl][wait:20]But we've asked around[nl]this much.[nl][nl]The black shadow [color:1]kudan[color:0]... odd that[nl]nobody knows whose [color:1]kudan[color:0] it is.[nl][nl]Some folks do come from abroad,[nl]but lately only [color:3]Kurogane[color:0] has."
+   "en": "I don't know...[nl][wait:20]But we've asked around this much.[nl][nl]The black shadow [color:1]kudan[color:0]... odd that[nl]nobody knows whose [color:1]kudan[color:0] it is.[nl][nl]Some folks do come from abroad,[nl]but lately only [color:3]Kurogane[color:0] has."
   },
   {
    "id": "D4444",
@@ -2728,7 +2728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あ、[wait:10]服も[color:6]ナユタヤ国[color:0]の服に変わってる[wait:20]これも記憶の世界だからなのかな？",
-   "en": "Oh,[wait:10] my clothes changed to[nl][color:6]Nayutaya Country[color:0] ones too.[wait:20][nl]Because it's a memory world?"
+   "en": "Oh,[wait:10] my clothes changed to[nl][color:6]Nayutaya Country[color:0] ones too.[wait:20][nl][nl]Because it's a memory world?"
   },
   {
    "id": "D4741",
@@ -3048,7 +3048,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "いや……[nl][wait:20]前はすごく平和な町だったんだ[nl][nl]でも最近、秘術師の親子が[nl]怪物を連れてこの町にやってきて…[nl][nl]あっという間に前の領主様を追い出し[color:6]城[color:0]を乗っ取ってしまったんだ",
-   "en": "No...[nl][wait:20]It used to be a very[nl]peaceful town.[nl][nl]But recently a sorcerer and[nl]his son brought a monster here...[nl][nl]They quickly drove out the[nl]old Lord and took over the [color:6]Castle[color:0]."
+   "en": "No... [wait:20]It used to be a[nl]very peaceful town.[nl][nl]But recently a sorcerer and[nl]his son brought a monster here...[nl][nl]They quickly drove out the[nl]old Lord and took over the [color:6]Castle[color:0]."
   },
   {
    "id": "D4781",
@@ -3080,7 +3080,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、私はあきらめない[nl][wait:20]きっとこの町にも[color:3]密偵衆[color:0]が来てくれる[nl]その時は、[wait:10]きっと[nl][wait:20]この町を取りもどしてみせる！",
-   "en": "But I won't give up.[wait:20] I'm sure[nl][color:3]Secret Agents[color:0] will come here too.[nl]And then,[wait:10] I will surely[nl][wait:20]take this town back!"
+   "en": "But I won't give up.[wait:20] I'm sure[nl][color:3]Secret Agents[color:0] will come here too.[nl][nl]And then,[wait:10] I will surely[nl][wait:20]take this town back!"
   },
   {
    "id": "D4785",
@@ -4360,7 +4360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それではお前たちも術が使えぬな[nl][nl]術を解けば私の秘術世界に落ちる…",
-   "en": "Then none of you can use arts.[nl][nl]If you release the technique,[nl]you'll fall into my secret-art[nl]world..."
+   "en": "Then none of you can use arts.[nl][nl]Release the technique, and you'll[nl]fall into my secret-art world..."
   },
   {
    "id": "D4945",

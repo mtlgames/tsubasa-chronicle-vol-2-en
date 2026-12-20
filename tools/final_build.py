@@ -237,6 +237,26 @@ def build_final(out_path=OUT_DEFAULT, verbose=True):
         font[g * 18:(g + 1) * 18] = orig_font[g * 18:(g + 1) * 18]
     arm9[engfont.FONT_OFFSET:engfont.FONT_OFFSET + engfont.FONT_BYTES] = font
 
+    # Redrawn graphics text: gfx/<group>.tsv rows `kind key file tiles_w note` (docs/graphics-brief.md).
+    n_gfx = 0
+    for tsv in sorted((ROOT / "gfx").glob("*.tsv")):
+        for line in tsv.read_text(encoding="utf-8").splitlines():
+            cols = line.split("\t")
+            if len(cols) < 3 or cols[0] not in ("ancg", "arm9"):
+                continue  # header / comment rows
+            kind, key, path = cols[0], cols[1].strip(), ROOT / cols[2].strip()
+            data = path.read_bytes()
+            if kind == "arm9":
+                off = int(key, 16) - 0x02000000
+                if arm9[off:off + len(data)] != orig_arm9[off:off + len(data)]:
+                    raise ValueError(f"{tsv.name}: arm9 {key} overlaps an earlier edit")
+                arm9[off:off + len(data)] = data
+            else:
+                rom.files[rom.filenames.idOf(key)] = data
+            n_gfx += 1
+    if verbose:
+        print(f"  graphics: {n_gfx} rows applied")
+
     rom.arm9 = bytes(arm9)
     rom.arm9OverlayTable = bytes(ovt)
     for fid in range(11):

@@ -23,6 +23,7 @@ RULES = [
     (None, r"\bSouma\b", "Soma"),
     ("空汰", r"\bSouta\b", "Sorata"),
     (None, r"\bOuto\b", "Oto"),
+    ("黒わん", r"\bKuro-wan-woof\b", "Kuro-wan-wan"),
     ("黒わん", r"\bKuro-(?:pup|puppy|woof|wanko|wanta|wanwan)\b", "Kuro-wan"),
     ("龍王", r"\bRyu(?:o|ou|uou)\b", "Ryuoh"),
     ("織葉", r"\bOruha\b", "Oriha"),

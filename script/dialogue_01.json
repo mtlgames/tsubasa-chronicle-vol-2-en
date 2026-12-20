@@ -120,7 +120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]ジェイド国[color:0]に落ちた[color:1]羽根[color:0]は[nl][color:6]クロウ国[color:0]の姫の元にもどりました",
-   "en": "[color:6]Jade Country[color:0]'s fallen [color:1]feather[color:0][nl]has returned to the princess[nl]of [color:6]Clow Country[color:0]."
+   "en": "[color:6]Jade Country[color:0]'s fallen [color:1]feather[color:0][nl][nl]has returned to the princess[nl]of [color:6]Clow Country[color:0]."
   },
   {
    "id": "D0015",
@@ -232,7 +232,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]その[color:1]羽根[color:0]は姫の心です[nl][nl][speed:05]そして[wait:20]…飛び散った心は[nl][wait:30]すでにこの世界には無い……",
-   "en": "[speed:04]That [color:1]feather[color:0] is the princess's[nl]heart.[nl][nl][speed:05]And...[wait:20]the scattered[nl]heart is no longer in[nl][wait:30]this world..."
+   "en": "[speed:04]That [color:1]feather[color:0] is the princess's[nl]heart.[nl][nl][speed:05]And...[wait:20]the scattered heart[nl]is no longer in [wait:30]this world..."
   },
   {
    "id": "D0029",
@@ -728,7 +728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "この競技の基本ルールは[nl]ジャンケンと同じです[nl][nl]まず、４枚の[color:4]カード[color:0]の中から[nl]ジャンケンで出す[color:4]カード[color:0]を決めます",
-   "en": "The basic rules are the same as[nl]rock-paper-scissors.[nl][nl]First, from four [color:4]cards[color:0], you[nl]pick the [color:4]card[color:0] to play with[nl]rock-paper-scissors."
+   "en": "The basic rules are the same as[nl]rock-paper-scissors.[nl][nl]First, from your four [color:4]cards[color:0], pick[nl]the [color:4]card[color:0] for rock-paper-scissors."
   },
   {
    "id": "D0091",
@@ -760,7 +760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "自分の[color:4]カード[color:0]からジャンケンで出す[nl][color:4]カード[color:0]を１枚選んでタッチすると",
-   "en": "Pick the [color:4]card[color:0] to play with RPS[nl]from your own [color:4]cards[color:0] and[nl]touch it, then..."
+   "en": "Pick one of your [color:4]cards[color:0] as the[nl][color:4]card[color:0] for RPS and touch it, then..."
   },
   {
    "id": "D0095",
@@ -792,7 +792,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ジャンケンで勝つと攻撃ができて[nl]先に相手のＨＰを０にしたら勝ちです",
-   "en": "Win at rock-paper-scissors and[nl]you can attack.[nl]Reduce your opponent's HP to[nl]0 first to win."
+   "en": "Win at rock-paper-scissors and[nl]you can attack.[nl][nl]Reduce your opponent's HP to[nl]0 first to win."
   },
   {
    "id": "D0099",
@@ -976,7 +976,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]それはいけないわ！[fx8][nl][wait:20][fx8][color:6]市役所[color:0]にお連れしなければ！[fx8]",
-   "en": "[speed:03][fx8]Oh, that won't do![fx8][nl][wait:20][fx8]I must take you to[nl]the [color:6]City Hall[color:0]![fx8]"
+   "en": "[speed:03][fx8]Oh, that won't do![fx8][nl][wait:20][fx8]I must take you to the [color:6]City Hall[color:0]![fx8]"
   },
   {
    "id": "D0122",
@@ -1072,7 +1072,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "んじゃ[nl][wait:10]オレがみんなの分も書いとくねー",
-   "en": "Then[nl][wait:10]I'll write down everyone's[nl]names for you~"
+   "en": "Then [wait:10]I'll write down everyone's[nl]names for you~"
   },
   {
    "id": "D0134",
@@ -1120,7 +1120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あはは[nl][wait:10]オレ、[wait:10]この国の字わかんないやー",
-   "en": "Ahaha.[nl][wait:10]I,[wait:10] I can't read this[nl]country's writing at all~"
+   "en": "Ahaha. [wait:10]I,[wait:10] I can't read[nl]this country's writing at all~"
   },
   {
    "id": "D0140",
@@ -1264,7 +1264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx8][color:3]黒わんわ〜ん[color:0][fx8][nl][wait:20]そこの荷物もってきてー",
-   "en": "[fx8][color:3]Kuro-wan-woof[color:0]![fx8][nl][wait:20]Bring that luggage over here~"
+   "en": "[fx8][color:3]Kuro-wan-wan[color:0]![fx8][nl][wait:20]Bring that luggage over here~"
   },
   {
    "id": "D0158",
@@ -1424,7 +1424,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あはは[nl][wait:20]オススメだし大丈夫でしょー",
-   "en": "Ahaha.[nl][wait:20]It's recommended, so it's[nl]probably fine~"
+   "en": "Ahaha. [wait:20]It's recommended,[nl]so it's probably fine~"
   },
   {
    "id": "D0178",
@@ -1440,7 +1440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "登録いたしましたので[nl][wait:10]物件の鍵と地図をおわたしいたします[nl]地図には場所を印しておきました",
-   "en": "You are registered.[nl][wait:10]Here are the key and map.[nl]I have marked the location on[nl]the map."
+   "en": "You are registered.[nl][wait:10]Here are the key and map.[nl][nl]I have marked the location on[nl]the map."
   },
   {
    "id": "D0180",
@@ -1680,7 +1680,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:4]ダブルアタック[color:0]ばかりすると[nl]相手より[color:4]カード[color:0]を多く使います",
-   "en": "If you use [color:4]Double Attack[color:0] all[nl]the time, you use more [color:4]cards[color:0][nl]than your opponent."
+   "en": "If you always use [color:4]Double Attack[color:0],[nl]you use more [color:4]cards[color:0] than your foe."
   },
   {
    "id": "D0210",
@@ -1864,7 +1864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "下にある[color:4]デッキ編集ボタン[color:0]を押すと[nl][color:4]デッキ編集画面[color:0]に移動します",
-   "en": "press the [color:4]Deck Edit button[color:0][nl]below to open the[nl][color:4]Deck Edit screen[color:0]."
+   "en": "press the [color:4]Deck Edit button[color:0] below[nl]to open the [color:4]Deck Edit screen[color:0]."
   },
   {
    "id": "D0233",
@@ -1880,7 +1880,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:4]デッキ編集画面[color:0]に入ったら[nl]左側の持ち物[color:4]カード[color:0]をタッチすると",
-   "en": "Once in the [color:4]Deck Edit screen[color:0],[nl]touch a [color:4]card[color:0] in your bag on[nl]the left,"
+   "en": "On the [color:4]Deck Edit screen[color:0], touch[nl]a [color:4]card[color:0] in your bag on the left,"
   },
   {
    "id": "D0235",
@@ -2296,7 +2296,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:4]知世カード[color:0]は[nl]引いた時に…[nl][nl]１ターンの間、相手の[color:4]カード[color:0]の[nl]攻撃力と防御力を半分にする",
-   "en": "When you draw the[nl][color:4]Tomoyo Card[color:0]...[nl][nl]for one turn, the opponent's[nl][color:4]cards[color:0] have their attack and[nl]defense halved."
+   "en": "When you draw the[nl][color:4]Tomoyo Card[color:0]...[nl][nl]it halves the attack and defense[nl]of enemy [color:4]cards[color:0] for one turn."
   },
   {
    "id": "D0287",
@@ -2304,7 +2304,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:4]チィカード[color:0]は[nl][color:4]ダブルアタック[color:0]の時に…[nl][nl]全部の[color:4]カード[color:0]と[nl][color:4]ダブルアタック[color:0]ができて",
-   "en": "The [color:4]Chii Card[color:0], on a[nl][color:4]Double Attack[color:0]...[nl]lets you Double Attack with[nl]every [color:4]card[color:0], and your[nl][color:4]Double Attack[color:0] gets:"
+   "en": "The [color:4]Chii Card[color:0], on a[nl][color:4]Double Attack[color:0]...[nl][nl]lets you Double Attack with every[nl][color:4]card[color:0], and your [color:4]Double Attack[color:0] gets:"
   },
   {
    "id": "D0288",
@@ -2352,7 +2352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "下の欄に書いてある特別な効果を[nl]発揮する強力な[color:4]カード[color:0]だよ",
-   "en": "it shows the special effect in[nl]the lower field. They are powerful[nl][color:4]cards[color:0]!"
+   "en": "it shows the special effect in[nl]the lower field.[nl][nl]They are powerful [color:4]cards[color:0]!"
   },
   {
    "id": "D0294",
@@ -2368,7 +2368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それに、この[color:4]特殊能力[color:0]ってね[nl][wait:10][color:4]成長タイプ[color:0]によってちがうみたい！",
-   "en": "And these [color:4]Special Abilities[color:0][nl][wait:10]seem to differ by[nl][color:4]Growth Type[color:0]!"
+   "en": "And these [color:4]Special Abilities[color:0][nl][wait:10]seem to differ by [color:4]Growth Type[color:0]!"
   },
   {
    "id": "D0296",
@@ -2384,7 +2384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:4]カード[color:0]の[color:4]成長タイプ[color:0]は全部で[nl]４つのタイプがあるの！",
-   "en": "The [color:4]Growth Types[color:0] of your[nl][color:4]cards[color:0] come in[nl]four kinds in all!"
+   "en": "The [color:4]Growth Types[color:0] of your [color:4]cards[color:0][nl]come in four kinds in all!"
   },
   {
    "id": "D0298",
@@ -2808,7 +2808,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "お仕事探しのついでに[nl][color:6]市役所[color:0]のおねえさんに聞いてみよー",
-   "en": "While we look for work,[nl]let's ask the lady at the[nl][color:6]City Hall[color:0]~"
+   "en": "While we look for work, let's ask[nl]the lady at the [color:6]City Hall[color:0]~"
   },
   {
    "id": "D0351",
@@ -2856,7 +2856,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]黒わんわ〜ん[color:0][nl][wait:10]おとなしく待ってるんだよー",
-   "en": "[color:3]Kuro-wan-woof~[color:0][nl][wait:10]Be good and wait here~"
+   "en": "[color:3]Kuro-wan-wan~[color:0][nl][wait:10]Be good and wait here~"
   },
   {
    "id": "D0357",
@@ -2864,7 +2864,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]てめー！[fx8][nl][fx8]その呼び方やめろっつってんだろ！[fx8]",
-   "en": "[speed:03][fx8]You![fx8][nl][fx8]I told you to stop[nl]calling me that![fx8]"
+   "en": "[speed:03][fx8]You![fx8][nl][fx8]I told ya to stop calling me that![fx8]"
   },
   {
    "id": "D0358",
@@ -3032,7 +3032,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "彼らは[color:1]鬼児狩り[color:0]と呼ばれる[nl][color:1]鬼児[color:0]専門のハンターで[nl][nl][color:1]鬼児[color:0]を倒して収入を得ています[nl][nl]強い[color:1]鬼児[color:0]を倒せば倒すほど[nl]得られるお金は高額になります",
-   "en": "They are the [color:1]Oni Hunters[color:0],[nl]hunters who specialize in[nl][color:1]Oni[color:0].[nl][nl]They make their living by[nl]defeating [color:1]Oni[color:0].[nl][nl]The stronger the [color:1]Oni[color:0] you beat,[nl]the bigger the reward."
+   "en": "They are the [color:1]Oni Hunters[color:0],[nl]hunters who specialize in [color:1]Oni[color:0].[nl][nl]They make their living by[nl]defeating [color:1]Oni[color:0].[nl][nl]The stronger the [color:1]Oni[color:0] you beat,[nl]the bigger the reward."
   },
   {
    "id": "D0379",
@@ -3072,7 +3072,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "その仕事は[nl]情報を得るのに有利ですか？[nl][nl]探しているものがあるんです[nl][nl]だからできるだけ[nl]この国のいろんな情報を[nl][nl]知ることができる仕事がいいんです",
-   "en": "Is that job good for getting[nl]information?[nl][nl]We are looking for something.[nl]So we want a job that lets us[nl]learn as much as possible[nl][nl]about this country."
+   "en": "Is that job good for getting[nl]information?[nl][nl]We are looking for something.[nl][nl]So we want a job that lets us[nl]learn as much as possible[nl][nl]about this country."
   },
   {
    "id": "D0384",
@@ -3184,7 +3184,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それでは[color:1]鬼児狩り[color:0]登録しておきます[nl][wait:20]あなたはどうなさいますか？",
-   "en": "Then I will register you as[nl][color:1]Oni Hunters[color:0].[nl][wait:20]And what will you do?"
+   "en": "Then I will register you as[nl][color:1]Oni Hunters[color:0].[nl][nl][wait:20]And what will you do?"
   },
   {
    "id": "D0398",
@@ -3264,7 +3264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "喫茶店経営です[nl][wait:20]自由なペースで働けて[nl][nl]来店した方に情報も聞けるので[nl]最適だと思います",
-   "en": "Running a cafe.[nl][wait:20]You can work at your own[nl]pace,[nl][nl]and hear info from customers,[nl]so I think it is perfect."
+   "en": "Running a cafe.[nl][wait:20]You can work at your own pace,[nl][nl]and hear info from customers,[nl]so I think it is perfect."
   },
   {
    "id": "D0408",
@@ -3376,7 +3376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "その花は桜と言って[nl][wait:10][color:6]桜都国[color:0]各所で咲いている花です",
-   "en": "That flower is called sakura,[nl][wait:10]and it blooms all over[nl][color:6]Oto Country[color:0]."
+   "en": "That flower is called sakura,[nl][wait:10]and blooms all over [color:6]Oto Country[color:0]."
   },
   {
    "id": "D0422",
@@ -3384,7 +3384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[fx16]へー[fx16][nl][wait:20][color:3]サクラちゃん[color:0]と同じ名前なんだねー",
-   "en": "[fx16]Ooh~[fx16][nl][wait:20]It has the same name as[nl][color:3]Sakura-chan[color:0]~"
+   "en": "[fx16]Ooh~[fx16][nl][wait:20]It's the same name as [color:3]Sakura-chan[color:0]~"
   },
   {
    "id": "D0423",
@@ -3496,7 +3496,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "本登録が済むまでは[color:1]鬼児[color:0]を倒したら[nl]札を[color:6]市役所[color:0]にお持ち下さい[nl][nl]こちらで報奨金を振り込みます",
-   "en": "Until full registration, after[nl]defeating [color:1]Oni[color:0], bring the card to[nl]the [color:6]City Hall[color:0].[nl][nl]We will credit the reward here."
+   "en": "Until full registration, after[nl]defeating [color:1]Oni[color:0], bring the card[nl][nl]to the [color:6]City Hall[color:0].[nl]We will credit the reward here."
   },
   {
    "id": "D0437",
@@ -3624,7 +3624,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]黒るん[color:0]のそれ、[wait:10]おもしろい服だよねー[wait:20]どう着るかさっぱりわかんないや",
-   "en": "[color:3]Kuro-run[color:0]'s outfit is funny,[wait:10][nl]and I have no idea how to[nl]wear it[wait:20] at all~"
+   "en": "[color:3]Kuro-run[color:0]'s outfit is funny,[wait:10][nl]no idea how to wear it[wait:20] at all~"
   },
   {
    "id": "D0453",
@@ -6112,7 +6112,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "んー、[wait:10][color:3]小狼くん[color:0]がちみっとねー[nl][wait:30]心配？",
-   "en": "Hmm, [wait:10][color:3]Syaoran-kun[color:0] got a teeny[nl]bit hurt~[nl][wait:30]Worried?"
+   "en": "Hmm, [wait:10][color:3]Syaoran-kun[color:0] got a teeny bit[nl]hurt~ [wait:30]Worried?"
   },
   {
    "id": "D0764",
@@ -8280,7 +8280,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:6]桜ヶ池[color:0]で起きている事故のことを[nl][color:6]情報屋[color:0]に聞いて、調べていたんです[nl][nl]そしたら池に落ちてしまって[nl][wait:20]それで…",
-   "en": "We asked the [color:6]information broker[color:0][nl]about the accidents at [color:6]Sakura Pond[color:0][nl]and were investigating them.[nl][nl]Then someone fell into the pond,[nl][wait:20]and so..."
+   "en": "We asked the [color:6]information broker[color:0][nl]about the accidents at [color:6]Sakura Pond[color:0][nl][nl]and were investigating them.[nl][nl]Then someone fell into the pond,[nl][wait:20]and so..."
   },
   {
    "id": "D1035",
@@ -8352,7 +8352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そして、[color:1]試練[color:0]を達成すると[nl][wait:10]次の[color:1]試練[color:0]を受ける資格を得ます",
-   "en": "And when you complete a [color:1]Trial[color:0],[nl][wait:10]you earn the right to take[nl]the next [color:1]Trial[color:0]."
+   "en": "And when you complete a [color:1]Trial[color:0],[nl][wait:10]you qualify for the next [color:1]Trial[color:0]."
   },
   {
    "id": "D1044",
@@ -8384,7 +8384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]職業登録に行ったのはお前らだろ[nl][wait:20]聞いてなかったのか？",
-   "en": "[speed:03]You're the ones who went[nl]to register, right?[nl][wait:20]Weren't you listening?"
+   "en": "[speed:03]You guys went to register, right?[nl][wait:20]Weren't you listening?"
   },
   {
    "id": "D1048",
@@ -8664,7 +8664,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]忘れんな！[fx8][nl][wait:10]そういうことは早く説明しておけ！",
-   "en": "[speed:03][fx8]Don't forget![fx8][nl][wait:10]You should have explained[nl]that sooner!"
+   "en": "[speed:03][fx8]Don't forget![fx8][nl][wait:10]Explain stuff like that sooner!"
   },
   {
    "id": "D1083",
@@ -8704,7 +8704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04][color:6]情報屋[color:0]から[color:6]桜ヶ池[color:0]で[nl]事故が多発していると聞いて[nl][nl]行ってみたんです",
-   "en": "[speed:04]We heard from the [color:6]information[nl]broker[color:0] that many accidents were[nl]happening at [color:6]Sakura Pond[color:0],[nl][nl]so we went to look."
+   "en": "[speed:04]The [color:6]information broker[color:0] told us[nl]of many accidents at [color:6]Sakura Pond[color:0],[nl][nl]so we went to look."
   },
   {
    "id": "D1088",

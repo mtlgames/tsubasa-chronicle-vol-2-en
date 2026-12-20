@@ -16,7 +16,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ってことは[nl][wait:10]こういうことも考えられないかなぁー[nl][color:1]新種の鬼児[color:0]と[color:1]イの一の鬼児[color:0]は[nl][wait:10]実は同じ存在だった……[wait:30]みたいな",
-   "en": "Which means[nl][wait:10]maybe it could be like this~[nl]The [color:1]new Oni[color:0] and the [color:1]I-1 Oni[color:0][nl][wait:10]are the same being...[wait:30]sort of?"
+   "en": "Which means[nl][wait:10]maybe it could be like this~[nl][nl]The [color:1]new Oni[color:0] and the [color:1]I-1 Oni[color:0][nl][wait:10]are the same being...[wait:30]sort of?"
   },
   {
    "id": "D2202",
@@ -176,7 +176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "詳しいことは言えません[nl][wait:20]でも、あの[color:1]鬼児[color:0]といっしょにいた人は[nl]おれの知ってる人かもしれない……",
-   "en": "I can't say much.[nl][wait:20]But the person with that [color:1]Oni[color:0][nl]might be someone I know..."
+   "en": "I can't say much.[nl][nl][wait:20]But the person with that [color:1]Oni[color:0][nl]might be someone I know..."
   },
   {
    "id": "D2222",
@@ -3280,7 +3280,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "しかも[color:1]新種の鬼児[color:0]は[color:1]干渉する者[color:0]……[nl][wait:20]つまり、[wait:10]よそから来た存在です",
-   "en": "Moreover, the [color:1]new-type Oni[color:0] is[nl][color:1]an Interloper[color:0]...[nl][wait:20]In other words,[wait:10] an outsider."
+   "en": "Moreover, the [color:1]new-type Oni[color:0] is[nl][color:1]an Interloper[color:0]...[nl][nl][wait:20]In other words,[wait:10] an outsider."
   },
   {
    "id": "D2610",
@@ -5288,7 +5288,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "はい…[nl][wait:20]そのためにパークは営業を停止して[nl][nl]来園客のみなさまに[nl]避難をしていただいたところです",
-   "en": "Yes...[nl][wait:20]Because of that, the park has[nl]stopped operating,[nl][nl]and we have had all visitors[nl]evacuate."
+   "en": "Yes... [wait:20]Because of that, the[nl]park has stopped operating,[nl][nl]and we have had all visitors[nl]evacuate."
   },
   {
    "id": "D2861",
@@ -7592,7 +7592,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "みなさん、[wait:10]この[color:6]フェアリーパーク[color:0]を…[nl][wait:20]いいえ……[nl][nl]この[color:6]エドニス国[color:0]を[nl][color:1]鬼児[color:0]の脅威から救って下さい",
-   "en": "Everyone,[wait:10] please save this[nl][color:6]Fairy Park[color:0]...[nl][wait:20]No...[nl][nl]save this [color:6]Edonis Country[color:0][nl]from the threat of the [color:1]Oni[color:0]."
+   "en": "Everyone,[wait:10] please save this[nl][color:6]Fairy Park[color:0]... [wait:20]No...[nl][nl]save this [color:6]Edonis Country[color:0][nl]from the threat of the [color:1]Oni[color:0]."
   },
   {
    "id": "D3149",
@@ -8160,7 +8160,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[close:170][fx8]モコナ・モドキ・も・ドッキ[wait:03]ドキ[fx8][nl][wait:30][fx16]ぷう！[fx16]",
-   "en": "[close:170][fx8]Mokona Modoki's heart[wait:03] goes[nl]thump-thump![fx8][nl][wait:30][fx16]Puu![fx16]"
+   "en": "[close:170][fx8]Mokona Modoki's heart[wait:03] goes[nl]thump-thump![fx8] [wait:30][fx16]Puu![fx16]"
   },
   {
    "id": "D3220",

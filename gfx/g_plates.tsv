@@ -1,0 +1,9 @@
+arm9	0x020A218C	gfx/out/g_plates/sheetA.bin	4	size 0x6000; nameplates, 64x16 plates = 2 sprites of 4x2 tiles
+arm9	0x020C7788	gfx/out/g_plates/sheetA.bin	4	size 0x6000; nameplates, 64x16 plates = 2 sprites of 4x2 tiles
+arm9	0x020EBE04	gfx/out/g_plates/sheetA.bin	4	size 0x6000; nameplates, 64x16 plates = 2 sprites of 4x2 tiles
+arm9	0x0212E5A4	gfx/out/g_plates/sheetA.bin	4	size 0x6000; nameplates, 64x16 plates = 2 sprites of 4x2 tiles
+arm9	0x020A818C	gfx/out/g_plates/sheetB.bin	4	size 0x6000; nameplates, 64x16 plates = 2 sprites of 4x2 tiles
+arm9	0x020BB788	gfx/out/g_plates/sheetB.bin	4	size 0x6000; nameplates, 64x16 plates = 2 sprites of 4x2 tiles
+arm9	0x020F1E04	gfx/out/g_plates/sheetB.bin	4	size 0x6000; nameplates, 64x16 plates = 2 sprites of 4x2 tiles
+arm9	0x021345A4	gfx/out/g_plates/sheetB.bin	4	size 0x6000; nameplates, 64x16 plates = 2 sprites of 4x2 tiles
+arm9	0x020B9788	gfx/out/g_plates/sheetC.bin	4	size 0x2000; country plates, sprites of 4x2 tiles
