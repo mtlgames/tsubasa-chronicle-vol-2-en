@@ -158,11 +158,36 @@ def load_rgb(stem):
     return gfx.render_tiles(payload, pal, bpp, 32), pal, bpp
 
 
-def save_rgb(stem, im, pal, bpp):
+def save_rgb(stem, im, pal, bpp, compress=False):
     png, out = OUT / (stem + ".png"), OUT / (stem + ".ancg")
     im.save(png)
-    subprocess.run([sys.executable, "-X", "utf8", str(HERE / "gfx.py"), "import-ancg", "bmp/%s.ancg" % stem, str(png),
-                    str(out), "--tiles-w", "32"], check=True, stdout=subprocess.DEVNULL)
+    if compress:
+        _n, _c, payload, _p, _b, _a = gfx.ancg_parts("bmp/%s.ancg" % stem)
+        orig = gfx.render_tiles(payload, pal, bpp, 32)
+        opx, npx = orig.load(), im.load()
+        raw = bytearray()
+        tile_size = 32 if bpp == 4 else 64
+        nt = len(payload) // tile_size
+        cache = {}
+        for t in range(nt):
+            tx0, ty0 = (t % 32) * 8, (t // 32) * 8
+            base = t * tile_size
+            for y in range(8):
+                for x in range(8):
+                    rgb = npx[tx0 + x, ty0 + y]
+                    if rgb == opx[tx0 + x, ty0 + y]:
+                        raw.append(payload[base + y * 8 + x])
+                    else:
+                        idx = cache.get(rgb)
+                        if idx is None:
+                            idx = gfx.nearest_index(rgb, pal) & 0xFF
+                            cache[rgb] = idx
+                        raw.append(idx)
+        dec = b"ANCG" + len(raw).to_bytes(4, "little") + bytes(raw)
+        out.write_bytes(gfx.compress_arika(dec))
+    else:
+        subprocess.run([sys.executable, "-X", "utf8", str(HERE / "gfx.py"), "import-ancg", "bmp/%s.ancg" % stem, str(png),
+                        str(out), "--tiles-w", "32"], check=True, stdout=subprocess.DEVNULL)
     back = gfx.render_tiles(gfx.decomp_arika(out.read_bytes())[8:], pal, bpp, 32)
     if back.tobytes() != im.tobytes():
         raise SystemExit("%s: imported tiles differ from the edited image (off-palette colour?)" % stem)
@@ -232,6 +257,238 @@ def build_double(stem):
             % (stem, stem))
 
 
+# --- B08 tutorial 8bpp 256x192 screens (14 live arm9-referenced files)
+def prop_mask(text, bold=False, gap=1, space=2):
+    """Proportional 5x11 Shinonome glyph mask -> (set of (x,y), width)."""
+    import engfont
+    gl = engfont.glyphs()
+    pts, x = set(), 0
+    for ch in text:
+        rows = gl[ch]
+        cols = [c for c in range(5) if any(r & (1 << (4 - c)) for r in rows)]
+        if not cols:
+            x += space
+            continue
+        c0, w = cols[0], cols[-1] - cols[0] + 1
+        do_b = bold and ch not in "mwMW"
+        for y, r in enumerate(rows):
+            for c in cols:
+                if r & (1 << (4 - c)):
+                    pts.add((x + c - c0, y))
+                    if do_b:
+                        pts.add((x + c - c0 + 1, y))
+        x += w + (1 if do_b else 0) + gap
+    return pts, max(x - gap, 0)
+
+
+def luma(c):
+    return c[0] * 3 + c[1] * 6 + c[2]
+
+
+def sample_ink_grad(orig, rect):
+    """Sample darkest (outline) and brightest top/mid/bot ink colours from a rect of the original."""
+    o = orig.load()
+    x0, y0, x1, y1 = rect
+    cols = [o[x, y] for y in range(y0, y1) for x in range(x0, x1)]
+    dark = min(cols, key=luma)
+    # top bright pixels (top 15% by luma) split into upper/lower halves of rect
+    bright = sorted(cols, key=luma, reverse=True)
+    hi = bright[max(0, len(bright) // 40)]
+    low_cols = [o[x, y] for y in range((y0 + y1) // 2, y1) for x in range(x0, x1)]
+    low_b = sorted(low_cols, key=luma, reverse=True)
+    lo = low_b[max(0, len(low_b) // 25)]
+    return dark, hi, lo
+
+
+def draw_outlined(im, pal, pts, x0, y0, fill_hi, fill_lo, outline):
+    P = {(x0 + x, y0 + y) for x, y in pts}
+    out_c = snap(pal, outline)
+    ring = T.dilate(P, 1) - P
+    T.put(im, ring, 0, 0, out_c)
+    px = im.load()
+    ys = [y for _, y in pts]
+    ymid = (min(ys) + max(ys)) // 2
+    hi_c, lo_c = snap(pal, fill_hi), snap(pal, fill_lo)
+    for x, y in pts:
+        px[x0 + x, y0 + y] = hi_c if y <= ymid else lo_c
+
+
+def build_b08_ok_button(stem):
+    """B08_DOUBLE01..04 and B08_SITAGAMEN05: ornate 決定 button at x=29..75, y=131..153."""
+    im, pal, bpp = load_rgb(stem)
+    orig = im.copy()
+    px, o = im.load(), orig.load()
+    # Sample dark/hi/lo gold from the original 決定 glyphs before clearing
+    dark, hi, lo = sample_ink_grad(orig, (32, 134, 72, 151))
+    # Clear x=29..75, y=131..153: rows 131-132 = top rail (from x=48), 133-151 = interior (mode of dark-mid pixels),
+    # 152-153 = bottom rail (from x=48, 152-153)
+    body = o[49, 148]
+    for x in range(29, 76):
+        px[x, 131] = o[48, 131]
+        px[x, 132] = o[48, 132]
+        for y in range(133, 152):
+            px[x, y] = body
+        px[x, 152] = o[49, 152]
+        px[x, 153] = o[49, 153]
+    pts, w, h = T.big_mask("OK", 2, (1, 0), 12)
+    draw_outlined(im, pal, pts, 52 - w // 2, 134, hi, lo, dark)
+    rects = [(29, 131, 47, 23)]
+    check_rects(orig, im, rects, stem)
+    save_rgb(stem, im, pal, bpp, compress=True)
+    preview(stem, orig, im)
+    return "ancg\tbmp/%s.ancg\tgfx/out/g_cards/%s.ancg\t32\t8bpp 256x192 tutorial: 決定 -> OK" % (stem, stem)
+
+
+def row_dark_mode(orig, x0, x1, y):
+    """Pick the most common darker-quarter pixel on row y (the brown panel background behind bright green/gold text)."""
+    o = orig.load()
+    row = [o[x, y] for x in range(x0, x1)]
+    cut = sorted(luma(c) for c in row)[len(row) // 3]
+    cands = [c for c in row if luma(c) <= cut]
+    return max(set(cands), key=cands.count)
+
+
+def build_b08_hensyu12(stem):
+    """B08_HENSYU01/02: バトル開始 -> Battle Start, デッキ編集 -> Deck Edit."""
+    im, pal, bpp = load_rgb(stem)
+    orig = im.copy()
+    px, o = im.load(), orig.load()
+    rects = []
+    # 1. バトル開始 banner: x=8..76, y=130..145
+    dark1, hi1, lo1 = sample_ink_grad(orig, (10, 131, 74, 143))
+    bg1 = row_dark_mode(orig, 12, 72, 136)
+    rim1 = o[29, 145]
+    for y in range(130, 146):
+        c = rim1 if y == 145 else bg1
+        for x in range(8, 76):
+            px[x, y] = c
+    pts, w = prop_mask("Battle Start", bold=False, gap=1, space=2)
+    draw_outlined(im, pal, pts, 42 - w // 2, 133, hi1, lo1, dark1)
+    rects.append((8, 130, 68, 16))
+    # 2. デッキ編集 banner: x=12..84, y=163..179
+    dark2, hi2, lo2 = sample_ink_grad(orig, (14, 164, 82, 178))
+    for y in range(163, 180):
+        c = row_dark_mode(orig, 12, 84, y)
+        for x in range(12, 84):
+            px[x, y] = c
+    pts, w = prop_mask("Deck Edit", bold=True, gap=1, space=3)
+    draw_outlined(im, pal, pts, 48 - w // 2, 166, hi2, lo2, dark2)
+    rects.append((12, 163, 72, 17))
+    check_rects(orig, im, rects, stem)
+    save_rgb(stem, im, pal, bpp, compress=True)
+    preview(stem, orig, im)
+    return "ancg\tbmp/%s.ancg\tgfx/out/g_cards/%s.ancg\t32\t8bpp 256x192 tutorial: バトル開始 -> Battle Start, デッキ編集 -> Deck Edit" % (stem, stem)
+
+
+def build_b08_hensyu36(stem, left_names, right_names):
+    """B08_HENSYU03..06: top tabs/sort, card names, bottom 編集終了 -> Done."""
+    im, pal, bpp = load_rgb(stem)
+    orig = im.copy()
+    px, o = im.load(), orig.load()
+    rects = []
+    # Top pills: (x0, x1, clean_x, word, bold)
+    for x0, x1, cx_clean, word, bold in (
+        (8, 56, 7, "Items", True),
+        (91, 120, 90, "ATK", False),
+        (136, 184, 135, "Deck", True),
+        (219, 248, 218, "ATK", False),
+    ):
+        dark, hi, _ = sample_ink_grad(orig, (x0, 4, x1, 16))
+        for y in range(3, 17):
+            c = o[cx_clean, y]
+            for x in range(x0, x1):
+                px[x, y] = c
+        pts, w = prop_mask(word, bold=bold, gap=1, space=2)
+        draw_outlined(im, pal, pts, (x0 + x1) // 2 - w // 2, 5, dark, dark, hi)
+        rects.append((x0, 3, x1 - x0, 14))
+    # Card name rows: left x=25..96, right x=153..234; y0 in (36, 68, 100, 132)
+    for col_names, x0, x1, border_x, paper_x in (
+        (left_names, 25, 96, 12, 92),
+        (right_names, 153, 234, 240, 232),
+    ):
+        for row_i, name in enumerate(col_names):
+            if not name:
+                continue
+            y0 = 36 + row_i * 32
+            top_line = o[border_x, y0]
+            paper = o[paper_x, y0 + 5]
+            dark, hi, _ = sample_ink_grad(orig, (x0, y0 + 1, x1, y0 + 13))
+            for x in range(x0, x1):
+                px[x, y0] = top_line
+                for y in range(y0 + 1, y0 + 15):
+                    px[x, y] = paper
+            pts, w = prop_mask(name, bold=False, gap=1, space=2)
+            draw_outlined(im, pal, pts, (x0 + x1) // 2 - w // 2, y0 + 2, paper, paper, dark)
+            rects.append((x0, y0, x1 - x0, 15))
+    # Bottom 編集終了 button: x=96..160, y=171..187
+    dark, hi, lo = sample_ink_grad(orig, (98, 172, 158, 186))
+    for y in range(171, 188):
+        c = row_dark_mode(orig, 96, 160, y)
+        for x in range(96, 160):
+            px[x, y] = c
+    pts, w = prop_mask("Done", bold=True, gap=1, space=2)
+    draw_outlined(im, pal, pts, 128 - w // 2, 174, hi, lo, dark)
+    rects.append((96, 171, 64, 17))
+    check_rects(orig, im, rects, stem)
+    save_rgb(stem, im, pal, bpp, compress=True)
+    preview(stem, orig, im)
+    return "ancg\tbmp/%s.ancg\tgfx/out/g_cards/%s.ancg\t32\t8bpp 256x192 deck-edit tutorial: tabs/sort/names/Done" % (stem, stem)
+
+
+def build_b08_tokusyu(stem):
+    """B08_TOKUSYU01..03: card header Syaoran, Attack/Defense, Trigger/On Win, Ability/Attack up by hand's Rock x5."""
+    im, pal, bpp = load_rgb(stem)
+    orig = im.copy()
+    px, o = im.load(), orig.load()
+    rects = []
+    # 1. Header 小狼: x=56..104, y=0..15
+    paper = o[115, 6]
+    dark, _, _ = sample_ink_grad(orig, (60, 0, 96, 15))
+    for y in range(0, 15):
+        for x in range(56, 104):
+            px[x, y] = paper
+    pts, w = prop_mask("Syaoran", bold=False, gap=1, space=2)
+    draw_outlined(im, pal, pts, 80 - w // 2, 3, paper, paper, dark)
+    rects.append((56, 0, 48, 15))
+    # 2. 攻撃力 (y=49..62) & 防御力 (y=65..78), x=45..86
+    for y0, word in ((49, "Attack"), (65, "Defense")):
+        dark, hi, _ = sample_ink_grad(orig, (46, y0, 84, y0 + 13))
+        for y in range(y0, y0 + 13):
+            c = o[84, y]
+            for x in range(45, 86):
+                px[x, y] = c
+        pts, w = prop_mask(word, bold=False, gap=1, space=2)
+        draw_outlined(im, pal, pts, 46, y0 + 2, dark, dark, hi)
+        rects.append((45, y0, 42, 13))
+    # 3. 発動条件 (y=105..116) & 特殊能力 (y=146..157) blue tabs, x=98..158
+    for y0, word in ((105, "Trigger"), (146, "Ability")):
+        dark, hi, _ = sample_ink_grad(orig, (98, y0, 158, y0 + 11))
+        for y in range(y0, y0 + 11):
+            c = o[97, y]
+            for x in range(98, 158):
+                px[x, y] = c
+        pts, w = prop_mask(word, bold=True, gap=1, space=2)
+        T.put(im, pts, 128 - w // 2, y0, snap(pal, dark))
+        rects.append((98, y0, 60, 11))
+    # 4. 勝った時 -> On Win (x=76..180, y=120..134) & 攻撃力が手札のグー ×5アップ -> Attack up by hand's Rock x5 (x=48..208, y=160..174)
+    for x0, y0, x1, y1, text in (
+        (76, 120, 180, 134, "On Win"),
+        (48, 160, 208, 174, "Attack up by hand's Rock x5"),
+    ):
+        bg = o[x0, y0 + 4]
+        _, hi, _ = sample_ink_grad(orig, (x0, y0, x1, y1))
+        for y in range(y0, y1):
+            for x in range(x0, x1):
+                px[x, y] = bg
+        pts, w = prop_mask(text, bold=False, gap=1, space=3)
+        T.put(im, pts, (x0 + x1) // 2 - w // 2, y0 + 2, snap(pal, hi))
+        rects.append((x0, y0, x1 - x0, y1 - y0))
+    check_rects(orig, im, rects, stem)
+    save_rgb(stem, im, pal, bpp, compress=True)
+    preview(stem, orig, im)
+    return "ancg\tbmp/%s.ancg\tgfx/out/g_cards/%s.ancg\t32\t8bpp 256x192 ability tutorial: Syaoran/Attack/Defense/Trigger/On Win/Ability" % (stem, stem)
+
+
 def build_rest():
     rows = []
     for stem, (fn, note) in OBJ_ASSETS.items():
@@ -243,6 +500,15 @@ def build_rest():
     rows.append(build_deck())
     for stem in ("double01", "double02", "double03"):
         rows.append(build_double(stem))
+    for stem in ("B08_DOUBLE01", "B08_DOUBLE02", "B08_DOUBLE03", "B08_DOUBLE04", "B08_SITAGAMEN05"):
+        rows.append(build_b08_ok_button(stem))
+    for stem in ("B08_HENSYU01", "B08_HENSYU02"):
+        rows.append(build_b08_hensyu12(stem))
+    for stem in ("B08_HENSYU03", "B08_HENSYU04", "B08_HENSYU05"):
+        rows.append(build_b08_hensyu36(stem, ["Syaoran", "Tomoyo", "Fai", "Chii"], ["Sakura", "Kurogane", "Mokona (White)"]))
+    rows.append(build_b08_hensyu36("B08_HENSYU06", ["Tomoyo", "Fai", "Chii"], ["Syaoran", "Sakura", "Kurogane", "Mokona (White)"]))
+    for stem in ("B08_TOKUSYU01", "B08_TOKUSYU02", "B08_TOKUSYU03"):
+        rows.append(build_b08_tokusyu(stem))
     return rows
 
 

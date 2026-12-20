@@ -18,6 +18,30 @@
 - Jokes, puns, nicknames and card-battle boasts: adapt them so the joke lands in English; no translator notes.
 - Sound effects in dialogue: natural English equivalents, not romaji.
 
+## JP-marker -> EN-device voice table
+| Speaker | JP marker | EN device |
+|---|---|---|
+| **Syaoran** | 俺 / 〜ます・〜です to elders, 君 to Ryuoh | Earnest, direct phrasing; contractions with peers, formal `sir` for stiff 君 to Ryuoh (`D2060`). |
+| **Sakura** | 私 / 〜なの・〜わね / soft `…` | Warm, gentle phrasing; soft exclamations ("Oh!", "Wait..."), never coarse. |
+| **Mokona** | モコナ / 〜だぞ・〜なの / めきょ・ぷう | Third-person `Mokona` self-reference, playful bursts (`Bweep!`, `Puu!`, `Yay!`), short excitable clauses. |
+| **Fai** | 僕 / 〜だよ〜・〜かな？ / 黒りん・黒わん | Breezy trailing cadence, light teasing, exact glossary nicknames (`Kuro-rin`, `Kuro-wan`, `Kuro-tan`). |
+| **Kurogane** | 俺 / 〜だ・〜じゃねえ / けっ | Clipped, blunt clauses, `Tch.`, dropped subjects when annoyed ("Not my problem.", "Shut up."). |
+| **Yuko** | 私 / 〜わ・〜のよ / dramatic pauses | Poised, teasing authority; deliberate pauses and cryptic turns of phrase. |
+| **Tomoyo** | 私 / 〜ですわ・〜ませ | Serene, polished sentences without slang; gentle royal cadence. |
+| **Fei Wong** | 私 / 〜だろう・〜か | Measured, formal, unhurried diction with ominous understatement. |
+
+## Paired JP/EN pilot examples
+1. **Kurogane (blunt, clipped):**
+   - JP: `けっ、くだらねえ。さっさと行くぞ。`
+   - EN: `Tch, what a waste of time.[nl]Let's move.`
+2. **Mokona (third-person + SFX):**
+   - JP: `めきょ！モコナ、なんだか悪い予感がするぞ！`
+   - EN: `Bweep! Mokona has a really[nl]bad feeling about this!`
+3. **Corrected example (avoid stiff literal / doubled prompt):**
+   - JP (`U3624` + `U3918`): `バトルするキャラクターを` / `タッチして選んでください。`
+   - Bad: `Choose who will battle` / `Touch to select.` (doubled verb, missing punctuation on line 1)
+   - Good: `Who will battle?` / `Touch to select.` (clean two-line prompt matching in-game layout)
+
 ## Names and terms
 - Binding glossary: `glossary.md` and `build/terms_<batch>.txt`. Never edit them; report new recurring terms.
 - Official English Tsubasa names, Western order (given name first): Syaoran, Sakura, Kurogane, Fai, Mokona, Tomoyo,

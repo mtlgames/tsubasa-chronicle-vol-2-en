@@ -58,6 +58,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 龍王 | Ryuoh | | official Del Rey | Ryuo, Ryuou |
 | すもも | Sumomo | | | |
 | 織葉 | Oriha | | | |
+| 絵里衣 | Erii | | info broker | Eriya |
 
 ## Places
 | JP | EN | max | notes | Avoid |

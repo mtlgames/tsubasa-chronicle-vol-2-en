@@ -34,13 +34,13 @@ SINGLE = {
 # sliced back (line 2 optional).  U P / D O W N / H P (371-372, 403-408) and ・ (378) are already fine.
 WORDS = [
     ((373, 374, 375), ["ATTACK"]),  # 攻撃力 (+UP / DOWN)
-    ((376, 377), ["DEF"]),  # 防御
+    ((376, 377), ["DEFENSE"]),  # 防御
     ((379, 380), ["EARTH", "DRAGON"]),  # 地竜 ・
     ((381, 382, 383), ["CIRCLE", "DANCE"]),  # 陣円舞 (D1182 Earth Dragon: Circle Dance)
     ((384, 385), ["SKY", "DEMON"]),  # 天魔 ・
-    ((386, 387, 388), ["RISING", "DRAGON"]),  # 昇龍閃
+    ((386, 387, 388), ["RISING DRAGON", "FLASH"]),  # 昇龍閃
     ((389, 390), ["DEMON", "BANE"]),  # 破魔 ・
-    ((391, 392, 393), ["DRAGON", "KING"]),  # 竜王刃
+    ((391, 392, 393), ["DRAGON KING", "BLADE"]),  # 竜王刃
     ((394, 395, 396, 397), ["CRAB HOTPOT", "SPIN"]),  # 蟹鍋旋回 (D4569)
     ((398, 399), ["QUAKE", "DROP"]),  # 動落 (composition unverified: phase 8)
     ((400, 401, 402), ["DEVOUR", "CANNON"]),  # 喰砲台 (composition unverified: phase 8)
@@ -86,8 +86,8 @@ def to_png(ch, idx, path):
     im.save(path)
 
 
-def text_mask(text, scale):
-    """Bold proportional 5x11 Shinonome -> set of (x, y) ink pixels, width, height."""
+def text_mask(text, scale, bold=True):
+    """Proportional 5x11 Shinonome -> set of (x, y) ink pixels, width, height."""
     gl = engfont.glyphs()
     pts, x = set(), 0
     for ch in text:
@@ -100,8 +100,10 @@ def text_mask(text, scale):
         for y, r in enumerate(rows):
             for c in cols:
                 if r & (1 << (4 - c)):
-                    pts |= {(x + c - c0, y), (x + c - c0 + 1, y)}
-        x += cols[-1] - c0 + 3
+                    pts.add((x + c - c0, y))
+                    if bold:
+                        pts.add((x + c - c0 + 1, y))
+        x += cols[-1] - c0 + (3 if bold else 2)
     w = x - 1
     ys = [y for _, y in pts]
     top = min(ys)
@@ -135,9 +137,18 @@ def colours(strip, pals, cell):
                     edge[col[y][x]] += 1
                 elif not near_bg(y, x, 2):
                     fill[y][col[y][x]] += 1
-    span = [y for y in range(rows) if fill[y]]
-    fills = [fill[y].most_common(1)[0][0] for y in span]
-    return bg, edge.most_common(1)[0][0], fills
+    out_c = edge.most_common(1)[0][0]
+    # Exclude outline colour and dark counter-border pixels (sum of 5-bit RGB < 24) from vertical fill gradient sampling.
+    fills = []
+    for y in range(rows):
+        if not fill[y]:
+            continue
+        bright = Counter({c: n for c, n in fill[y].items() if c != out_c and sum(rgb(c)) >= 24})
+        if bright:
+            fills.append(bright.most_common(1)[0][0])
+    if not fills:
+        fills = [fill[y].most_common(1)[0][0] for y in range(rows) if fill[y]]
+    return bg, out_c, fills
 
 
 def nearest(pal, c):
@@ -146,7 +157,7 @@ def nearest(pal, c):
                + (rgb(pal[i])[2] - b) ** 2 + (0 if pal[i] == c else 1))
 
 
-def draw(canvas, pals, cell, lines, scale, bg, out, fills, vw, vh):
+def draw(canvas, pals, cell, lines, scale, bg, out, fills, vw, vh, bold=True):
     """Clear canvas (rows of palette indices; column x uses pals[x//cell]) and draw centred lines, 1-px outline;
     fill colour by the row's place in its line, from the original's fill rows."""
     def put(x, y, c):
@@ -154,7 +165,7 @@ def draw(canvas, pals, cell, lines, scale, bg, out, fills, vw, vh):
     for y, row in enumerate(canvas):
         for x in range(len(row)):
             put(x, y, bg)
-    masks = [text_mask(t, scale) for t in lines]
+    masks = [text_mask(t, scale, bold=bold) for t in lines]
     gap = 2
     total = sum(m[2] for m in masks) + gap * (len(masks) - 1)
     assert total + 2 <= vh, (lines, total)
@@ -170,6 +181,56 @@ def draw(canvas, pals, cell, lines, scale, bg, out, fills, vw, vh):
         for x, y in pts:
             put(x0 + x, y0 + y, fills[min(len(fills) - 1, y * len(fills) // h)])
         y0 += h + gap
+
+
+def redraw_132(ch):
+    """swf:132 (Kurogane pose stamped 使用禁止): remove the thick index-1 kanji strokes (preserving thin 1-2 px
+    character outlines), inpaint from surrounding non-kanji pixels, and stamp bold English 'DO NOT / USE'."""
+    from collections import deque
+    idx, vw, vh, _ = parse(ch)
+    H, W = len(idx), len(idx[0])
+    # 1. Identify thick index-1 kanji strokes in x=56..218, y=54..200 via morphological opening (r=2 erode, r=3 dilate)
+    core = [[False] * W for _ in range(H)]
+    for y in range(54, 200):
+        for x in range(56, 218):
+            if idx[y][x] == 1 and all(idx[yy][xx] == 1 for yy in range(y - 2, y + 3) for xx in range(x - 2, x + 3)):
+                core[y][x] = True
+    mask = [[False] * W for _ in range(H)]
+    for y in range(54, 200):
+        for x in range(56, 218):
+            if idx[y][x] == 1 and any(core[yy][xx] for yy in range(max(0, y - 3), min(H, y + 4))
+                                      for xx in range(max(0, x - 3), min(W, x + 4))):
+                mask[y][x] = True
+    # 2. BFS inpaint masked kanji pixels from nearest unmasked pixels (green outside, sword/shirt inside)
+    q = deque()
+    dist = [[-1] * W for _ in range(H)]
+    for y in range(H):
+        for x in range(W):
+            if not mask[y][x]:
+                dist[y][x] = 0
+                q.append((y, x))
+    while q:
+        y, x = q.popleft()
+        v = idx[y][x]
+        for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+            ny, nx = y + dy, x + dx
+            if 0 <= ny < H and 0 <= nx < W and dist[ny][nx] < 0:
+                dist[ny][nx] = dist[y][x] + 1
+                idx[ny][nx] = v
+                q.append((ny, nx))
+    # 3. Stamp bold 'DO NOT' / 'USE' in index 1 (same visual weight & position as 使用禁止)
+    lines = ["DO NOT", "USE"]
+    masks = [text_mask(t, 4, bold=True) for t in lines]
+    gap = 12
+    total_h = sum(m[2] for m in masks) + gap
+    y0 = 126 - total_h // 2
+    for pts, w, h in masks:
+        x0 = 136 - w // 2
+        for x, y in pts:
+            if 0 <= y0 + y < H and 0 <= x0 + x < W:
+                idx[y0 + y][x0 + x] = 1
+        y0 += h + gap
+    return idx
 
 
 def main():
@@ -197,16 +258,25 @@ def main():
         strip = [sum((p[0][y] for p in parsed), []) for y in range(32)]
         bg, out, fills = colours(strip, pals, 32)
         scale = 2 if len(lines) == 1 else 1
-        try:
-            draw(strip, pals, 32, lines, scale, bg, out, fills, 32 * len(ids), 32)
-        except AssertionError:
-            draw(strip, pals, 32, lines, 1, bg, out, fills, 32 * len(ids), 32)
+        for sc, bd in ((scale, True), (1, True), (1, False)):
+            try:
+                draw(strip, pals, 32, lines, sc, bg, out, fills, 32 * len(ids), 32, bold=bd)
+                break
+            except AssertionError:
+                if (sc, bd) == (1, False):
+                    raise
         for k, (i, ch) in enumerate(zip(ids, chs)):
             idx = [row[32 * k:32 * k + 32] for row in strip]
             new = pack(ch, idx)
             (OUT / f"{i:04d}.bin").write_bytes(new)
             to_png(new, idx, OUT / f"{i:04d}.png")
             rows.append(f"swf\t{i}\tgfx/out/g_swf/{i:04d}.bin\t-\t{' / '.join(lines)} ({k + 1}/{len(ids)})")
+    ch132 = get(132)
+    idx132 = redraw_132(ch132)
+    new132 = pack(ch132, idx132)
+    (OUT / "0132.bin").write_bytes(new132)
+    to_png(new132, idx132, OUT / "0132.png")
+    rows.append("swf\t132\tgfx/out/g_swf/0132.bin\t-\tDO NOT USE (使用禁止 stamp over Kurogane pose)")
     (ROOT / "gfx" / "g_swf.tsv").write_text("# kind\tkey\tfile\ttiles_w\tnote (tools/gfx_g_swf.py)\n"
                                             + "\n".join(rows) + "\n", encoding="utf-8")
     print(f"{len(rows)} swf chunks -> gfx/g_swf.tsv")

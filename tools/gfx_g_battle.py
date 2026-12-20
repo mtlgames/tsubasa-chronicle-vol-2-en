@@ -205,14 +205,22 @@ def redraw_rule(im, caps, text, variant):
 
 def redraw_start(im, text="Battle Start"):
     px = im.load()
-    for y in range(11, 26):
+    # Row 9 has a few kanji top-stroke / outline pixels (1, 4, 9, c, e) intruding into the top swirl border:
+    # replace only those kanji indices with dark panel shade 3 (preserving the gold swirl indices 2, 3, 5, 7, a, d, f).
+    for x in range(12, 74):
+        if idx(px[x, 9]) in (1, 4, 6, 8, 9, 11, 12, 14):
+            put(px, x, 9, 3)
+    for y in range(10, 26):
         for x in range(12, 74):
             put(px, x, y, 3)
-    for y in range(13, 26):  # also clear the バ tail that runs into the left cap
+    for y in range(11, 26):  # also clear the バ tail that runs into the left cap
         for x in range(8, 12):
             put(px, x, y, 3)
     for x in range(8, 74):
         put(px, x, 25, 2)
+    for x in range(12, 74):  # restore clean dark border row 26 where bottom of 開始 intruded
+        if idx(px[x, 26]) in (1, 3, 5):
+            put(px, x, 26, 2)
     pts, w = text_mask(text, bold=False, gap=1, space=2)
     assert w + 2 <= 62, w
     draw_text_mask(im, pts, 12 + (62 - w) // 2, 14)

@@ -4087,7 +4087,7 @@
    "box": "ui",
    "max": 38,
    "jp": "チェンジ",
-   "en": " swap in"
+   "en": " swap"
   },
   {
    "id": "U0D58",
@@ -4567,7 +4567,7 @@
    "box": "ui",
    "max": 38,
    "jp": "レベルが",
-   "en": "Now Lv."
+   "en": "Level: "
   },
   {
    "id": "U1028",
@@ -5487,7 +5487,7 @@
    "box": "ui",
    "max": 38,
    "jp": "半分にする",
-   "en": "Cut it in half"
+   "en": "Cut in half"
   },
   {
    "id": "U158C",
@@ -5503,7 +5503,7 @@
    "box": "ui",
    "max": 38,
    "jp": "それだけだ",
-   "en": "That's all there is to it."
+   "en": "That's all."
   },
   {
    "id": "U15A4",
@@ -6455,7 +6455,7 @@
    "box": "ui",
    "max": 38,
    "jp": "俺は誰よりも",
-   "en": "I'm gonna get stronger..."
+   "en": "I'm gonna get stronger"
   },
   {
    "id": "U1C58",
@@ -6479,7 +6479,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ミルフィーユ",
-   "en": "Mille-feuille"
+   "en": "Mille-Feuille"
   },
   {
    "id": "U1C88",
@@ -6999,7 +6999,7 @@
    "box": "ui",
    "max": 38,
    "jp": "を断りました。",
-   "en": " was declined."
+   "en": " declined by you."
   },
   {
    "id": "U2098",
@@ -7103,7 +7103,7 @@
    "box": "ui",
    "max": 38,
    "jp": "オレこんな所で",
-   "en": "Not in a place like this..."
+   "en": "I can't die in a place"
   },
   {
    "id": "U2168",
@@ -7591,7 +7591,7 @@
    "box": "ui",
    "max": 38,
    "jp": "このターン相手の",
-   "en": "This turn, the foe's"
+   "en": "This turn, foe:"
   },
   {
    "id": "U25E8",
@@ -7647,7 +7647,7 @@
    "box": "ui",
    "max": 38,
    "jp": "死ねないんだよね",
-   "en": "I can't die, you know."
+   "en": "like this, you know."
   },
   {
    "id": "U2674",
@@ -7911,7 +7911,7 @@
    "box": "ui",
    "max": 38,
    "jp": "を申し込みました。",
-   "en": " was requested."
+   "en": " request sent."
   },
   {
    "id": "U2908",
@@ -8007,7 +8007,7 @@
    "box": "ui",
    "max": 38,
    "jp": "相手のステータスを",
-   "en": "Foe's stats"
+   "en": "Foe's stats:"
   },
   {
    "id": "U29F8",
@@ -8023,7 +8023,7 @@
    "box": "ui",
    "max": 38,
    "jp": "１ターンの間相手の",
-   "en": "For 1 turn, the foe's"
+   "en": "For 1 turn, foe:"
   },
   {
    "id": "U2A20",
@@ -9047,7 +9047,7 @@
    "box": "ui",
    "max": 38,
    "jp": "バトルするキャラクターを",
-   "en": "Choose who will battle"
+   "en": "Who will battle?"
   },
   {
    "id": "U3640",
@@ -9503,7 +9503,7 @@
    "box": "ui",
    "max": 38,
    "jp": "相手がヘルプカードを選択中です。",
-   "en": "Foe is picking a Help card."
+   "en": "Foe is picking a Help Card."
   },
   {
    "id": "U3CF0",
@@ -9727,7 +9727,7 @@
    "box": "ui",
    "max": 38,
    "jp": "穴が開いて中にクリームも入れられないシュー",
-   "en": "A cream puff with a hole,[u0]no room for cream."
+   "en": "A cream puff with a hole,[u0]can't even fill it with cream."
   },
   {
    "id": "U4120",
@@ -10119,7 +10119,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「気になる店」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Shop of Interest\"![u2]"
+   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Shop to Watch\"![u2]"
   },
   {
    "id": "U4CDC",
@@ -10215,7 +10215,7 @@
    "box": "ui",
    "max": 38,
    "jp": "おめでとうございます「猫の目」が[u2]「行列が出来る店」に選ばれました[u2]",
-   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Shop with a Line\"![u2]"
+   "en": "Congratulations![u2]\"Cat's Eye\" was picked as[u2]a \"Line-Out-the-Door Shop\"![u2]"
   },
   {
    "id": "U5058",
@@ -10255,7 +10255,7 @@
    "box": "ui",
    "max": 38,
    "jp": "全体的にはいい時期なの[u2][u2]チャンスも多いけど、[u2]油断しちゃだめだよ！[u2]",
-   "en": "Overall, this is a good time.[u2][u2]Plenty of chances,[u2]but don't let your guard down![u2]"
+   "en": "Mokona thinks things are going[u2]great right now![u2][u2]You've got lots of chances,[u2]but don't let your guard down![u2]"
   },
   {
    "id": "U51DC",
@@ -10303,7 +10303,7 @@
    "box": "ui",
    "max": 38,
    "jp": "めきょっ！[u2]最高の運勢かも！[u2][u2]なんでも思い通りになりそうな[u2]予感がするよ！[u2]",
-   "en": "Bweep![u2]Top luck![u2][u2]Mokona's got a feeling everything[u2]will go your way![u2]"
+   "en": "Bweep![u2]Could be your luckiest day ever![u2][u2]Mokona's got a feeling everything[u2]will go your way![u2]"
   },
   {
    "id": "U53E4",
@@ -10375,7 +10375,7 @@
    "box": "ui",
    "max": 38,
    "jp": "いつもと違う雰囲気の[u2]服を着てみるといいかも！[u2][u2]みんなに注目してもらえると[u2]思うよ！[u2]",
-   "en": "Try wearing something with[u2]a different feel![u2][u2]Everyone may notice you![u2]"
+   "en": "Try wearing an outfit with[u2]a different vibe today![u2][u2]Mokona bets everyone will[u2]really notice you![u2]"
   },
   {
    "id": "U5748",
@@ -10391,7 +10391,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ボーっとしちゃって、[u2]集中力が出せないかも！[u2][u2]気持ちをうまく切り替えて[u2]がんばってみて！",
-   "en": "You might space out[u2]and lose focus![u2][u2]Switch your mood well and[u2]do your best!"
+   "en": "You might space out[u2]and lose focus![u2][u2]Shake it off, switch gears,[u2]and do your best!"
   },
   {
    "id": "U5810",
@@ -10471,7 +10471,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは[u1][u2]『時間』[u1][u5]なの[u2][u2]約束の時間には遅れないよう、[u2]気をつけてね！[u2]",
-   "en": "Today's keyword is [u1][u2]'time'[u1][u5].[u2][u2]Be careful not to be late[u2]for your appointments![u2]"
+   "en": "Today's keyword is [u1][u2]'Time'[u1][u5]![u2][u2]Be careful not to be late[u2]for your plans![u2]"
   },
   {
    "id": "U5C24",
@@ -10535,7 +10535,7 @@
    "box": "ui",
    "max": 38,
    "jp": "ぼんやりすることが多そうなの！[u2][u2]大事なことを忘れないように、[u2]予定をたてて、[u2]きちんと行動してね！",
-   "en": "You may space out a lot![u2][u2]So you don't forget anything,[u2]make plans and act properly![u2]"
+   "en": "You may space out a lot![u2][u2]So you don't forget anything[u2]important, make a plan and[u2]stay on top of it!"
   },
   {
    "id": "U5F8C",
@@ -10639,7 +10639,7 @@
    "box": "ui",
    "max": 38,
    "jp": "まわりの人に影響を与えそうなの[u2][u2]笑っていれば、[u2]まわりも楽しくなるから[u2]ニッコリ落ちついて行動してみて[u2]",
-   "en": "You'll likely influence the[u2]people around you![u2][u2]If you smile, everyone[u2]around you will have fun too,[u2]so smile and stay calm!"
+   "en": "Mokona thinks your mood will rub[u2]off on everyone![u2][u2]If you smile, everyone around[u2]you will have fun too, so keep[u2]smiling and stay calm![u2]"
   },
   {
    "id": "U656C",
@@ -10687,7 +10687,7 @@
    "box": "ui",
    "max": 38,
    "jp": "物事が順調に進む兆しがあるの！[u2][u2]でも、努力していないのに物事が[u2]うまく進んでいる気がしたら、[u2]気をつけてね[u2]",
-   "en": "There's a sign things will go[u2]well![u2][u2]But if things seem to go well[u2]without effort, be careful!"
+   "en": "Mokona sees a sign things'll go[u2]really well![u2][u2]Just be careful if stuff seems to[u2]work out with no effort at all![u2]"
   },
   {
    "id": "U6844",
@@ -10752,7 +10752,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のラッキーカラーは、[u2][u1][u3]『黄緑色』[u1][u5]なの！[u2][u2]みんなといる時、[u2]その場の雰囲気を大事にしてみて[u2]",
-   "en": "Today's lucky color is:[u2][u1][u3]'Lime green'[u1][u5]![u2][u2]When you're with everyone,[u2]value the mood of the place!"
+   "en": "Today's lucky color is:[u2][u1][u3]'Lime green'[u1][u5]![u2][u2]When you're with everyone,[u2]keep the good vibe going![u2]"
   },
   {
    "id": "U6BA8",
@@ -10760,7 +10760,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは、[u2][u1][u2]『言葉』[u1][u5]なの！[u2][u2]お友達と話すときは、普段より[u2]言葉使いに気をつけてね！[u2]",
-   "en": "Today's keyword is:[u2][u1][u2]'Words'[u1][u5]![u2][u2]When you talk to friends,[u2]mind your language more[u2]than usual!"
+   "en": "Today's keyword is:[u2][u1][u2]'Words'[u1][u5]![u2][u2]When you talk to friends,[u2]choose your words extra[u2]carefully today![u2]"
   },
   {
    "id": "U6C24",
@@ -10800,7 +10800,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日はつまんないことが[u2]多そうな感じがするの[u2][u2]空に向かって深呼吸すると[u2]気持ちがラクになるかも[u2]しれないよ！[u2]",
-   "en": "Today feels like there will[u2]be lots of boring things.[u2][u2]Take a deep breath toward[u2]the sky--it might make you[u2]feel better!"
+   "en": "Mokona feels like today might be[u2]kind of a drag...[u2][u2]Take a big deep breath toward[u2]the sky--you'll feel way better![u2]"
   },
   {
    "id": "U6EA4",
@@ -10840,7 +10840,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、牛乳、ゼラチン、クリームチーズ、[u0]生クリーム、フルーツ　[u0]ババロアの外側をロールケーキで包んだ肯沢なお菓子。",
-   "en": "Ingredients:[u0]Eggs, milk, gelatin,[u0]cream cheese,[u0]fresh cream, fruit[u0]A rich treat: Bavarian cream[u0]wrapped in roll cake."
+   "en": "Ingredients:[u0]Eggs, milk, gelatin,[u0]cream cheese,[u0]fresh cream, fruit[u0]A rich treat: bavarois[u0]wrapped in roll cake."
   },
   {
    "id": "U712C",
@@ -10896,7 +10896,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは、[u2][u1][u2]『忙しさ』[u1][u5]なの！[u2][u2]忙しいほど、[u2]チカラが発揮できそうだから[u2]がんばってみて！[u2]",
-   "en": "Today's keyword is:[u2][u1][u2]'Busyness'[u1][u5]![u2][u2]The busier you are, the more[u2]your power can shine, so[u2]give it your best!"
+   "en": "Today's keyword is:[u2][u1][u2]'Busyness'[u1][u5]![u2][u2]The busier you are, the more[u2]you'll really shine, so[u2]give it your best![u2]"
   },
   {
    "id": "U74C8",
@@ -11056,7 +11056,7 @@
    "box": "ui",
    "max": 38,
    "jp": "時間を守らないと、[u2]相手の人にすごく迷惑を[u2]かけちゃうよ！[u2][u2]約束の時間を忘れたり、[u2]間違えたりしないように[u2]気をつけてね！",
-   "en": "If you're not on time, you'll[u2]cause a lot of trouble for[u2]others![u2][u2]Be careful not to forget or[u2]mix up appointment times!"
+   "en": "If you're not on time, you'll[u2]cause a lot of trouble for[u2]others![u2][u2]Be careful not to forget or[u2]mix up the time you promised!"
   },
   {
    "id": "U7F70",
@@ -11112,7 +11112,7 @@
    "box": "ui",
    "max": 38,
    "jp": "みんなのために、[u2]すっごいチカラを出せる日なの！[u2][u2]ただ、ハリキリ過ぎると[u2]体調を崩しちゃうかも[u2]がんばり過ぎに気をつけて！[u2]",
-   "en": "Today you can show amazing[u2]power for everyone![u2][u2]But if you try too hard,[u2]you might get sick,[u2]so don't overdo it!"
+   "en": "Today you can do amazing things[u2]for everyone![u2][u2]Just don't push too hard or[u2]you might wear yourself out,[u2]so take it easy too![u2]"
   },
   {
    "id": "U8344",
@@ -11120,7 +11120,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日はお友達に、[u2]何かを聞かれそうなの！[u2][u2]親切に教えてあげると、[u2]キミのチカラも大きくなるから、[u2]一生懸命教えてあげてね！[u2]",
-   "en": "Today a friend might ask you[u2]about something![u2][u2]If you explain it kindly,[u2]your own power grows too,[u2]so teach them well!"
+   "en": "Today a friend might ask you[u2]to help them out![u2][u2]If you explain it kindly,[u2]you'll get even smarter too,[u2]so teach them well![u2]"
   },
   {
    "id": "U83D0",
@@ -11224,7 +11224,7 @@
    "box": "ui",
    "max": 38,
    "jp": "【材料】[u0]卵、牛乳、ゼラチン、生クリーム、フルーツ　[u0]　[u0]いちごを材料にしたババロア。ピンクに染まったババロアは愛くるしさを感じさせる。",
-   "en": "Ingredients:[u0]Eggs, milk, gelatin, cream,[u0]fruit[u0] [u0]Strawberry Bavarian cream.[u0]The pink hue makes it look[u0]utterly adorable."
+   "en": "Ingredients:[u0]Eggs, milk, gelatin,[u0]fresh cream, fruit[u0] [u0]Strawberry bavarois.[u0]The pink hue makes it look[u0]utterly adorable."
   },
   {
    "id": "U8B1C",
@@ -11408,7 +11408,7 @@
    "box": "ui",
    "max": 38,
    "jp": "今日のキーワードは、[u2][u1][u2]『誠実さ』[u1][u5]なの！[u2]人に接する態度がポイントだよ[u2][u2]ラッキーカラーは[u1][u3]『ベージュ』[u1][u5][u2]だよ",
-   "en": "Today's keyword is:[u2][u1][u2]'Sincerity'[u1][u5]![u2]The key is how you treat others.[u2][u2]The lucky color is [u1][u3]'Beige'[u1][u5][u2]for you!"
+   "en": "Today's keyword is:[u2][u1][u2]'Sincerity'[u1][u5]![u2]How you treat others is key![u2][u2]Your lucky color is[u2][u1][u3]'Beige'[u1][u5]!"
   },
   {
    "id": "U986C",
@@ -11520,7 +11520,7 @@
    "box": "ui",
    "max": 38,
    "jp": "明るい方向に向かっているの[u2][u2]でもウソをついた瞬間に、この[u2]幸運は失われるかもしれないよ[u2][u2]後悔しても元に戻すことは[u2]難しいから注意して[u2]",
-   "en": "You're heading in a bright[u2]direction![u2][u2]But the moment you lie,[u2]this luck might vanish.[u2][u2]Regret won't undo it,[u2]so be careful!"
+   "en": "Things are headed somewhere bright![u2][u2]But the second you tell a lie,[u2]that luck might vanish![u2][u2]Once it's gone, saying sorry won't[u2]bring it back, so be careful![u2]"
   },
   {
    "id": "UA0D4",
@@ -11600,7 +11600,7 @@
    "box": "ui",
    "max": 38,
    "jp": "生活のリズムを見直してみて！[u2][u2]この切り替えをうまくこなせれば[u2]幸運の波に乗れるかもしれないの[u2][u2]これからの先の生活が[u2]充実したものになるよ[u2]",
-   "en": "Try to rethink your daily rhythm![u2][u2]If you can handle this change well,[u2]you might catch the wave of luck![u2][u2]Your life from now on[u2]will become more fulfilling![u2]"
+   "en": "Check up on your daily routine![u2][u2]If you handle the switch well,[u2]Mokona thinks you'll catch a wave[u2]of luck![u2][u2]Your days from now on will feel[u2]so much better![u2]"
   },
   {
    "id": "UA6F4",
@@ -11888,7 +11888,7 @@
    "box": "ui",
    "max": 38,
    "jp": "もし、お友達と約束をしていたら[u2]必ず守ってね[u2][u2]相手の子も、[u2]とっても楽しみにしてるよ[u2][u2]とっさに思いつかない時も、[u2]何か約束してないか、[u2]必ず確かめてみて[u2]",
-   "en": "If you made a promise to a friend,[u2]be sure to keep it.[u2][u2]The other kid is looking[u2]forward to it too.[u2][u2]Even if you draw a blank,[u2]always check whether you promised[u2]anything![u2]"
+   "en": "If you made a promise to a friend,[u2]be sure to keep it![u2][u2]Your friend is really looking[u2]forward to it too![u2][u2]Even if you draw a blank,[u2]always check whether you promised[u2]anything![u2]"
   },
   {
    "id": "UBEA0",
@@ -11944,7 +11944,7 @@
    "box": "ui",
    "max": 38,
    "jp": "楽しみにしていた予定が[u2]変わってしまいそうなの[u2][u2]でも、楽しいことがちょっと先に[u2]なっただけだよ！[u2][u2]けっして、[u1][u2]『つまんないな』[u1][u5]って[u2]思わないでね！[u2]",
-   "en": "A plan you were looking forward to[u2]may have to change.[u2][u2]But fun things are only a little[u2]further ahead![u2][u2]Don't ever think [u1][u2]'How boring!'[u1][u5][u2]"
+   "en": "A plan you were looking forward to[u2]might have to change.[u2][u2]The fun is just a little[u2]further ahead, though![u2][u2]Don't go thinking,[u2][u1][u2]'This is no fun!'[u1][u5][u2]"
   },
   {
    "id": "UC39C",
@@ -12152,7 +12152,7 @@
    "box": "ui",
    "max": 38,
    "jp": "いいことも、悪いことも、[u2]少しずつ積み重なって[u2]大きくなっていくの[u2][u2]もしも、それが悪いことなら、[u2]今のうちにやめないと、[u2]取り返しがつかなくなるよ[u2][u2]思い当たることがないか、[u2]よく考えてみて！[u2]",
-   "en": "Good things and bad things[u2]pile up little by little and[u2]get bigger.[u2][u2]If it's something bad, stop now[u2]before it's too late to fix![u2][u2]Think hard about whether[u2]anything comes to mind![u2]"
+   "en": "Good things and bad things[u2]both pile up little by little[u2]and grow big![u2][u2]If it's something bad, stop now[u2]before you can't take it back![u2][u2]Try thinking hard to see if[u2]anything comes to mind![u2]"
   },
   {
    "id": "UD834",
@@ -12192,7 +12192,7 @@
    "box": "ui",
    "max": 38,
    "jp": "気持ちが落ち着かない日なの[u2]何をしても上手にできない[u2]感じがするかも…[u2][u2]でも、そんな時は大きく深呼吸[u2]して、[u1][u2]『絶対にだいじょうぶ』[u1][u5][u2]って、自分に言ってみて[u2][u2]きっと何とかなるはずだよ！[u2]",
-   "en": "Today is a day when you feel restless.[u2]You may feel you can't do anything[u2]well...[u2][u2]But at times like that, take a big[u2]deep breath and tell yourself,[u2][u1][u2]'Everything will be all right!'[u1][u5][u2][u2]It'll surely work out![u2]"
+   "en": "Mokona thinks today might feel[u2]a little fidgety...[u2]Like nothing goes right...[u2][u2]When that happens, take a big[u2]deep breath and tell yourself,[u2][u1][u2]'Everything's gonna be fine!'[u1][u5][u2][u2]It'll all work out, you'll see![u2]"
   },
   {
    "id": "UDC88",

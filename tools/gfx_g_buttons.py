@@ -65,22 +65,47 @@ class Canvas:
             for x in range(x0, x1):
                 self.a[y, x] = fn(x, y)
 
-    def text(self, s, cx, top, ink, shadow=None, adv=6, outline=None, clip=None, bold=False):
+    def text(self, s, cx, top, ink, shadow=None, adv=6, outline=None, clip=None, bold=False, prop=False):
         """5x11 glyphs, cap box rows 0-8; centred on column cx, cap top at row `top`.  bold: 1-px smear right."""
-        if bold:
-            adv = max(adv, 7)
-        wtot = (len(s) - 1) * adv + (6 if bold else 5)
-        x = cx - wtot // 2
-        cells = []
-        for ch in s:
-            rows = GL[ch]
-            for gy in range(11):
-                for gx in range(5):
-                    if rows[gy] & (1 << (4 - gx)):
-                        cells.append((x + gx, top + gy))
-                        if bold:
-                            cells.append((x + gx + 1, top + gy))
-            x += adv
+        if prop:
+            glyphs = []
+            for ch in s:
+                rows = GL[ch]
+                cols = [c for c in range(5) if any(rows[gy] & (1 << (4 - c)) for gy in range(11))]
+                if not cols:
+                    glyphs.append((rows, 0, 2, False))
+                else:
+                    glyphs.append((rows, cols[0], cols[-1] - cols[0] + 1, bold and ch not in "mwMW"))
+            gap = 1
+            wtot = sum(w + (1 if b else 0) + gap for _, _, w, b in glyphs) - gap
+            x = cx - wtot // 2
+            cells = []
+            for rows, c0, w, b in glyphs:
+                if w > 0 and any(rows):
+                    for gy in range(11):
+                        for gx in range(c0, c0 + w):
+                            if rows[gy] & (1 << (4 - gx)):
+                                cells.append((x + gx - c0, top + gy))
+                                if b:
+                                    cells.append((x + gx - c0 + 1, top + gy))
+                x += w + (1 if b else 0) + gap
+            right_edge = x - gap
+        else:
+            if bold:
+                adv = max(adv, 7)
+            wtot = (len(s) - 1) * adv + (6 if bold else 5)
+            x = cx - wtot // 2
+            cells = []
+            for ch in s:
+                rows = GL[ch]
+                for gy in range(11):
+                    for gx in range(5):
+                        if rows[gy] & (1 << (4 - gx)):
+                            cells.append((x + gx, top + gy))
+                            if bold:
+                                cells.append((x + gx + 1, top + gy))
+                x += adv
+            right_edge = x - adv + (6 if bold else 5)
         ring = 1 if (outline is not None or shadow is not None) else 0
         if clip:
             for (px_, py_) in cells:
@@ -96,7 +121,7 @@ class Canvas:
                         self.a[py_ + dy, px_ + dx] = outline
         for px_, py_ in cells:
             self.a[py_, px_] = ink
-        return x - adv + (6 if bold else 5)  # right edge
+        return right_edge  # right edge
 
     def sheet_rects(self):
         out = []
@@ -208,16 +233,105 @@ def ornate_ok(word, pressed):
     return build
 
 
+HEX_FACE_N = [12, 2, 9, 5, 6, 5, 5, 9, 9, 5, 6, 9, 5, 6, 6, 6, 6, 10, 2, 14]  # rows 1..20 (normal)
+HEX_FACE_P = [13, 2, 10, 6, 7, 6, 6, 10, 10, 6, 7, 10, 4, 7, 6, 7, 7, 11, 2, 14]  # rows 2..21 (pressed)
+
+
 def hex_edit(t, word, m=0, left_glyph=False):
     c = simple(t, base=m)
-    # column 9 is bare face on the hex plates; on the Back plate the kana starts at x=9 in rows 9-14, so use column 8 there
-    c.rows_fill(9 if left_glyph else 10, 63, 1, 21, (lambda y: 8 if 9 <= y <= 14 else 9) if left_glyph else 9)
-    c.text(word, 36, 7, 15, outline=1, bold=True, clip=(10, 1, 63, 21))
+    pressed = int(c.orig[0, 32]) == 0
+    y0, y1 = (2, 22) if pressed else (1, 21)
+    face = HEX_FACE_P if pressed else HEX_FACE_N
+    c.patch_fill(10, 64, y0, y1, lambda x, y: face[y - y0])
+    if left_glyph:
+        c.patch_fill(9, 10, y0 + 5, y1 - 3, lambda x, y: face[y - y0])
+    c.text(word, 36, 8 if pressed else 7, 15, outline=1, bold=True, clip=(10, y0, 63, y1))
     return c
 
 
 def hex_button(word):
-    return lambda t: [hex_edit(t, word)]
+    return lambda t: [hex_edit(t, word, left_glyph=True)]
+
+
+def shex_ok(t):
+    """56x24 (0x400) short hex OK plate, normal or pressed (row 0 blank)."""
+    c = Canvas(t, [[r * 8 + col for col in range(7)] for r in range(3)])
+    pressed = int(c.orig[0, 28]) == 0
+    y0, y1 = (2, 22) if pressed else (1, 21)
+    face = HEX_FACE_P if pressed else HEX_FACE_N
+    c.patch_fill(9, 46, y0, y1, lambda x, y: face[y - y0])
+    c.text("OK", 27, 8 if pressed else 7, 15, outline=1, bold=True, adv=8, clip=(9, y0, 46, y1))
+    return [c]
+
+
+SPLATE_N = [12, 2, 4, 4, 12, 2, 3] + [4] * 9 + [12, 2, 3, 4, 2, 12]
+SPLATE_P = [12, 2, 9, 9, 12, 2, 4] + [9] * 9 + [12, 2, 4, 9, 2, 12]
+
+
+def splate_ok(pressed):
+    face = SPLATE_P if pressed else SPLATE_N
+
+    def build(t):
+        c = Canvas(t, [[r * 8 + col for col in range(7)] for r in range(3)])
+        c.patch_fill(10, 46, 1, 23, lambda x, y: face[y - 1])
+        c.text("OK", 28, 7, 15, outline=1, adv=9, bold=True, clip=(10, 1, 46, 23))
+        return [c]
+    return build
+
+
+def rnd_canvas(t):
+    """72x24 (0x500) rounded/knob or shop button: tiles 0..23 (8x3) + tiles 32,34,36 (1x3 right cap)."""
+    return Canvas(t, [[r * 8 + col for col in range(8)] + [32 + r * 2] for r in range(3)])
+
+
+def rnd_button(word, pressed):
+    """72x24 rounded/knob button (Next / Continue).  Copies clean knobs from rnd_next_n/p so Continue's wide kana
+    are erased cleanly without leaving artifacts on the left/right knobs."""
+    ref_va = 0x021805CC if pressed else 0x0217E2CC
+    y0, y1 = (2, 22) if pressed else (1, 21)
+
+    def build(t):
+        ref = rnd_canvas(load_tiles(ref_va, 0x500))
+        c = rnd_canvas(t)
+        # restore clean knobs + top/bottom edge (rows 1..21 across x=8..64) from rnd_next_n/p
+        c.patch_fill(8, 64, 1, 22, lambda x, y: int(ref.orig[y, 50]) if 16 <= x < 56 and y0 <= y < y1 else int(ref.orig[y, x]))
+        use_prop = len(word) > 5
+        c.text(word, 36, 8 if pressed else 7, 15, outline=2 if pressed else 1,
+               bold=not use_prop, prop=use_prop, clip=(10, y0, 62, y1))
+        return [c]
+    return build
+
+
+SHOP_FACE_N = [4, 12, 2, 3] + [4] * 9 + [12, 2, 3]  # rows 4..19
+SHOP_FACE_P = [9, 12, 2, 4] + [9] * 9 + [12, 2, 4]  # rows 4..19
+
+
+def shop_button(word, pressed):
+    """72x24 scalloped red/gold shop button (Buy / Sell / Purchase / Back)."""
+    ref_back = 0x021800CC if pressed else 0x0217FBCC
+    ref_buy = 0x0217F1CC if pressed else 0x0217ECCC
+    face = SHOP_FACE_P if pressed else SHOP_FACE_N
+
+    def build(t):
+        rb = rnd_canvas(load_tiles(ref_back, 0x500))
+        rk = rnd_canvas(load_tiles(ref_buy, 0x500))
+        c = rnd_canvas(t)
+        # rows 1, 2, 22 are 100% clean on shop_back; rows 3, 20, 21 repeat every 8 px cleanly in x=44..52 of shop_buy
+        scallop = {y: [int(rk.orig[y, 44 + ((x - 44) % 8)]) for x in range(8)] for y in (3, 20, 21)}
+
+        def bg(x, y):
+            if y in (1, 2, 22):
+                return int(rb.orig[y, x])
+            if y in (3, 20, 21):
+                return scallop[y][(x - 44) % 8]
+            return face[y - 4]
+
+        c.patch_fill(11, 61, 1, 23, bg)
+        use_prop = len(word) > 5
+        c.text(word, 36, 7, 15, outline=1, adv=8 if len(word) >= 4 else 9,
+               bold=not use_prop, prop=use_prop, clip=(11, 3, 61, 21))
+        return [c]
+    return build
 
 
 def swirl_edit(t, word, m, tl):
@@ -249,10 +363,31 @@ def reselect(t):
 asset("wl_reselect", 0x0209EFE8, 0x500, note="size 0x500; Reselect")(reselect)
 asset("ok_n", [0x020B2FDC, 0x020E3578, 0x021725B0], 0x500, note="size 0x500 each (3 identical copies); OK normal")(ornate_ok("OK", False))
 asset("ok_p", [0x020B34DC, 0x020E3A78, 0x02172AB0], 0x500, note="size 0x500 each (3 identical copies); OK pressed")(ornate_ok("OK", True))
-asset("hx_quit_n", 0x020A0D8C, 0x500, note="size 0x500; Quit normal")(hex_button("Quit"))
-asset("hx_quit_p", 0x020A1C8C, 0x500, note="size 0x500; Quit pressed")(hex_button("Quit"))
-asset("hx_end_n", 0x020A128C, 0x500, note="size 0x500; End normal")(hex_button("End"))
-asset("hx_end_p", 0x020A178C, 0x500, note="size 0x500; End pressed")(hex_button("End"))
+asset("hx_quit_n", [0x020A0D8C, 0x02181ECC], 0x500, note="size 0x500 each (2 identical copies); Quit normal")(hex_button("Quit"))
+asset("hx_quit_p", [0x020A1C8C, 0x020E2678, 0x021819CC, 0x02182BC8], 0x500, note="size 0x500 each (4 identical copies); Quit pressed")(hex_button("Quit"))
+asset("hx_end_n", [0x020A128C, 0x020E2178, 0x0217C4CC], 0x500, note="size 0x500 each (3 identical copies); End normal")(hex_button("End"))
+asset("hx_end_p", [0x020A178C, 0x0217D3CC], 0x500, note="size 0x500 each (2 identical copies); End pressed")(hex_button("End"))
+asset("hx_save_n", [0x020E2B78, 0x0217BACC, 0x021830C8], 0x500, note="size 0x500 each (3 identical copies); Save normal")(hex_button("Save"))
+asset("hx_save_p", 0x0217BFCC, 0x500, note="size 0x500; Save pressed")(hex_button("Save"))
+asset("hx_back_n", [0x02105EA4, 0x021823CC], 0x500, note="size 0x500 each (2 identical copies); Back normal")(hex_button("Back"))
+asset("hx_back_p", [0x021059A4, 0x021814CC], 0x500, note="size 0x500 each (2 identical copies); Back pressed")(hex_button("Back"))
+asset("hx_ok_n", 0x02180ACC, 0x500, note="size 0x500; OK normal (hex)")(hex_button("OK"))
+asset("hx_ok_p", 0x02180FCC, 0x500, note="size 0x500; OK pressed (hex)")(hex_button("OK"))
+asset("shex_ok_n", 0x0217AECC, 0x400, note="size 0x400; OK normal (short hex 56x24)")(shex_ok)
+asset("shex_ok_p", 0x0217B2CC, 0x400, note="size 0x400; OK pressed (short hex 56x24)")(shex_ok)
+asset("splate_ok_n", 0x02179ECC, 0x400, note="size 0x400; OK normal (ornate plate 56x24)")(splate_ok(False))
+asset("splate_ok_p", 0x0217A2CC, 0x400, note="size 0x400; OK pressed (ornate plate 56x24)")(splate_ok(True))
+asset("rnd_next_n", 0x0217E2CC, 0x500, note="size 0x500; Next normal")(rnd_button("Next", False))
+asset("rnd_next_p", 0x021805CC, 0x500, note="size 0x500; Next pressed")(rnd_button("Next", True))
+asset("rnd_cont_n", [0x020E3078, 0x0217E7CC], 0x500, note="size 0x500 each (2 identical copies); Continue normal")(rnd_button("Continue", False))
+asset("rnd_cont_p", 0x0217F6CC, 0x500, note="size 0x500; Continue pressed")(rnd_button("Continue", True))
+asset("shop_sell", [0x0217C9CC, 0x0217CECC], 0x500, note="size 0x500 each (2 identical copies); Sell (shop)")(shop_button("Sell", False))
+asset("shop_purchase_n", 0x0217D8CC, 0x500, note="size 0x500; Purchase normal (shop)")(shop_button("Purchase", False))
+asset("shop_purchase_p", 0x0217DDCC, 0x500, note="size 0x500; Purchase pressed (shop)")(shop_button("Purchase", True))
+asset("shop_buy_n", 0x0217ECCC, 0x500, note="size 0x500; Buy normal (shop)")(shop_button("Buy", False))
+asset("shop_buy_p", 0x0217F1CC, 0x500, note="size 0x500; Buy pressed (shop)")(shop_button("Buy", True))
+asset("shop_back_n", 0x0217FBCC, 0x500, note="size 0x500; Back normal (shop)")(shop_button("Back", False))
+asset("shop_back_p", 0x021800CC, 0x500, note="size 0x500; Back pressed (shop)")(shop_button("Back", True))
 
 
 def dark_back(t):
@@ -367,8 +502,8 @@ asset("cafe_quit", 0x02162B28, 0x800, note="size 0x800; Quit normal (tiles 0-22,
 asset("cafe_sheet", 0x02163328, 0x2600, note="size 0x2600; OK x2 (tiles 0, 32; 7 wide), Back/Cook/Quit normal (tiles 64,144,224) + pressed (104,184,264), 8 wide x 3 rows each")(cafe_sheet)
 
 
-# ---- deck edit sort buttons: 12 x (32x24, 4 wide x 3 rows) from tile 64; 6 normal then 6 pressed. 攻 防 LV 属 名 ☆ + 順
-SORT_WORDS = ["ATK", "DEF", "Lv", "Type", "Name", "Cost"]
+# ---- deck edit sort buttons: 12 x (32x24, 4 wide x 3 rows) from tile 64; 6 normal then 6 pressed. 攻 防 LV 国 名 ☆ + 順
+SORT_WORDS = ["ATK", "DEF", "Lv", "World", "Name", "Star"]
 
 
 def sort_sheet(t):
@@ -384,12 +519,12 @@ def sort_sheet(t):
             tab.append(max(set(vals), key=vals.count))
         c.patch_fill(2, 32, 1, 15, lambda x, y: tab[y - 1])
         w = SORT_WORDS[k % 6]
-        c.text(w, 17, 2, 1, adv=7 if len(w) < 4 else 6, clip=(2, 1, 32, 15))
+        c.text(w, 17, 2, 1, adv=7 if len(w) < 4 else 6, prop=len(w) >= 5, clip=(2, 1, 32, 15))
         out.append(c)
     return out
 
 
-asset("sort_sheet", 0x020B5D88, 0x1A00, note="size 0x1A00; sort buttons ATK/DEF/Lv/Type/Name/Cost, normal tiles 64+12k (k0-5) and pressed (k6-11), each 4 wide x 3 rows; hand sprites tiles 0-63 untouched")(sort_sheet)
+asset("sort_sheet", 0x020B5D88, 0x1A00, note="size 0x1A00; sort buttons ATK/DEF/Lv/World/Name/Star (攻順/防順/LV順/国順/名順/☆順), normal tiles 64+12k (k0-5) and pressed (k6-11), each 4 wide x 3 rows; hand sprites tiles 0-63 untouched")(sort_sheet)
 
 
 # ---- menu tabs: 64x16 pills stored as two 32x16 pieces (tiles b..b+7 left, b+8..b+15 right; 4 wide x 2 rows each)
@@ -424,10 +559,12 @@ def main(argv=None):
         for c in cv:
             c.commit()
         png = OUT / (name + ".png")
-        sheet_png(t, tw).save(png)
+        im = sheet_png(t, tw)
+        im.save(png)
         binf = OUT / (name + ".bin")
-        subprocess.run([sys.executable, "-X", "utf8", str(HERE / "gfx.py"), "import-arm9", hex(vas[0]), str(png),
-                        str(binf), "--size", hex(size), "--tiles-w", str(tw)], check=True, stdout=subprocess.DEVNULL)
+        packed = gfx.pack_tiles(im, gfx.ARM9_PALETTE, 4, tw)
+        assert len(packed) == size, (name, len(packed), size)
+        binf.write_bytes(packed)
         for va in vas:
             rows.append("arm9\t0x%08X\tgfx/out/g_buttons/%s.bin\t%d\t%s" % (va, name, tw, note))
         if a.scratch:

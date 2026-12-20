@@ -122,9 +122,11 @@ def decomp_arika(data, start=0):
 
 def compress_arika(raw):
     """Greedy Arika LZ (format: decomp_arika): back-refs of 3..34 bytes up to 1024 back, else literal runs <= 128."""
-    if len(raw) > 0xFFFFFF:
+    raw = bytes(raw)
+    nraw = len(raw)
+    if nraw > 0xFFFFFF:
         raise ValueError("too large for 24-bit Arika header")
-    out = bytearray([(len(raw) >> 16) & 0xFF, (len(raw) >> 8) & 0xFF, len(raw) & 0xFF])
+    out = bytearray([(nraw >> 16) & 0xFF, (nraw >> 8) & 0xFF, nraw & 0xFF])
     lit = bytearray()
 
     def flush():
@@ -133,16 +135,23 @@ def compress_arika(raw):
             out.extend(lit[k:k + 128])
         lit.clear()
     p = 0
-    while p < len(raw):
+    while p < nraw:
         best, bdisp = 0, 0
-        for disp in range(1, min(1024, p) + 1):
-            n = 0
-            while n < 34 and p + n < len(raw) and raw[p + n] == raw[p + n - disp]:
-                n += 1
-            if n > best:
-                best, bdisp = n, disp
-                if n == 34:
-                    break
+        if p + 3 <= nraw:
+            win = max(0, p - 1024)
+            pat = raw[p:p + 3]
+            q = raw.rfind(pat, win, p)
+            while q != -1:
+                disp = p - q
+                ml = min(34, nraw - p)
+                n = 3
+                while n < ml and raw[p + n] == raw[q + n]:
+                    n += 1
+                if n > best:
+                    best, bdisp = n, disp
+                    if n == 34:
+                        break
+                q = raw.rfind(pat, win, q)
         if best >= 3:
             flush()
             out += bytes([0x80 | ((best - 3) << 2) | ((bdisp - 1) >> 8), (bdisp - 1) & 0xFF])
@@ -151,7 +160,7 @@ def compress_arika(raw):
             lit.append(raw[p])
             p += 1
     flush()
-    assert decomp_arika(bytes(out)) == bytes(raw)  # self-check: round-trips
+    assert decomp_arika(bytes(out)) == raw  # self-check: round-trips
     return bytes(out)
 
 
@@ -360,9 +369,7 @@ def draw_text(im, x, y, text, color=1, scale=1, spacing=0, shadow=None):
         rows = gl.get(ch)
         if rows is None:
             raise ValueError("non-ASCII char %r" % ch)
-        for dx_off, dy_off, col in ((0, 0, color), (1, 1, shadow)) if shadow is not None else ((0, 0, color),):
-            if shadow is not None and dx_off == 0:
-                continue
+        for dx_off, dy_off, col in ((1, 1, shadow), (0, 0, color)) if shadow is not None else ((0, 0, color),):
             for gy in range(11):
                 bits = rows[gy]
                 if not bits:

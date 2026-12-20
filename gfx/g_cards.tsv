@@ -7,3 +7,17 @@ ancg	bmp/mes_deck.ancg	gfx/out/g_cards/mes_deck.ancg	32	Notice! + 2 lines (the g
 ancg	bmp/double01.ancg	gfx/out/g_cards/double01.ancg	32	8bpp 256x224 tutorial diagram: 決定 -> OK, name tags -> Sakura / Syaoran
 ancg	bmp/double02.ancg	gfx/out/g_cards/double02.ancg	32	8bpp 256x224 tutorial diagram: 決定 -> OK, name tags -> Sakura / Syaoran
 ancg	bmp/double03.ancg	gfx/out/g_cards/double03.ancg	32	8bpp 256x224 tutorial diagram: 決定 -> OK, name tags -> Sakura / Syaoran
+ancg	bmp/B08_DOUBLE01.ancg	gfx/out/g_cards/B08_DOUBLE01.ancg	32	8bpp 256x192 tutorial: 決定 -> OK
+ancg	bmp/B08_DOUBLE02.ancg	gfx/out/g_cards/B08_DOUBLE02.ancg	32	8bpp 256x192 tutorial: 決定 -> OK
+ancg	bmp/B08_DOUBLE03.ancg	gfx/out/g_cards/B08_DOUBLE03.ancg	32	8bpp 256x192 tutorial: 決定 -> OK
+ancg	bmp/B08_DOUBLE04.ancg	gfx/out/g_cards/B08_DOUBLE04.ancg	32	8bpp 256x192 tutorial: 決定 -> OK
+ancg	bmp/B08_SITAGAMEN05.ancg	gfx/out/g_cards/B08_SITAGAMEN05.ancg	32	8bpp 256x192 tutorial: 決定 -> OK
+ancg	bmp/B08_HENSYU01.ancg	gfx/out/g_cards/B08_HENSYU01.ancg	32	8bpp 256x192 tutorial: バトル開始 -> Battle Start, デッキ編集 -> Deck Edit
+ancg	bmp/B08_HENSYU02.ancg	gfx/out/g_cards/B08_HENSYU02.ancg	32	8bpp 256x192 tutorial: バトル開始 -> Battle Start, デッキ編集 -> Deck Edit
+ancg	bmp/B08_HENSYU03.ancg	gfx/out/g_cards/B08_HENSYU03.ancg	32	8bpp 256x192 deck-edit tutorial: tabs/sort/names/Done
+ancg	bmp/B08_HENSYU04.ancg	gfx/out/g_cards/B08_HENSYU04.ancg	32	8bpp 256x192 deck-edit tutorial: tabs/sort/names/Done
+ancg	bmp/B08_HENSYU05.ancg	gfx/out/g_cards/B08_HENSYU05.ancg	32	8bpp 256x192 deck-edit tutorial: tabs/sort/names/Done
+ancg	bmp/B08_HENSYU06.ancg	gfx/out/g_cards/B08_HENSYU06.ancg	32	8bpp 256x192 deck-edit tutorial: tabs/sort/names/Done
+ancg	bmp/B08_TOKUSYU01.ancg	gfx/out/g_cards/B08_TOKUSYU01.ancg	32	8bpp 256x192 ability tutorial: Syaoran/Attack/Defense/Trigger/On Win/Ability
+ancg	bmp/B08_TOKUSYU02.ancg	gfx/out/g_cards/B08_TOKUSYU02.ancg	32	8bpp 256x192 ability tutorial: Syaoran/Attack/Defense/Trigger/On Win/Ability
+ancg	bmp/B08_TOKUSYU03.ancg	gfx/out/g_cards/B08_TOKUSYU03.ancg	32	8bpp 256x192 ability tutorial: Syaoran/Attack/Defense/Trigger/On Win/Ability
