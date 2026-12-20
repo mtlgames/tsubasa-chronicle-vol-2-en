@@ -30,6 +30,13 @@ Signature: `draw_glyph(int tile_idx, int glyph_id, int color_idx)`
 - `bmp/bg_font.ancg`, `bmp/bg_font_02.ancg`, `bmp/bg_font_02_16.ancg`: 8x8 ASCII debug/system BG bitmap fonts.
 - `bmp/font_number0*.ancg`, `bmp/font_btlstatus0_num.ancg`, `bmp/number.ancg`, `bmp/number_doko.ancg`: numeric digit sprite sheets (no Japanese text).
 
+## Phase 5 English Digraph Font (implemented in `tools/engfont.py`, marker build `tools/marker_build.py`)
+
+- Keep the existing 12x12 1bpp font table at `arm9+0x0859B0` (1,792 cells) and the 12-px glyph advance/OAM logic unchanged: replace the font cells with 244–N digraph cells mapping an ordered pair of printable ASCII chars to one 16-bit glyph id. Each 6-px half-cell holds a 5x11 Shinonome ASCII glyph (left at x=0..4, right at x=6..10; the blitter's shadow fits in the unused columns/row).
+- `tools/engfont.py` assigns distinct ids 0..N-1 to all 2-char cells used by the English text (odd text runs pad their last cell with a space) and emits the full `0x7E00`-byte font table. `tools/marker_build.py` rebuilt dialogue + UI overlays with `<id> Quick brown` markers, kept original control tokens, updated all 1,686 UI pointer refs and the 9,980 dialogue pointer table entries, and boots in DeSmuME (`--smoke`, `SCENE='mode_select'` shot shows `[U357C] Quick brown`; `docs/boxes_shots/ui.png`). Marker build does not use the 2 Shift-JIS wireless prompt slots (font cells for their kana ids are blank in marker build).
+- Measured boxes: dialogue auto-wraps at 17 JP glyph cells/line = 34 half-cells (`boxes.py` units; 2 lines/page); UI text standard line 19 glyph cells = 38 half-cells; wireless prompt slot 15 fullwidth chars = 30 half-cells. `docs/boxes.tsv` + `build/text.tsv` pass `tools/skill.py` skill `boxes.py` (`tools/phase5_check.py` exits 0).
+- Phase 7 plan: encode English `en` fields with the same pair codec into each overlay (control tokens via `tools/extract.py` token bytes; placeholders render as `?`), replace the font table, update all pointer refs, and handle the 2 Shift-JIS wireless prompts (their raw slot is 15 fullwidth chars per address; patch or reserve glyph ids so the converter draws the English translation).
+
 ## Phase 5 Engine Spike Implications (Design Note)
 - **Why plain 12 px fullwidth English won't fit:** At 12 px per glyph, a dialogue line holds only ~18 characters, and OAM sprite count limits a 3-line dialogue page to ~54-60 characters.
 - **Two strong English font options for Phase 5:**
