@@ -328,7 +328,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それがさっぱりわかんねぇんだ",
-   "en": "I have no idea at all."
+   "en": "Got no damn clue."
   },
   {
    "id": "D3341",
@@ -360,7 +360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そんなもんあるわけねぇだろ",
-   "en": "There's no way I'd have that."
+   "en": "Like hell I'd have that."
   },
   {
    "id": "D3345",
@@ -456,7 +456,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ここのやつになんか聞くと[nl]金取られるんだよな",
-   "en": "[speed:04]Asking the guy here anything[nl]costs money, doesn't it?"
+   "en": "[speed:04]Ask for info here and it'll[nl]cost us, won't it?"
   },
   {
    "id": "D3357",
@@ -672,7 +672,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "金を取るだけあって[nl]あの[color:6]情報屋[color:0]の情報は役に立つからな",
-   "en": "For the price he charges,[nl]that [color:6]info broker[color:0]'s info is handy."
+   "en": "For what they charge, that[nl][color:6]info broker[color:0]'s info is handy."
   },
   {
    "id": "D3384",
@@ -760,7 +760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]さっきもらった弁当[nl]甘いモンじゃねぇだろうな？",
-   "en": "[speed:04]That lunch I got earlier[nl]better not be sweet, got it?"
+   "en": "[speed:04]That lunch we got earlier[nl]better not be sweet, right?"
   },
   {
    "id": "D3395",
@@ -1312,7 +1312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]今日は[color:3]ファイさんたち[color:0]が[nl]おいしいものを作ってくれるそうです",
-   "en": "[speed:04]Today [color:3]Fai-san[color:0]'s group is[nl]cooking something tasty!"
+   "en": "[speed:04][color:3]Fai-san[color:0] and the others are[nl]making something tasty today!"
   },
   {
    "id": "D3464",
@@ -3064,7 +3064,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "色々試してみるといいですよ[nl][wait:20]それでは",
-   "en": "You should try different[nl][wait:20]things. Now then."
+   "en": "You should try different[nl][wait:20]things. Good day."
   },
   {
    "id": "D3683",
@@ -3168,7 +3168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "色々試してみるといいですよ[nl][wait:20]それでは",
-   "en": "You should try different[nl][wait:20]things. Now then."
+   "en": "You should try different[nl][wait:20]things. Good day."
   },
   {
    "id": "D3696",
@@ -3264,7 +3264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "色々試してみるといいですよ[nl][wait:20]それでは",
-   "en": "You should try different[nl][wait:20]things. Now then."
+   "en": "You should try different[nl][wait:20]things. Good day."
   },
   {
    "id": "D3708",
@@ -3368,7 +3368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "色々試してみるといいですよ[nl][wait:20]それでは",
-   "en": "You should try different[nl][wait:20]things. Now then."
+   "en": "You should try different[nl][wait:20]things. Good day."
   },
   {
    "id": "D3721",
@@ -3384,7 +3384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]たっだいまー！[nl][nl]どうするの？[nl][flag6]カードチェンジ[state:00][nl][flag7]お菓子作り[state:01][nl][flag8]特にない[state:02]",
-   "en": "[speed:04]I'm baaack![nl][nl]What do you want to do?[nl][flag6]Card Change[state:00][nl][flag7]Make Sweets[state:01][nl][flag8]Nothing[state:02]"
+   "en": "[speed:04]Mokona's baaack![nl][nl]What do you want to do?[nl][flag6]Card Change[state:00][nl][flag7]Make Sweets[state:01][nl][flag8]Nothing[state:02]"
   },
   {
    "id": "D3723",
@@ -3392,7 +3392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ[color:3]侑子[color:0]を呼ぶよー",
-   "en": "Then I'll call [color:3]Yuko[color:0]~"
+   "en": "Then Mokona will call [color:3]Yuko[color:0]~"
   },
   {
    "id": "D3724",
@@ -3536,7 +3536,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ[color:3]侑子[color:0]を呼ぶよー",
-   "en": "Then I'll call [color:3]Yuko[color:0]~"
+   "en": "Then Mokona will call [color:3]Yuko[color:0]~"
   },
   {
    "id": "D3742",
@@ -3680,7 +3680,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ[color:3]侑子[color:0]を呼ぶよー",
-   "en": "Then I'll call [color:3]Yuko[color:0]~"
+   "en": "Then Mokona will call [color:3]Yuko[color:0]~"
   },
   {
    "id": "D3760",
@@ -3824,7 +3824,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ[color:3]侑子[color:0]を呼ぶよー",
-   "en": "Then I'll call [color:3]Yuko[color:0]~"
+   "en": "Then Mokona will call [color:3]Yuko[color:0]~"
   },
   {
    "id": "D3778",
@@ -3992,7 +3992,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "それじゃ[color:3]侑子[color:0]を呼ぶよー",
-   "en": "Then I'll call [color:3]Yuko[color:0]~"
+   "en": "Then Mokona will call [color:3]Yuko[color:0]~"
   },
   {
    "id": "D3799",
@@ -7776,7 +7776,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]そんなん知ったこっちゃねー[nl][wait:20]てめぇらんとこのリーダーを呼べ",
-   "en": "[speed:04]I don't care about that.[nl][wait:20]Go call your leader."
+   "en": "[speed:04]Like I give a damn.[nl][wait:20]Bring out your leader."
   },
   {
    "id": "D4272",

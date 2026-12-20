@@ -760,7 +760,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]素晴らしいです！[fx8][nl][nl]しっかりていねいに調理された[nl]真心のこもった優しい味…[nl][nl]さすが噂のお店ですね[nl][wait:20]本当においしかったです",
-   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste...[nl][nl]This shop lives up to the buzz![nl][wait:20]It was truly delicious."
+   "en": "[speed:03][fx8]Wonderful![fx8][nl][nl]Prepared with such care,[nl]a gentle, heartfelt taste...[nl][nl]It lives up to its reputation.[nl][wait:20]It was truly delicious."
   },
   {
    "id": "D7795",
@@ -3712,7 +3712,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそうだな[nl][wait:20]それじゃ、いただくよ",
-   "en": "Looks good.[nl][wait:20]Well then, let's eat."
+   "en": "Looks good.[nl][wait:20]All right, I'll dig in."
   },
   {
    "id": "D8164",
@@ -3816,7 +3816,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそうだな[nl][wait:20]それじゃ、いただくよ",
-   "en": "Looks good.[nl][wait:20]Well then, let's eat."
+   "en": "Looks good.[nl][wait:20]All right, I'll dig in."
   },
   {
    "id": "D8177",
@@ -3920,7 +3920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそうだな[nl][wait:20]それじゃ、いただくよ",
-   "en": "Looks good.[nl][wait:20]Well then, let's eat."
+   "en": "Looks good.[nl][wait:20]All right, I'll dig in."
   },
   {
    "id": "D8190",
@@ -4008,7 +4008,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそうだな[nl][wait:20]それじゃ、いただくよ",
-   "en": "Looks good.[nl][wait:20]Well then, let's eat."
+   "en": "Looks good.[nl][wait:20]All right, I'll dig in."
   },
   {
    "id": "D8201",
@@ -4704,7 +4704,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そうじゃのぉ〜[nl][wait:20]んー…[nl][nl]では[color:1]マーブルシフォンケーキ[color:0]に[nl]するかのぉ",
-   "en": "Hmm, well now~[nl][wait:20]Hmm...[nl][nl]Then I'll take the[nl][color:1]marble chiffon cake[color:0], I reckon."
+   "en": "Hmm, well now~[nl][wait:20]Hmm...[nl][nl]Then I'll take the[nl][color:1]marble chiffon cake[color:0], I think."
   },
   {
    "id": "D8288",
@@ -5800,7 +5800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03]へぇー、こいつはうまそうだ[nl][wait:20]それじゃ、いただくよ",
-   "en": "[speed:03]Hey, that looks good.[nl][wait:20]Well then, let me try it."
+   "en": "[speed:03]Hey, that looks good.[nl][wait:20]All right, I'll dig in."
   },
   {
    "id": "D8425",
@@ -5848,7 +5848,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]また来させてもらうよ[nl][wait:20]じゃ、ありがとな",
-   "en": "[speed:04]I'll come by again.[nl][wait:20]Well then, thanks."
+   "en": "[speed:04]I'll come by again.[nl][wait:20]Anyway, thanks."
   },
   {
    "id": "D8431",
@@ -5896,7 +5896,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそうだな[nl][wait:20]それじゃ、いただくよ",
-   "en": "Looks good.[nl][wait:20]Well then, let's eat."
+   "en": "Looks good.[nl][wait:20]All right, I'll dig in."
   },
   {
    "id": "D8437",
@@ -5920,7 +5920,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]あぁ、いい味だ[nl][nl]こんど来る時も期待してるよ[nl][wait:20]じゃ、ごちそうさん",
-   "en": "[speed:04]Ahh, good flavor.[nl][nl]I'll look forward to next time.[nl][wait:20]Well then, thanks for the meal."
+   "en": "[speed:04]Ahh, good flavor.[nl][nl]I'll look forward to next time.[nl][wait:20]Anyway, thanks for the meal."
   },
   {
    "id": "D8440",
@@ -5984,7 +5984,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそうだな[nl][wait:20]それじゃ、いただくよ",
-   "en": "Looks good.[nl][wait:20]Well then, let's eat."
+   "en": "Looks good.[nl][wait:20]All right, I'll dig in."
   },
   {
    "id": "D8448",
@@ -8400,7 +8400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]うん、うまい！[nl][nl]こんど来る時はできたら[color:1]生クリーム[color:0]をいっぱい入れてくれよな[nl][nl]次もうまいお菓子期待してるぜ[nl][wait:20]じゃ、またな、ごちそうさん！",
-   "en": "[speed:04]Yeah, tasty![nl][nl]Next time, put lots of[nl][color:1]fresh cream[color:0] in if you can.[nl][nl]Keep the good sweets comin'.[nl][wait:20]Well then, see ya, thanks!"
+   "en": "[speed:04]Yeah, tasty![nl][nl]Next time, put lots of[nl][color:1]fresh cream[color:0] in if you can.[nl][nl]Keep the good sweets comin'.[nl][wait:20]Anyway, see ya, thanks!"
   },
   {
    "id": "D8750",

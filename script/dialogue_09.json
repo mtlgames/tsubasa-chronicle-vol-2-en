@@ -5440,7 +5440,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8]ん〜〜〜！うまい！！[fx8][nl][nl]ちゃんと作りこんであって[nl]心のこもった優しい味だな",
-   "en": "[speed:03][fx8]Mmm~~~! Delicious!![fx8][nl][nl]Crafted with real care,[nl]a gentle, heartfelt taste!"
+   "en": "[speed:03][fx8]Mmm~! Delicious!![fx8][nl][nl]Really well made, with[nl]a warm, heartfelt taste!"
   },
   {
    "id": "D9480",
@@ -5552,7 +5552,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそー[nl][wait:20]んじゃ、いっただきまーす",
-   "en": "Looks so tasty~[nl][wait:20]Then let's dig in~!"
+   "en": "Looks tasty~[nl][wait:20]Let's dig in!"
   },
   {
    "id": "D9494",
@@ -5640,7 +5640,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそー[nl][wait:20]んじゃ、いっただきまーす",
-   "en": "Looks so tasty~[nl][wait:20]Then let's dig in~!"
+   "en": "Looks tasty~[nl][wait:20]Let's dig in!"
   },
   {
    "id": "D9505",
@@ -5728,7 +5728,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそー[nl][wait:20]んじゃ、いっただきまーす",
-   "en": "Looks so tasty~[nl][wait:20]Then let's dig in~!"
+   "en": "Looks tasty~[nl][wait:20]Let's dig in!"
   },
   {
    "id": "D9516",
@@ -5816,7 +5816,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "うまそー[nl][wait:20]んじゃ、いっただきまーす",
-   "en": "Looks so tasty~[nl][wait:20]Then let's dig in~!"
+   "en": "Looks tasty~[nl][wait:20]Let's dig in!"
   },
   {
    "id": "D9527",
@@ -8232,7 +8232,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ん〜〜[nl][nl]どれもおいしいけど[nl][wait:20]これも最高〜〜！[nl][nl]次は[color:1]クリームチーズ[color:0]を加えてくれたらもっと最高になるかも！[nl][nl]試してみてほしいな[nl][wait:20]だめ？",
-   "en": "[speed:04]Mmm~[nl][nl]They're all good, but[nl][wait:20]this is great too![nl][nl]With [color:1]cream cheese[color:0] next time,[nl]it might be even better![nl][nl]I'd love it if you'd try it.[nl][wait:20]Would you mind?"
+   "en": "[speed:04]Mmm~[nl][nl]They're all good, but[nl][wait:20]this is great too![nl][nl]With [color:1]cream cheese[color:0] next time,[nl]it might be even better![nl][nl]I'd love it if you'd try it.[nl][wait:20]Please?"
   },
   {
    "id": "D9829",
@@ -8240,7 +8240,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ううん、やってみるね",
-   "en": "Not at all, I'll try it!"
+   "en": "Sure, I'll try it."
   },
   {
    "id": "D9830",
@@ -8344,7 +8344,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ん〜〜[nl][nl]どれもおいしいけど[nl][wait:20]これも最高〜〜！[nl][nl]次は[color:1]チョコレート[color:0]を減らしてくれたらもっと最高になるかも！[nl][nl]試してみてほしいな[nl][wait:20]だめ？",
-   "en": "[speed:04]Mmm~[nl][nl]It's all tasty, but[nl][wait:20]this is the best~~![nl][nl]Next time, less [color:1]chocolate[color:0] might[nl]make it even better![nl][nl]I'd love you to try it.[nl][wait:20]Would you mind?"
+   "en": "[speed:04]Mmm~[nl][nl]They're all good, but[nl][wait:20]this is great too![nl][nl]With less [color:1]chocolate[color:0] next time,[nl]it might be even better![nl][nl]I'd love it if you'd try it.[nl][wait:20]Please?"
   },
   {
    "id": "D9843",
@@ -8352,7 +8352,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ううん、やってみるね",
-   "en": "Not at all, I'll try it!"
+   "en": "Sure, I'll try it."
   },
   {
    "id": "D9844",

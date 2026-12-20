@@ -216,7 +216,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]ちょっと[color:3]小狼くん[color:0]にごちそうをねー",
-   "en": "[speed:04]I've got a little treat[nl]planned for [color:3]Syaoran-kun[color:0]~"
+   "en": "[speed:04]Just giving [color:3]Syaoran-kun[color:0][nl]a little treat~"
   },
   {
    "id": "D1127",
@@ -3432,7 +3432,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:1]「桜並木の事件」[color:0]と[color:1]「新種の鬼児」[color:0]…",
-   "en": "[color:1]\"The Sakura Avenue Incident\"[color:0][nl]and[color:1] \"the new Oni\"[color:0]..."
+   "en": "[color:1]\"The Cherry Blossom Path[nl]Incident\"[color:0] and [color:1]\"the new Oni\"[color:0]..."
   },
   {
    "id": "D1529",
@@ -3600,7 +3600,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "っていうか、[wait:10][fx8]やつの[color:1]巧断[color:0]！？[fx8]",
-   "en": "Or rather, [wait:10][fx8]is that his [color:1]Kudan[color:0]!?[fx8]"
+   "en": "More like, [wait:10][fx8]is that his [color:1]Kudan[color:0]!?[fx8]"
   },
   {
    "id": "D1550",

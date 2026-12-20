@@ -736,7 +736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "干渉できる値が限られているのは[nl]あちらも同じ[nl][nl]たとえ予測とちがうことが[nl]起こったとしても[nl][nl]それもまた「道筋」のうちだ",
-   "en": "Their interference is limited.[nl][nl]Even if something beyond[nl]our predictions happens,[nl][nl]that too is part of the[nl]'path'."
+   "en": "They too are limited in how much[nl]they can interfere.[nl][nl]Even if something beyond[nl]our predictions happens,[nl][nl]that too is part of the \"path\"."
   },
   {
    "id": "D2292",
@@ -2264,7 +2264,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そりゃ、おもしろそうだな",
-   "en": "Sounds interesting."
+   "en": "Now that sounds fun."
   },
   {
    "id": "D2483",
@@ -2360,7 +2360,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[color:1]鬼児を従えるモノ[color:0]に関しては[nl]ここでは教えられないと答えました",
-   "en": "She said she couldn't tell us[nl]about [color:1]the one who commands Oni[color:0]."
+   "en": "But she said she can't tell us[nl]about [color:1]the one who commands Oni[color:0]."
   },
   {
    "id": "D2495",
@@ -2368,7 +2368,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "だからなんだ？",
-   "en": "So what?"
+   "en": "And your point is?"
   },
   {
    "id": "D2496",
@@ -5800,7 +5800,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:05]良かった…[nl][wait:10]また会えて……！",
-   "en": "[speed:05]Thank goodness...[nl][wait:10]we can meet again...!"
+   "en": "[speed:05]Thank goodness...[nl][wait:10]we met again...!"
   },
   {
    "id": "D2925",
@@ -7392,7 +7392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "残留した力はごくわずかだけど[nl][wait:10]あの子が次元を超えた影響で[nl][nl]強さを増してしまったわ",
-   "en": "The remaining power is tiny,[nl][wait:10]but that boy crossed dimensions,[nl][nl]and it has grown stronger."
+   "en": "The remaining power is tiny,[nl][wait:10]but his jump across dimensions[nl][nl]caused it to grow stronger."
   },
   {
    "id": "D3124",
@@ -7960,7 +7960,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]星史郎さん[color:0]って人は[wait:10][color:1]羽根[color:0]の力で[nl]仮想現実を実体化させたけど[nl][nl]たとえ実体がなくたって[nl][wait:10]現実に存在するものは沢山あるわ",
-   "en": "[color:3]Seishiro-san[color:0],[wait:10] using the[nl][color:1]feather[color:0]'s power, made VR real,[nl][nl]but even without physical form,[nl][wait:10]many things exist in reality."
+   "en": "[color:3]Seishiro-san[color:0] used the[wait:10] [color:1]feather[color:0][nl]to make virtual reality real,[nl][nl]but even without physical form,[nl][wait:10]many things truly exist."
   },
   {
    "id": "D3195",

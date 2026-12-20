@@ -7928,7 +7928,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "聞いた事故の話どおりになって[nl][wait:10]ビックリしました[nl][nl]でも良かったです[nl][wait:20]すぐ上がってきて…",
-   "en": "It happened just like the story[nl]about the accidents,[wait:10] oh my![nl][nl]But I'm glad...[nl][wait:20]You came right back up..."
+   "en": "Just like the story--[nl][wait:10]you really scared me.[nl][nl]I'm just glad[nl][wait:20]you came right back up..."
   },
   {
    "id": "D0991",

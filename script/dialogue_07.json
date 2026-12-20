@@ -1392,7 +1392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "わたしね、[wait:10][color:3]小狼くん[color:0]に[nl]「ありがとう」って言ってもらうと[nl][nl]とってもうれしいの",
-   "en": "You know,[wait:10] when you say[nl]thank you to me, [color:3]Syaoran-kun[color:0],[nl][nl]I'm so happy."
+   "en": "You know,[wait:10] when you say[nl]\"thank you\" to me, [color:3]Syaoran-kun[color:0],[nl][nl]I'm so happy."
   },
   {
    "id": "D6774",
@@ -2248,7 +2248,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]わたしと[color:3]小狼くん[color:0]って[nl][wait:10]初めて会ったのって、いつなの？[nl][nl]もしかして[nl]小さい頃から知ってて……！",
-   "en": "[speed:04]When did you and I, [color:3]Syaoran-kun[color:0],[nl][wait:10]first meet?[nl][nl]Maybe we've known each other[nl]since we were little...!"
+   "en": "[speed:04][color:3]Syaoran-kun[color:0], when did we[nl][wait:10]first meet?[nl][nl]Maybe we've known each other[nl]since we were little...!"
   },
   {
    "id": "D6881",
@@ -4400,7 +4400,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "あなたの言葉が嘘かどうかは[nl]おれにはわかりません[nl][nl]でも、その吸血鬼を[nl]ずっと探してるっていうのは[nl][nl]本当だと思うから",
-   "en": "I can't tell whether your[nl]words are a lie or not.[nl][nl]But I think you really have[nl]hunted those vampires[nl][nl]all this time."
+   "en": "I can't tell whether your[nl]words are a lie or not.[nl][nl]But I believe you've been[nl]searching for those vampires[nl][nl]all this time."
   },
   {
    "id": "D7150",

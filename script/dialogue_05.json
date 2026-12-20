@@ -2720,7 +2720,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "オレの[color:1]試練[color:0]は[nl][color:6]ナユタヤ国[color:0]が舞台なわけだ",
-   "en": "My [color:1]Trial[color:0] takes place in[nl][color:6]Nayutaya Country[color:0]."
+   "en": "So my [color:1]Trial[color:0] is set in[nl][color:6]Nayutaya Country[color:0], huh~"
   },
   {
    "id": "D4740",
@@ -2736,7 +2736,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "でも、[wait:20]偽りを暴く力を示す[color:1]試練[color:0]かぁ…[nl][wait:20]いったいどんな[color:1]試練[color:0]なんだろうねぇ",
-   "en": "But,[wait:20] a [color:1]Trial[color:0] to expose[nl]lies...[wait:20] What kind of [color:1]Trial[color:0] is it?"
+   "en": "But,[wait:20] a [color:1]Trial[color:0] to expose lies...[nl][wait:20]What kind of [color:1]Trial[color:0] is that~?"
   },
   {
    "id": "D4742",
@@ -6672,7 +6672,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（もしかして…それが[color:1]鬼児[color:0]…）",
-   "en": "(Could that be...[color:1]an Oni[color:0]...)"
+   "en": "(Could those be... [color:1]Oni[color:0]...)"
   },
   {
    "id": "D5234",
@@ -8312,7 +8312,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "（まだ終わっていないから[nl][fx4]　[color:6]桜[fx4]都国[color:0]へもどれなかったのか）[nl][nl]（…でも、いったい誰が[nl][fx4]　封[fx4]印を解いたんだ…）",
-   "en": "(It's not over yet--so I[nl][fx4]couldn't leave[fx4] [color:6]Oto Country[color:0]...)[nl][nl](...But who on earth[nl][fx4]broke [fx4]the seal...?)"
+   "en": "(It's not over--so I couldn't[nl][fx4]return to[fx4] [color:6]Oto Country[color:0]...)[nl][nl](...But who on earth[nl][fx4]broke [fx4]the seal...?)"
   },
   {
    "id": "D5439",

@@ -14,9 +14,9 @@ ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
 
 # ---- CONFIG: this game's files and commands (paths from the repo root) ----
-GAME = "Game_EN"              # release/Game_EN_v1.0.bps, release/Game_EN_v1.0.zip
-ORIGINAL = "rom/game.sfc"     # the clean dump; rom.sha1 pins it. Several discs: a list of each disc's .bin
-BUILT = "build/game_en.sfc"   # the playable patched image; stays in build/ for the user (a list, in ORIGINAL's order)
+GAME = "Tsubasa_Chronicle_Vol2_EN"  # release/Tsubasa_Chronicle_Vol2_EN_v1.0.xdelta, ..._v1.0.zip
+ORIGINAL = "rom/Tsubasa Chronicle Vol. 2 (Japan).nds"  # the clean dump; rom.sha1 pins it
+BUILT = "build/tsubasa2_en.nds"   # the playable patched image; stays in build/ for the user
 ZIP_README = "README.md"      # the README that goes in the zip (filled in, like the repo's); {VERSION}, {BASE},
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
@@ -26,13 +26,16 @@ MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
 STEPS = {
-    "build": None,      # PY + ["build.py"]
-    "tests": None,      # PY + ["tools/check.py"]
-    "smoke": None,      # PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"]
-    "jp_left": None,    # PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--tbl", "tbl/jp.tbl", "--known", "docs/jp_kept.txt"]
-    "textcover": None,  # PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"]
-    "boxes": None,      # PY + ["{scripts}/boxes.py", "build/text.tsv", "docs/boxes.tsv"]
-    "debug_off": None,  # a command that exits 1 when the debug tool is compiled into BUILT
+    "build": PY + ["build.py"],
+    "tests": PY + ["tools/check.py"],
+    "smoke": PY + ["{scripts}/emu.py", BUILT, "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"],
+    # phase 7's arm9 --sjis scan (ARM9 is the only place Shift-JIS remains; text is table-encoded)
+    "jp_left": PY + ["-c", "import sys; sys.path.insert(0, 'tools'); import phase7_check as p; p.check_jp_left_arm9()"],
+    "textcover": PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"],
+    "boxes": PY + ["-c", "import subprocess,sys; PY=[sys.executable,'-X','utf8']; "
+                   "subprocess.run(PY+['tools/make_text_tsv.py'],check=True); "
+                   "subprocess.run(PY+['{scripts}/boxes.py','build/text.tsv','docs/boxes.tsv'],check=True)"],
+    "debug_off": [],    # the debug tool is Lua run by the emulator (tools/debug/), never compiled into the ROM
     "finalize": [],     # SNES: PY + ["{scripts}/bps.py", "snes-checksum", BUILT] (checksum in the release, not the build)
 }
 # ---- end of CONFIG ----

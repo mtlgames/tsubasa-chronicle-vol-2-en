@@ -240,7 +240,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:04]おにいちゃんって[nl]伝説の勇者なんでしょ？",
-   "en": "[speed:04]Big brother, you're the[nl]legendary hero, aren't you?"
+   "en": "[speed:04]Mister, you're the[nl]legendary hero, aren't you?"
   },
   {
    "id": "D5530",
@@ -1376,7 +1376,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[color:3]おっきいワンコ[color:0]と[nl][color:1]鬼児狩り[color:0]のペアを組んでる[nl][nl][color:3]ちっこいわんこ[color:0]だよー",
-   "en": "[color:3]Big Puppy[color:0]'s partner in[nl]the [color:1]Oni Hunter[color:0] pair...[nl][nl][color:3]Little Puppy[color:0]~"
+   "en": "[color:3]Big Doggy[color:0]'s partner in[nl]the [color:1]Oni Hunter[color:0] pair...[nl][nl][color:3]Little Puppy[color:0]~"
   },
   {
    "id": "D5672",
@@ -2384,7 +2384,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "オレのご飯に文句つける[nl]こまった[color:3]ワンコ[color:0]なんですよー",
-   "en": "He's a hopeless [color:3]puppy[color:0] who[nl]complains about my cooking~"
+   "en": "He's a hopeless [color:3]Doggy[color:0] who[nl]complains about my cooking~"
   },
   {
    "id": "D5798",
@@ -2392,7 +2392,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そりゃ、こまった[color:3]ワンコ[color:0]やな",
-   "en": "That sure is a hopeless[nl][color:3]puppy[color:0]."
+   "en": "That sure is a hopeless[nl][color:3]Doggy[color:0]."
   },
   {
    "id": "D5799",
@@ -4168,7 +4168,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "オレのご飯に文句つける[nl]こまった[color:3]ワンコ[color:0]なんですよー",
-   "en": "He's a hopeless [color:3]puppy[color:0] who[nl]complains about my cooking~"
+   "en": "He's a hopeless [color:3]Doggy[color:0] who[nl]complains about my cooking~"
   },
   {
    "id": "D6021",
@@ -4176,7 +4176,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "そりゃ、こまった[color:3]ワンコ[color:0]やな",
-   "en": "That sure is a hopeless[nl][color:3]puppy[color:0]."
+   "en": "That sure is a hopeless[nl][color:3]Doggy[color:0]."
   },
   {
    "id": "D6022",
@@ -4568,7 +4568,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "やるな、[color:3]おっきいワンコ[color:0]！",
-   "en": "Not bad, [color:3]Big Puppy[color:0]!"
+   "en": "Not bad, [color:3]Big Doggy[color:0]!"
   },
   {
    "id": "D6071",
@@ -4576,7 +4576,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "[speed:03][fx8][color:3]ワンコ[color:0]じゃねぇ！！[fx8]",
-   "en": "[speed:03][fx8]I'm not a [color:3]puppy[color:0]!![fx8]"
+   "en": "[speed:03][fx8]I'm not a [color:3]Doggy[color:0]!![fx8]"
   },
   {
    "id": "D6072",
@@ -4744,7 +4744,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "こんな[color:3]ワンコ[color:0]は放っておいて[nl]また食べにきてねー",
-   "en": "Ignore this [color:3]puppy[color:0] and[nl]come eat again~"
+   "en": "Ignore this [color:3]Doggy[color:0] and[nl]come eat again~"
   },
   {
    "id": "D6093",

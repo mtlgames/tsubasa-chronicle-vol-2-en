@@ -16,7 +16,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ありがとうございます[nl][wait:20]それでは、いただきます",
-   "en": "Thank you.[nl][wait:20]Now, let me begin."
+   "en": "Thank you.[nl][wait:20]Well then, let me try it."
   },
   {
    "id": "D9902",
@@ -120,7 +120,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "ありがとうございます[nl][wait:20]それでは、いただきます",
-   "en": "Thank you.[nl][wait:20]Now, let me begin."
+   "en": "Thank you.[nl][wait:20]Well then, let me try it."
   },
   {
    "id": "D9915",
@@ -208,7 +208,7 @@
    "box": "dialogue",
    "max": 34,
    "jp": "おいしそうですね[nl][wait:20]では、いただきます",
-   "en": "This looks tasty.[nl][wait:20]Now, let me begin."
+   "en": "That looks delicious.[nl][wait:20]Well then, let me try it."
   },
   {
    "id": "D9926",

@@ -355,7 +355,9 @@ class FinalBuildTests(unittest.TestCase):
                 self.assertLessEqual(cells, cap, f"0x7F0A at {0x02000000+off:#x} ({eid}): {cells} > cap {cap}")
         self.assertEqual(n_7f0a, 195)
         for va in (0x02078158, 0x0207860C, 0x02079314, 0x02079C08, 0x0207B558):
-            self.assertEqual(read_mov_r0_imm(va), 0x3A, f"world map area slot at {va:#x} != 0x3A")
+            self.assertEqual(read_mov_r0_imm(va), 0x32, f"world map area slot at {va:#x} != 0x32")
+        for va in (0x02078108, 0x020785BC, 0x020792C4, 0x02079BA0, 0x0207B508):
+            self.assertEqual(read_mov_r0_imm(va), 0x2A, f"world map world slot at {va:#x} != 0x2A")
         self.assertEqual(struct.unpack_from("<H", new_arm9, 0x16CC04)[0], 15)
         self.assertEqual(struct.unpack_from("<I", new_arm9, 0x46BA4)[0], 0xEB000A96)
 

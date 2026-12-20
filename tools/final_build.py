@@ -417,8 +417,12 @@ def build_final(out_path=OUT_DEFAULT, verbose=True, write_log=None, strings_tsv=
                 put(off + 4, struct.pack("<h", nc), f"wmap_7f0a_{off + 0x02000000:#x}_{loc_eids[loc_id]}",
                     expect=struct.pack("<h", orig_cap))
     assert n_7f0a == 195, f"expected 195 0x7F0A world-map commands, found {n_7f0a}"
+    # Dialogue text tiles start near slot 0x3F and overwrote the tail of a 9-cell area name drawn at 0x3A, so
+    # world names (8 cells) move 0x32 -> 0x2A and area names 0x38 -> 0x32 (0x32..0x3A).
     for va in (0x02078158, 0x0207860C, 0x02079314, 0x02079C08, 0x0207B558):
-        patch_mov(va, 0x38, 0x3A, f"wmap_area_slot_{va:#x}")
+        patch_mov(va, 0x38, 0x32, f"wmap_area_slot_{va:#x}")
+    for va in (0x02078108, 0x020785BC, 0x020792C4, 0x02079BA0, 0x0207B508):
+        patch_mov(va, 0x32, 0x2A, f"wmap_world_slot_{va:#x}")
     patch_u16(0x0216CC04, 11, 15, "wmap_box_width")
     # Pause Menu init (0x02046BA4) drew its 11x8 boxes via 0x020499EC without clearing SUB BG1 first, leaving
     # the right 4 tiles of the widened 15-tile World Map box visible behind Pause Menu; call 0x02049604 (clear+draw).
