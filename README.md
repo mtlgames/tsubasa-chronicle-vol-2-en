@@ -9,14 +9,14 @@ repository holds no game data you can play; you need your own dump of the Japane
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
-## Apply the patch (release v{VERSION})
+## Apply the patch (release v1.0)
 
 1. Get your own dump of the Japanese game (**Tsubasa Chronicle Vol. 2 (Japan).nds**):
-   {BASE}
-2. Apply the `.xdelta` patch from this zip with [xdelta3](https://github.com/jmacd/xdelta) (or a GUI front end such as
-   Delta Patcher): `xdelta3 -d -s "Tsubasa Chronicle Vol. 2 (Japan).nds" Tsubasa_Chronicle_Vol2_EN_v{VERSION}.xdelta tsubasa2_en.nds`
+   67,108,864 bytes, CRC32 67822096, SHA-1 6a91a8a374d7b7d52670ff9c253b7e7f91b61afd
+2. Apply the `.xdelta` patch from the release zip with [xdelta3](https://github.com/jmacd/xdelta) (or a GUI front end such as
+   Delta Patcher): `xdelta3 -d -s "Tsubasa Chronicle Vol. 2 (Japan).nds" Tsubasa_Chronicle_Vol2_EN_v1.0.xdelta tsubasa2_en.nds`
 3. The patched game should read:
-   {PATCHED}
+   67,108,864 bytes, CRC32 7253270C, SHA-1 aab5a6f46145594ee6e831c09f20843c1f4c2c7c
 4. Play `tsubasa2_en.nds` on a DS, or in an emulator (tested in DeSmuME). The patch does not change the save layout, but
    existing Japanese saves were not tested.
 
