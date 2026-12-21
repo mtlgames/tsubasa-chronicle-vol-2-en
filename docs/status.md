@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release done 2026-12-21 (`python -X utf8 tools/release.py --version 1.0 --force` exits 0): `release/Tsubasa_Chronicle_Vol2_EN_v1.0.zip` (xdelta + README, SHA-1 `baf6ac54...`; built ROM SHA-1 `aab5a6f4...`). NOT published: `gh release create` is the owner's call.
+- **Phase:** 9. Release done 2026-12-21 (`python -X utf8 tools/release.py --version 1.0 --force` exits 0): `release/Tsubasa_Chronicle_Vol2_EN_v1.0.zip` (xdelta + README, SHA-1 `baf6ac54...`; built ROM SHA-1 `aab5a6f4...`). Published 2026-12-21 at the owner's request: https://github.com/mtlgames/tsubasa-chronicle-vol-2-en/releases/tag/v1.0 (repo now public). README.md has v1.0's version and hashes typed in: before the next release put `{VERSION}`, `{BASE}`, `{PATCHED}` back for `tools/release.py`, then fill them again.
 - **Done:**
   - Step 0: template wired (`setup_repo.py`), pre-commit hook (`tools/check.py`), `rom.sha1`, DeSmuME QA fork qa-5 + armips + xdelta3 in `tools/`, selfcheck ok (touch `t128,96` needed), smoke route `tools/routes/boot.txt`, owner's answers in `docs/decisions.md` D1-D8.
   - Phase 1 (Research and recon): full RE documented in `docs/re/` (`overview.md`, `compression.md`, `text.md`, `font.md`, `graphics.md`, `README.md`):
@@ -39,6 +39,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
       - Script polish: `U27DC/U27F0/U2804` (`Doggy`), 5 item descriptions (`U3FD4`/`U4024`/`U3FAC`/`U49CC`/`U4CDC`), `U3800`/`U404C` fortune template, `D0001`, `D1147`, `D2008`, `D2524`, `D3122`, `D4197`.
     - Live text coverage (`tools/cover.py`: `tools/debug/uiview.lua` full-JIT literal-pool UI viewer + 10 `msgview.lua` dialogue blocks): `textcover.py` exits **0** with **11,512/11,514 strings shown live in DeSmuME, 2 waived (`docs/text_unshown.tsv`, local-multiplayer Wi-Fi Card Trade prompts), 0 failing**.
   - Phase 9 (Release): `tools/release.py` CONFIG filled, README filled, `docs/polish.md` 1,871 minor items all waived (shipped text passed review; edits would force a full re-tour). 3 agent playtesters (partial: every chapter's opening, ch1/2/8 menus, card battle, shop, credits) found one real bug, the world-map location label losing its tail once dialogue started (OBJ tile overlap; fixed: world slot 0x2A, area slot 0x32, test updated), logged with rulings in `docs/bugs.md`. A fresh story pass flagged Critical/Important lines in most chapters: 68 applied (`work/qa/story/final_fix*.tsv`), verdicts `fixed`. Code change -> full re-tour (51 jobs) + vqa on the 7 changed sheets: 7/7 ok.
-- **Next:** owner publishes (`gh release create`, never run by agents). Optional: deeper playtest (stages/battles of ch3-11, Save screen, shops), polish the digraph-font stray half-cell space beside colour codes, redraw baked background signs (すぐやる課).
+- **Next:** player bug reports (GitHub issues). Optional: deeper playtest (stages/battles of ch3-11, Save screen, shops), polish the digraph-font stray half-cell space beside colour codes, redraw baked background signs (すぐやる課).
 - **Open bugs:** none blocking; cosmetic ones ruled in `docs/bugs.md`.
-- **Waiting on the user:** GUI keyboard input in `tools/desmume/` not hand-checked (unattended run); Lua-driven input verified by selfcheck. Non-blocking: whether to publish v1.0.
+- **Waiting on the user:** GUI keyboard input in `tools/desmume/` not hand-checked (unattended run); Lua-driven input verified by selfcheck.
